@@ -1,0 +1,440 @@
+KL DEEMED TO BE UNIVERSITY
+Koneru Lakshmaiah Education Foundation
+Department of Electrical & Electronics Engineering
+ELECTRICAL & ELECTRONICS
+POWER SYSTEMS  ·  EV  ·  SMART GRID  ·  AUTOMATION  ·  RENEWABLES
+CERTIFICATION PATHWAYS &
+SKILL DEVELOPMENT
+STRATEGIC POLICY BOOK
+2026 – 2030
+STRATEGIC PLANNING MODEL FOR 150 EEE STUDENTS
+Industrial Automation & PLC Systems  |  Power, Energy, EV & Renewables
+Version 2.0  |  April 2026
+Confidential – For Internal Use Only
+Table of Contents
+1. Executive Summary
+This Strategic Policy Book establishes the comprehensive framework for transforming the Electrical & Electronics Engineering department at KL Deemed to be University into an industry-aligned power, automation, and clean-energy technology powerhouse. By consolidating skill development into two focused strategic domains, this document outlines certification pathways in Industrial Automation, PLC & Industrial Controls, Smart Grid, Power Systems, Power Electronics, Electric Vehicles, Renewable Energy, and Grid Modernization for the period 2026–2030, serving a cohort of 150 students.
+The two-domain consolidated model eliminates curriculum fragmentation, enables deeper specialization, and aligns precisely with how leading global electrical and energy companies — Siemens, Schneider Electric, ABB, Rockwell Automation, Tesla, GE Grid Solutions, Vestas, Honeywell, NTPC, Power Grid, and Tata Power — organize their engineering workforce.
+1.1 Vision Statement
+To create an industry-ready EEE skill development ecosystem that produces graduates equipped with globally recognized certifications in power systems, automation, EV technology, and renewable energy — achieving an average placement package of ₹8–18 LPA with top performers reaching ₹20–25 LPA through EV and smart grid specializations.
+1.2 Key Strategic Objectives
+Two-Domain Focus Model: consolidate all learning into Domain 1 (Industrial Automation, PLC & Industrial Controls) and Domain 2 (Power Systems, Energy, EV & Renewables).
+Global Paid Certifications Only: exclusively adopt vendor-proctored, industry-recognized paid certifications from Siemens, Rockwell Automation, Schneider Electric, ETAP, MathWorks, GE Grid Solutions, Tesla / EV industry bodies, Vestas, and Honeywell.
+Placement Uplift: achieve measurable package growth from ₹4–6 LPA (baseline) to ₹8–18 LPA (target average), with top performers reaching ₹20–25 LPA.
+Industry Collaboration: establish 20+ active MoUs with leading power, automation, EV, and renewable energy companies.
+Infrastructure Excellence: build state-of-the-art laboratories for PLC & Automation, Power Systems Simulation, Power Electronics, EV Powertrain, Renewable Energy, and Smart Grid.
+Faculty Readiness: certify 100% of assigned faculty in vendor-recognized platforms before launching student programs.
+1.3 Current vs. Target Placement Impact
+2. Global EEE Technology Landscape (2026–2035)
+The electrical and power engineering landscape is undergoing revolutionary transformation driven by electrification, renewable energy adoption, smart grid modernization, and the global EV revolution. This chapter outlines the key trends shaping the next decade of EEE careers and maps them to the two strategic domains.
+2.1 Dominant Technology Trends
+Industrial Automation & Industry 4.0: PLC-based automation, SCADA systems, and smart factory technologies are transforming manufacturing and process industries globally.
+PLC & Industrial Controls: Allen-Bradley, Siemens S7, and distributed control systems remain the backbone of modern industrial operations across automotive, FMCG, oil & gas, and pharmaceutical sectors.
+Smart Grid & Energy Management: grid modernization, demand-side management, and AI-driven energy optimization are creating new categories of power engineering roles.
+Power Systems Analysis: ETAP, Power World, and MATLAB are essential for modern power system design, protection studies, and stability analysis.
+Power Electronics: advanced power converters, drives, and power management systems are critical for EV, renewable, and industrial applications.
+Electric Vehicles: the global EV revolution is creating massive demand for powertrain engineers, battery system designers, and charging infrastructure specialists.
+Renewable Energy Systems: solar, wind, and energy storage technologies are the fastest-growing energy sector, driving unprecedented hiring demand.
+Grid Modernization: GE Grid Solutions, Advanced Distribution Management Systems (ADMS), and IoT-enabled substations are redefining the power sector.
+2.2 Core Skill Domains
+3. Student Skill Distribution Model (150 Students)
+Strategic allocation of EEE students across two consolidated, industry-aligned technology domains ensures focused specialization, deeper skill mastery, and stronger employability outcomes. The model below is calibrated for a cohort of 150 students.
+3.1 Two-Domain Strategic Allocation
+Within Domain 2, students are further routed into specialization sub-tracks at Year 3 based on aptitude, industry demand, and career goals:
+3.2 Allocation Rationale
+Domain 1 – Industrial Automation, PLC & Industrial Controls (23.3%): consolidated allocation reflecting massive and sustained demand for PLC / SCADA / DCS engineers across manufacturing, oil & gas, process industries, automotive assembly, pharmaceuticals, and FMCG plants. Graduates target ₹8–18 LPA packages at Siemens, Schneider Electric, Rockwell Automation, Honeywell, ABB, Emerson, Mitsubishi Electric, Yokogawa, and L&T.
+Domain 2 – Power Systems, Energy, EV & Renewables (76.7%): largest allocation covering six high-demand sub-tracks that share the same core foundations (power engineering, MATLAB/Simulink, control theory) but diverge into specializations at Year 3. This consolidation reflects India's ₹20+ Lakh Crore investment in power infrastructure, the 500 GW renewable energy target by 2030, the global EV revolution, and massive grid modernization programs. Graduates target ₹8–25 LPA packages at Tesla, Tata Motors EV, Ather Energy, Ola Electric, NTPC, Power Grid, ABB, Siemens Energy, GE Grid Solutions, Vestas, Siemens Gamesa, Adani Green, Tata Power, Texas Instruments, Analog Devices, and Infineon.
+4. Domain 1 – Industrial Automation, PLC & Industrial Controls
+4.1 Strategic Overview
+This domain consolidates Industrial Automation, PLC Programming, SCADA, Distributed Control Systems (DCS), and Industrial Controls into a single unified track. Students master the world's leading automation platforms — Siemens TIA Portal, Rockwell RSLogix with Allen-Bradley, Schneider EcoStruxure, and Honeywell Experion — to become plant-ready automation engineers. This domain serves the full spectrum of process industries where industrial automation drives productivity: automotive manufacturing, pharmaceuticals, FMCG, oil & gas, power plants, steel, cement, and chemical industries. With 35 students allocated (23.3% of the cohort), graduates target ₹8–18 LPA packages at Siemens, Schneider Electric, Rockwell Automation, Honeywell, and ABB.
+4.2 Global Paid Certification Portfolio
+All certifications listed below are vendor-proctored, industry-recognized paid credentials with global validity. No MOOC or free course completion certificates are included in this strategic portfolio.
+4.3 Target Hiring Companies
+Students specializing in this domain become eligible for placement across 45+ premium hiring organizations spanning industrial automation, process industries, and smart manufacturing sectors:
+5. Domain 2 – Power Systems, Energy, EV & Renewables
+5.1 Strategic Overview
+This flagship domain consolidates six high-demand sub-tracks — Smart Grid & Energy Management, Power Systems Analysis, Power Electronics, Electric Vehicle Systems, Renewable Energy, and Grid Modernization — into one unified power and energy engineering track. Students share a common foundation in power engineering, MATLAB/Simulink, and control theory during Years 1–2, then diverge into specialization sub-tracks at Year 3 based on aptitude and industry demand. This consolidation reflects the reality of the modern energy sector, where power systems, power electronics, EV technology, and renewables are deeply interconnected — and leading employers increasingly hire integrated energy engineers who can bridge multiple specializations.
+With 115 students allocated (76.7% of the cohort), this is the department's flagship domain — aligned with India's ₹20+ Lakh Crore power sector investment, 500 GW renewable target by 2030, national EV mission, and smart grid modernization programs. Graduates target ₹8–25 LPA packages at Tesla, ABB, Siemens Energy, GE Grid Solutions, Vestas, NTPC, Power Grid, Tata Motors EV, Ather Energy, Adani Green, Tata Power, Texas Instruments, Analog Devices, and Infineon.
+5.2 Global Paid Certification Portfolio – Power Systems & Energy
+5.3 Global Paid Certification Portfolio – Power Electronics, EV & Renewables
+5.4 Target Hiring Companies
+Students specializing in this domain become eligible for placement across 75+ premium hiring organizations spanning power utilities, EV manufacturers, renewable energy developers, semiconductor companies, and deep-tech energy startups:
+6. Four-Year Student Certification Pipeline
+The certification journey is structured across four academic years, progressively building from core electrical engineering fundamentals to advanced domain specializations.
+6.1 Year 1 – Foundations
+Focus: Core Electrical Engineering & Mathematics
+Circuit Theory, Network Analysis & Electromagnetic Theory
+Engineering Mathematics: Calculus, Linear Algebra, Differential Equations
+Basic Electronics and Semiconductor Physics
+Python Programming for Engineering Applications
+Engineering Workshop and Basic Electrical Lab
+Introduction to Power Systems Concepts
+6.2 Year 2 – Core Engineering
+Focus: Power Systems, Machines & Control Fundamentals
+Electrical Machines: Motors, Generators, Transformers
+Power Systems Analysis Fundamentals
+Control Systems Theory and MATLAB/Simulink
+MATLAB Power Electronics Certification Preparation
+Digital Electronics and Microcontrollers
+Introduction to PLC Programming
+6.3 Year 3 – Domain Specialization
+Focus: Industry Certification & Specialization Tracks
+Domain 1 (Industrial Automation & PLC): Siemens Industrial Automation (TIA Portal) / Rockwell PLC Programming / Schneider EcoStruxure / Honeywell DCS / Allen-Bradley ControlLogix
+Domain 2 – Power Systems Sub-Track: ETAP Power System Analysis / Power World Simulator / MATLAB Power Systems
+Domain 2 – Energy Management Sub-Track: Schneider Energy Management (EcoStruxure)
+Domain 2 – Power Electronics Sub-Track: MATLAB Power Electronics / Texas Instruments Power Designer / Infineon Power Management
+Domain 2 – EV Sub-Track: EV Powertrain preparation / BMS preparation / EV Charging Infrastructure preparation
+Domain 2 – Renewable Sub-Track: Solar PV Design (PVsyst) preparation / Vestas Wind preparation
+Domain 2 – Grid Modernization Sub-Track: GE Grid Modernization preparation / Siemens Smart Grid preparation
+Domain-specific project with industry mentors
+6.4 Year 4 – Advanced & Emerging Tech
+Focus: Advanced Certifications & Capstone Projects
+EV Powertrain Certification (Tesla / EV industry bodies)
+Battery Management Systems (BMS) Certification (Bosch / Siemens)
+Grid Modernization Certification (GE Grid Solutions)
+Renewable Energy Systems Certification (Vestas / Siemens Gamesa)
+Industrial IoT & SCADA Professional Certification
+Industry capstone projects with power, automation, EV, and renewable energy companies
+Placement preparation, technical interviews, and portfolio development
+Optional: Research paper or patent filing in power, EV, or renewable energy domain
+6.5 Certification Milestone Summary
+7. Faculty Development Strategy
+Faculty members must bridge the gap between traditional EEE education and technology-integrated industrial automation, power systems, EV, and renewable energy practices. Each domain requires faculty trained on industry-grade tools and platforms with vendor-recognized certifications.
+7.1 Faculty Requirements by Domain
+7.2 Faculty Development Phases
+Phase 1 (Q1–Q2 2026): core faculty certification in Automation, Power Systems, and MATLAB. Train 5 faculty across Domain 1 (Siemens, Rockwell) and Domain 2 core (ETAP, MATLAB, Schneider).
+Phase 2 (Q3–Q4 2026): expansion to EV, Renewable, and Grid Modernization. Additional 5 faculty certified in Tesla EV Powertrain, Vestas, Siemens Gamesa, PVsyst, Texas Instruments, and GE Grid Solutions.
+Phase 3 (2027–2028): advanced specializations including Battery Management Systems, EV Charging Infrastructure, and Industrial IoT. Launch faculty–industry exchange programs with Siemens, ABB, Tesla, Tata Motors EV, and Adani Green.
+Phase 4 (2029–2030): continuous recertification and upskilling. Faculty become industry mentors, research collaborators, and speakers at national/international forums.
+7.3 Faculty Training Policy Guidelines
+Each faculty member must complete at least one vendor certification per academic year in their assigned domain.
+Faculty-to-student ratio maintained at 1:20–25 for hands-on lab-intensive certification training cohorts.
+Dedicated training budget per faculty for exam fees, software licenses, and conference attendance.
+Industry immersion: faculty participate in power plant visits, EV R&D centers, wind/solar farm visits, and automation vendor bootcamps.
+Performance metrics: faculty evaluated on student certification pass rates and placement outcomes.
+8. Laboratory Infrastructure Requirements
+State-of-the-art laboratory infrastructure is essential to support the two-domain technology-integrated EEE certification ecosystem. Each lab is aligned to one or more of the two strategic domains and their sub-tracks.
+9. Certification Budget Planning
+This chapter presents the certification budget model for implementing the two-domain technology-integrated EEE ecosystem. All figures reflect global paid vendor certification costs.
+Note: Total seats (330) exceed 150 because students pursue multiple stacked certifications across their 4-year journey (foundational + specialization + advanced). Domain allocation colors: Yellow – Domain 1, Green – Domain 2.
+9.1 Funding Model
+University Fund (40%): core institutional allocation from tuition and department budgets — approximately ₹46.2 Lakhs.
+Industry Sponsorship (30%): technology partner co-funding through MoU-based programs with Siemens, Schneider Electric, Rockwell, Tesla, Vestas, and GE — approximately ₹34.6 Lakhs.
+Student Co-Pay (20%): student contribution, subsidized through merit-based scholarships — approximately ₹23.1 Lakhs.
+Government Grants (10%): AICTE/UGC skill development grants, National EV Mission, and Ministry of Power initiatives — approximately ₹11.5 Lakhs.
+10. Placement Optimization Strategy
+10.1 Placement Impact by Skill Cluster
+10.2 Industry Collaboration Ecosystem
+The two-domain strategic model enables structured collaboration with 80+ global and Indian companies organized into six partnership clusters:
+Power Utilities & Grid (12+ partners): NTPC, Power Grid Corporation, Tata Power, Adani Power, Adani Transmission, NHPC, SJVN, CESC, JSW Energy, Torrent Power, Sterlite Power, Reliance Power — for internships, capstone projects, and placements.
+Industrial Automation & Controls (12+ partners): Siemens, Schneider Electric, ABB, Rockwell Automation, Honeywell, Emerson Electric, Mitsubishi Electric, Yokogawa, Omron, Phoenix Contact, Eaton, L&T — for PLC/SCADA/DCS lab sponsorship and hiring.
+Electric Vehicle Industry (12+ partners): Tesla, Rivian, Tata Motors EV, Mahindra Electric, Ather Energy, Ola Electric, TVS Motor, Hero Electric, Bajaj Auto, Sona Comstar, Amara Raja, Exide Industries — for EV engineering roles.
+Renewable Energy (12+ partners): Vestas, Siemens Gamesa, GE Renewable Energy, Adani Green, Tata Power Renewables, ReNew Power, Azure Power, Greenko, Suzlon, Inox Wind, Waaree, Tata Power Solar — for solar/wind engineering placements.
+Power Electronics & Semiconductor (10+ partners): Texas Instruments, Analog Devices, Infineon Technologies, STMicroelectronics, ON Semiconductor, NXP Semiconductors, Renesas, Microchip, Qualcomm, Delta Electronics — for power electronics design roles.
+Grid Modernization & Smart Grid (10+ partners): GE Grid Solutions, ABB Grid Automation, Siemens Smart Infrastructure, Hitachi Energy, Schneider Grid, Itron, Landis+Gyr, S&C Electric, Eaton Smart Grid, Cisco — for grid tech and ADMS roles.
+11. Implementation Roadmap (2026–2030)
+Phase 1: Foundation (Q1–Q2 2026)
+Establish EEE Certification Governance Committee with two Domain Heads
+Initiate faculty training for 5 core faculty in Siemens TIA, Rockwell PLC, ETAP, Schneider, and MATLAB
+Sign MoUs with Siemens, Schneider Electric, Rockwell Automation, ETAP, MathWorks, Honeywell, and GE
+Set up / upgrade PLC & Automation Lab and Power Systems Simulation Lab
+Launch Year 1 foundation curriculum integrating Python programming and power systems basics
+Phase 2: Pilot Launch (Q3–Q4 2026)
+Launch pilot certification batches across both domains for 60 students
+Begin Year 2 MATLAB Power Electronics and PLC introduction certification tracks
+Establish industry mentorship program with 15+ company partners
+Deploy Power Electronics Lab and EV Powertrain Lab with motor test benches
+Begin EV Powertrain Certification preparation for Year 3 students
+Phase 3: Scale-Up (2027–2028)
+Scale certification programs to all 150 students across both domains
+Achieve 55%+ certification pass rate across all tracks
+Launch advanced tracks: EV Powertrain, Renewable Energy, Grid Modernization, BMS
+Establish placement partnerships with 20+ power, automation, EV, and renewable companies
+Target average placement package: ₹8–14 LPA
+Phase 4: Optimization (2029)
+Refine domain allocation based on industry demand analytics
+Achieve 65%+ certification pass rate with improved training methods
+Launch specialized bootcamps for top performers targeting ₹20+ LPA roles (Tesla, ABB, GE)
+Expand industry collaboration to 30+ active MoUs
+Phase 5: Excellence (2030)
+Achieve target placement average of ₹14–18 LPA
+Position as leading EEE program for power, automation, and EV engineering in South India
+Launch self-sustaining certification center with industry revenue model
+Publish impact report and strategic review for 2031–2035
+12. Governance, Monitoring & KPIs
+The success of the two-domain strategy is measured through a structured set of Key Performance Indicators reviewed annually by the EEE Certification Governance Committee.
+13. Future Career Roles (2026–2035)
+The two-domain strategic model prepares graduates for the highest-demand, highest-salary EEE careers of the next decade.
+14. Conclusion & Strategic Recommendations
+The EEE Certification Pathways & Skill Development Strategic Policy Book represents a transformative, focused approach to electrical engineering education. By consolidating the training ecosystem into two strategic domains — Industrial Automation, PLC & Industrial Controls, and Power Systems, Energy, EV & Renewables — KL University positions its EEE department as a national leader in producing industry-ready electrical engineers for the automation era and the clean energy transition.
+14.1 Key Strategic Recommendations
+Two-Domain Focus: the consolidated model enables deeper specialization and aligns with how global power, automation, and EV companies organize their engineering workforce.
+Global Paid Certifications Only: exclusively offer vendor-proctored credentials from Siemens, Rockwell, Schneider, Honeywell, ETAP, MathWorks, Tesla, Vestas, GE, Texas Instruments, and Infineon — no MOOC completion certificates.
+Automation Priority: launch Siemens and Rockwell automation tracks as Phase 1 pilots due to highest breadth of industry demand and plant-ready hiring needs.
+EV Revolution: position EV Powertrain and BMS as the premium sub-track for highest salary potential (₹12–25 LPA) and alignment with India's EV mission.
+Power Systems Foundation: ETAP, MATLAB, and Power World certifications provide the analytical backbone for all power engineering specializations.
+Renewable Energy Vision: invest in renewable energy certifications aligned with India's 500 GW clean energy target and the global net-zero transition.
+Smart Grid Future: grid modernization is the emerging frontier combining power systems, IoT, and AI — invest in GE ADMS and Siemens Smart Grid training.
+Faculty Certification First: train faculty before launching student programs; certified faculty with industry tool expertise are the success multiplier.
+14.2 Expected Five-Year Outcomes
+150+ EEE students equipped with at least one globally recognized paid certification upon graduation each year.
+Average placement package elevated from ₹4–6 LPA to ₹8–18 LPA.
+Top performers achieving ₹20–25 LPA through EV, smart grid, semiconductor, and power electronics specializations.
+10+ certified faculty members serving as domain experts and industry mentors.
+20+ active industry partnerships across power, automation, EV, renewable energy, and semiconductor sectors.
+Regional recognition as a center of excellence for EEE education covering the complete electrification and clean energy value chain.
+— End of Strategic Policy Book —
+
+[TABLE 0]
+ || 
+[/TABLE]
+
+
+[TABLE 1]
+1. || Executive Summary
+ || 1.1 Vision Statement
+ || 1.2 Key Strategic Objectives
+ || 1.3 Current vs. Target Placement Impact
+2. || Global EEE Technology Landscape (2026–2035)
+ || 2.1 Dominant Technology Trends
+ || 2.2 Core Skill Domains
+3. || Student Skill Distribution Model (150 Students)
+ || 3.1 Two-Domain Strategic Allocation
+ || 3.2 Allocation Rationale
+4. || Domain 1 – Industrial Automation, PLC & Industrial Controls
+ || 4.1 Strategic Overview
+ || 4.2 Global Paid Certification Portfolio
+ || 4.3 Target Hiring Companies
+5. || Domain 2 – Power Systems, Energy, EV & Renewables
+ || 5.1 Strategic Overview
+ || 5.2 Global Paid Certification Portfolio – Power Systems & Energy
+ || 5.3 Global Paid Certification Portfolio – Power Electronics, EV & Renewables
+ || 5.4 Target Hiring Companies
+6. || Four-Year Student Certification Pipeline
+ || 6.1 Year 1 – Foundations
+ || 6.2 Year 2 – Core Engineering
+ || 6.3 Year 3 – Domain Specialization
+ || 6.4 Year 4 – Advanced & Emerging Tech
+ || 6.5 Certification Milestone Summary
+7. || Faculty Development Strategy
+ || 7.1 Faculty Requirements by Domain
+ || 7.2 Faculty Development Phases
+ || 7.3 Faculty Training Policy Guidelines
+8. || Laboratory Infrastructure Requirements
+9. || Certification Budget Planning
+10. || Placement Optimization Strategy
+ || 10.1 Placement Impact by Skill Cluster
+ || 10.2 Industry Collaboration Ecosystem
+11. || Implementation Roadmap (2026–2030)
+12. || Governance, Monitoring & KPIs
+13. || Future Career Roles (2026–2035)
+14. || Conclusion & Strategic Recommendations
+[/TABLE]
+
+
+[TABLE 2]
+Metric || Without Certification || With Certification
+Average Package || ₹4–6 LPA || ₹8–18 LPA
+Top Performer Range || ₹6–8 LPA || ₹20–25 LPA
+Industry Readiness || Low || High
+EV / Renewable Readiness || Minimal || Industry-Grade
+Global Certification Rate || < 2% || > 60%
+Industry Partnerships || < 5 active || 20+ active MoUs
+[/TABLE]
+
+
+[TABLE 3]
+Domain || Key Tools / Platforms || Career Roles
+Industrial Automation, PLC & Industrial Controls || Siemens TIA Portal, Rockwell RSLogix, Allen-Bradley, SCADA, DCS, HMI, IIoT || Automation Engineer, PLC Programmer, SCADA Engineer, Control Systems Engineer, Industrial IoT Specialist
+Power Systems, Energy, EV & Renewables || ETAP, Power World, MATLAB/Simulink, Schneider EcoStruxure, GE ADMS, PVsyst, HOMER, EV Powertrain, BMS || Power Systems Engineer, Protection Engineer, Power Electronics Engineer, EV Powertrain Engineer, Battery Systems Engineer, Renewable Energy Engineer, Smart Grid Engineer, Energy Manager, Grid Modernization Engineer
+[/TABLE]
+
+
+[TABLE 4]
+Domain || Students || Share || Target Roles
+Domain 1 – Industrial Automation, PLC & Industrial Controls || 35 || 23.3% || Automation Engineer / PLC Programmer / SCADA Engineer / Control Systems Specialist / Industrial IoT Engineer
+Domain 2 – Power Systems, Energy, EV & Renewables || 115 || 76.7% || Power Systems Engineer / Energy Manager / Power Electronics Engineer / EV Powertrain Engineer / Battery Systems Engineer / Renewable Energy Engineer / Smart Grid Engineer / Grid Modernization Engineer
+TOTAL || 150 || 100% || 
+[/TABLE]
+
+
+[TABLE 5]
+Domain 2 Sub-Track || Students || Target Roles
+Smart Grid & Energy Management || 25 || Energy Manager / Smart Grid Engineer
+Power Systems Analysis || 25 || Power Systems Engineer / Protection Engineer
+Power Electronics || 20 || Power Electronics Engineer / Drives Engineer
+Electric Vehicle Systems || 20 || EV Powertrain Engineer / BMS Engineer
+Renewable Energy || 15 || Renewable Energy Engineer / Solar / Wind Specialist
+Grid Modernization || 10 || Grid Modernization Engineer / ADMS Specialist
+TOTAL DOMAIN 2 || 115 || 
+[/TABLE]
+
+
+[TABLE 6]
+Certification || Provider || Fee (INR) || Prerequisites || Package (LPA)
+Siemens Industrial Automation (TIA Portal) || Siemens || ₹35,000 || PLC Basics, Controls || 8–18
+Rockwell PLC Programming Certification || Rockwell Automation || ₹35,000 || Ladder Logic, Electrical || 8–16
+Schneider EcoStruxure Control Expert || Schneider Electric || ₹30,000 || PLC, HMI || 8–16
+Honeywell DCS (Experion PKS) Certification || Honeywell || ₹40,000 || Process Control || 9–18
+Siemens S7 PLC Advanced Certification || Siemens || ₹30,000 || TIA Portal Basics || 8–16
+Allen-Bradley ControlLogix Certified || Rockwell Automation || ₹30,000 || RSLogix 5000 || 8–16
+Industrial IoT & SCADA Professional || Siemens / Schneider || ₹30,000 || Automation, Networks || 9–17
+[/TABLE]
+
+
+[TABLE 7]
+Industry Cluster || Leading Recruiter Companies
+Global Automation Leaders || Siemens, Schneider Electric, ABB, Rockwell Automation, Honeywell, Emerson Electric, Mitsubishi Electric, Yokogawa, Omron, Phoenix Contact
+Indian EPC & Manufacturing || Larsen & Toubro (L&T), Bharat Heavy Electricals (BHEL), Thermax, Kirloskar, Godrej & Boyce, Tata Automation, Cummins India, Voltas, Forbes Marshall
+Process Industries & Oil & Gas || Reliance Industries, Indian Oil (IOCL), ONGC, BPCL, HPCL, GAIL, Shell India, Tata Chemicals, Aditya Birla Group, UPL Limited
+Automotive Manufacturing || Tata Motors, Maruti Suzuki, Hyundai, Toyota Kirloskar, Volkswagen India, Ford, Bajaj Auto, Royal Enfield, Mahindra & Mahindra, Ashok Leyland
+FMCG & Pharmaceuticals || Hindustan Unilever, Procter & Gamble, Nestlé, ITC, Sun Pharma, Dr. Reddy's, Cipla, Lupin, Biocon, Piramal Enterprises
+Smart Factory & IIoT Startups || Addverb Technologies, Flutura, Altizon Systems, Infinite Uptime, Fogwing, IoT83, Ripik.AI, ThinkPalm, Industry IoT Consortium
+Engineering Services & ER&D || L&T Technology Services, Tata Elxsi, Cyient, HCL Technologies, Wipro Engineering, Tech Mahindra, Quest Global, KPIT Technologies
+[/TABLE]
+
+
+[TABLE 8]
+Certification || Provider || Fee (INR) || Prerequisites || Package (LPA)
+ETAP Power System Analysis Certification || ETAP || ₹45,000 || Power Systems || 10–20
+Schneider Energy Management (EcoStruxure) || Schneider Electric || ₹30,000 || Electrical Basics || 8–16
+GE Grid Modernization Professional || GE Grid Solutions || ₹45,000 || Power Systems, IoT || 10–22
+Power World Simulator Professional || PowerWorld Corporation || ₹35,000 || Power Systems Analysis || 10–18
+Siemens Power Systems Engineer || Siemens Energy || ₹40,000 || Power Engineering || 10–20
+MATLAB & Simulink – Power Systems || MathWorks || ₹25,000 || MATLAB Basics || 8–18
+[/TABLE]
+
+
+[TABLE 9]
+Certification || Provider || Fee (INR) || Prerequisites || Package (LPA)
+MATLAB Power Electronics Professional || MathWorks || ₹25,000 || Power Electronics Basics || 8–18
+Texas Instruments Power Designer Cert || Texas Instruments || ₹28,000 || Electronics, Circuit Design || 10–20
+Infineon Power Management Certification || Infineon Technologies || ₹30,000 || Power Electronics || 10–20
+EV Powertrain Engineering Certification || Tesla / EV Industry Bodies || ₹50,000 || Power Electronics, Controls || 12–25
+Battery Management Systems (BMS) Cert || Bosch / Siemens || ₹40,000 || Electronics, EV Basics || 12–22
+EV Charging Infrastructure Professional || ABB / Siemens EV || ₹35,000 || Power Electronics, Grid || 10–20
+Vestas Wind Energy Systems Certification || Vestas || ₹40,000 || Electrical Machines || 9–20
+Solar PV Design Professional (PVsyst) || PVsyst SA || ₹30,000 || Electrical Basics || 8–18
+Siemens Gamesa Wind Turbine Certification || Siemens Gamesa || ₹40,000 || Power Engineering || 10–20
+[/TABLE]
+
+
+[TABLE 10]
+Industry Cluster || Leading Recruiter Companies
+Power Utilities & Transmission || NTPC, Power Grid Corporation, Tata Power, Adani Power, Adani Transmission, Reliance Power, NHPC, SJVN, CESC, Torrent Power, JSW Energy, Sterlite Power
+Global Power & Energy Giants || ABB, Siemens Energy, GE Vernova, Hitachi Energy, Schneider Electric, Mitsubishi Electric, Toshiba, Emerson Electric, Eaton, Cummins
+Electric Vehicle Manufacturers || Tesla, Rivian, Lucid Motors, Tata Motors EV, Mahindra Electric, Ather Energy, Ola Electric, TVS Motor, Hero Electric, Bajaj Auto, Mercedes-Benz EV, BMW EV
+EV Battery & Component Suppliers || LG Energy Solution, Samsung SDI, CATL, Panasonic, BYD, Amara Raja Batteries, Exide Industries, Sona Comstar, Greaves Cotton, Euler Motors
+Renewable Energy Developers || Adani Green Energy, Tata Power Renewables, ReNew Power, Azure Power, Vena Energy, Greenko Group, Suzlon Energy, Inox Wind, NTPC Renewable Energy
+Wind & Solar Equipment || Vestas, Siemens Gamesa, GE Renewable Energy, Nordex, Goldwind, Suzlon, Inox Wind, Waaree Energies, Tata Power Solar, Adani Solar, First Solar
+Grid Modernization & Smart Grid || GE Grid Solutions, ABB Grid Automation, Siemens Smart Infrastructure, Hitachi Energy, Schneider Grid, Itron, Landis+Gyr, S&C Electric, Eaton Smart Grid
+Semiconductor & Power Electronics || Texas Instruments, Analog Devices, Infineon Technologies, STMicroelectronics, ON Semiconductor, NXP Semiconductors, Renesas, Microchip Technology, Qualcomm
+EV Charging Infrastructure || ABB E-mobility, Tata Power EZ Charge, Statiq, Jio-bp pulse, Fortum Charge, EVRE, Bolt.Earth, Charge+Zone, Magenta Mobility, Power Grid EV Charging
+Energy Management & ESCO || Schneider Electric, Honeywell Building Technologies, Johnson Controls, Siemens Building Technologies, Trane Technologies, Eaton, Delta Electronics
+Government & PSU Power || NTPC, Power Grid, NHPC, SJVN, REC Ltd, PFC, CEA, NPCIL, CIL, BHEL, Power Finance Corporation, State Electricity Boards
+[/TABLE]
+
+
+[TABLE 11]
+Year || Key Certifications || Focus Area || Expected Outcome
+Year 1 || None (Foundation Phase) || Core Engineering || Strong electrical engineering base
+Year 2 || MATLAB & Simulink (Power Electronics prep), PLC Intro || MATLAB & Controls || Tool-proficient engineers
+Year 3 || Siemens TIA / Rockwell / ETAP / Schneider / TI / PVsyst || Domain Specialization || Industry-certified talent
+Year 4 || EV Powertrain, BMS, GE Grid, Vestas, Honeywell DCS || Advanced & Emerging || Placement-ready graduates
+[/TABLE]
+
+
+[TABLE 12]
+Domain / Sub-Track || Faculty || Required Certification || Training Program
+Domain 1 – Industrial Automation & PLC || 2 || Siemens TIA + Rockwell PLC Certified || Siemens + Rockwell Training
+Domain 1 – Industrial Controls & DCS || 1 || Honeywell DCS / Schneider EcoStruxure || Honeywell + Schneider Training
+Domain 2 – Power Systems Analysis || 2 || ETAP Power Certified || ETAP Official Training
+Domain 2 – Energy Management || 1 || Schneider Energy Certified || Schneider EcoStruxure Training
+Domain 2 – Power Electronics || 1 || MATLAB/Simulink + TI Power Certified || MathWorks + TI Training
+Domain 2 – Electric Vehicles || 1 || EV Powertrain + BMS Specialist || Tesla / EV Industry Bootcamp
+Domain 2 – Renewable Energy || 1 || Vestas / Siemens Gamesa / PVsyst Certified || Vestas + Solar Industry Training
+Domain 2 – Grid Modernization || 1 || GE Grid Solutions Certified || GE Grid Training Program
+TOTAL FACULTY || 10 ||  || 
+[/TABLE]
+
+
+[TABLE 13]
+Laboratory || Key Tools / Software || Infrastructure Requirements
+PLC & Industrial Automation Lab || Siemens TIA Portal, Rockwell RSLogix 5000, Schneider EcoStruxure, HMI || Siemens S7 PLCs (30+), Allen-Bradley ControlLogix PLCs, SCADA trainers, HMI panels, conveyor training rigs, pneumatic trainers
+DCS & Process Control Lab || Honeywell Experion PKS, Yokogawa CENTUM, ABB 800xA || DCS training stations, process simulation trainers, field instrumentation (pressure, temperature, flow sensors)
+Power Systems Simulation Lab || ETAP, Power World Simulator, MATLAB/Simulink, PSS/E || High-performance workstations (40+) with licensed software, power system simulators, relay testing kits, protection relay panels
+Power Electronics Lab || MATLAB/Simulink, TI Code Composer, Inverter/Converter simulation || Power converter modules (SMPS, VFD, rectifier, inverter), motor drives, oscilloscopes, digital multimeters, soldering stations
+EV Powertrain & BMS Lab || EV simulation software, BMS testing tools, motor simulation || EV motor test benches (PMSM, BLDC), battery management systems, lithium-ion battery packs, EV charger units (AC & DC fast charging)
+Renewable Energy Lab || PVsyst, HOMER Pro, Wind simulation tools || Solar PV panels (rooftop), wind turbine trainers, energy storage systems (battery banks), MPPT controllers, grid-tie inverters
+Smart Grid & Energy Management Lab || Schneider EcoStruxure, GE ADMS, Smart meter software || Smart grid simulation panels, IoT sensors, smart meters, demand response simulators, SCADA integration systems
+[/TABLE]
+
+
+[TABLE 14]
+Certification || Students || Cost / Student || Total INR || Domain
+Siemens Industrial Automation (TIA) || 35 || ₹35,000 || ₹12,25,000 || Domain 1
+Rockwell PLC Programming || 20 || ₹35,000 || ₹7,00,000 || Domain 1
+Schneider EcoStruxure Control || 15 || ₹30,000 || ₹4,50,000 || Domain 1
+Honeywell DCS (Experion) || 10 || ₹40,000 || ₹4,00,000 || Domain 1
+Industrial IoT & SCADA Pro || 15 || ₹30,000 || ₹4,50,000 || Domain 1
+ETAP Power System Analysis || 25 || ₹45,000 || ₹11,25,000 || Domain 2
+Schneider Energy Management || 25 || ₹30,000 || ₹7,50,000 || Domain 2
+MATLAB Power Systems || 50 || ₹25,000 || ₹12,50,000 || Domain 2
+Power World Simulator || 15 || ₹35,000 || ₹5,25,000 || Domain 2
+MATLAB Power Electronics || 20 || ₹25,000 || ₹5,00,000 || Domain 2
+Texas Instruments Power Designer || 15 || ₹28,000 || ₹4,20,000 || Domain 2
+Infineon Power Management || 10 || ₹30,000 || ₹3,00,000 || Domain 2
+EV Powertrain Certification || 20 || ₹50,000 || ₹10,00,000 || Domain 2
+Battery Management Systems (BMS) || 15 || ₹40,000 || ₹6,00,000 || Domain 2
+EV Charging Infrastructure || 10 || ₹35,000 || ₹3,50,000 || Domain 2
+Vestas Wind Energy Systems || 10 || ₹40,000 || ₹4,00,000 || Domain 2
+Solar PV Design (PVsyst) || 15 || ₹30,000 || ₹4,50,000 || Domain 2
+Siemens Gamesa Wind Turbine || 5 || ₹40,000 || ₹2,00,000 || Domain 2
+GE Grid Modernization || 10 || ₹45,000 || ₹4,50,000 || Domain 2
+TOTAL ESTIMATED BUDGET || 330 seats || — || ₹1,15,45,000 || Both Domains
+[/TABLE]
+
+
+[TABLE 15]
+Skill Cluster || Top Certifications || Package || Top Hiring Companies
+Industrial Automation & PLC || Siemens TIA, Rockwell PLC, Schneider || ₹8–18 LPA || Siemens, Schneider, Rockwell, Honeywell, ABB, Emerson
+DCS & Process Control || Honeywell DCS, Yokogawa, ABB 800xA || ₹9–18 LPA || Honeywell, Yokogawa, ABB, Reliance, IOCL, ONGC
+Power Systems Analysis || ETAP Power, Power World, MATLAB || ₹10–20 LPA || ABB, Siemens Energy, NTPC, Power Grid, Tata Power
+Energy Management || Schneider EcoStruxure || ₹8–16 LPA || Schneider Electric, ABB, Tata Power, Johnson Controls
+Power Electronics || MATLAB, TI Power, Infineon || ₹8–20 LPA || Texas Instruments, Analog Devices, Infineon, NXP, ST
+Electric Vehicles || EV Powertrain, BMS, EV Charging || ₹12–25 LPA || Tesla, Rivian, Tata Motors EV, Ather, Ola Electric, TVS
+Renewable Energy || Vestas, Siemens Gamesa, PVsyst || ₹9–20 LPA || Vestas, Siemens Gamesa, Adani Green, Tata Power, ReNew
+Grid Modernization || GE Grid Solutions, Siemens Smart Grid || ₹10–22 LPA || GE Grid Solutions, Siemens, ABB, Hitachi Energy
+[/TABLE]
+
+
+[TABLE 16]
+KPI || Target || Measurement
+Certification Pass Rate || > 50% (Year 1), > 65% (Year 3) || Per domain
+Faculty Certification Rate || 100% of assigned faculty certified || Annual
+Average Placement Package || ₹8–18 LPA || Annual (graduating batch)
+Top Performer Package || > ₹20 LPA for EV/Grid/Semiconductor cluster || Annual
+Industry Partnerships || 20+ active MoUs || Cumulative by 2028
+Lab Utilization Rate || > 75% active usage || Semester-wise
+Placement Rate || > 85% within 6 months of graduation || Annual
+Domain-wise Specialization || 100% students in one of two domains || Year 3 onward
+EV / Renewable Sub-Track Adoption || > 25% students pursue EV or Renewable sub-track || Year 3 onward
+[/TABLE]
+
+
+[TABLE 17]
+Career Role || Domain || Expected Package || Demand Outlook
+Industrial Automation Engineer || Domain 1 – Automation || ₹8–18 LPA || Very High
+PLC / SCADA Programmer || Domain 1 – Controls || ₹8–16 LPA || High
+DCS / Process Control Engineer || Domain 1 – Controls || ₹9–18 LPA || High
+Power Systems Engineer || Domain 2 – Power Systems || ₹10–20 LPA || Very High
+Protection & Relay Engineer || Domain 2 – Power Systems || ₹9–18 LPA || High
+Power Electronics Engineer || Domain 2 – Power Electronics || ₹8–20 LPA || High
+EV Powertrain Engineer || Domain 2 – Electric Vehicles || ₹12–25 LPA || Very High
+Battery Systems Engineer (BMS) || Domain 2 – EV / Energy Storage || ₹12–22 LPA || Emerging-High
+EV Charging Infrastructure Engineer || Domain 2 – EV Infrastructure || ₹10–20 LPA || Emerging
+Renewable Energy Engineer || Domain 2 – Renewables || ₹9–20 LPA || Very High
+Smart Grid Engineer || Domain 2 – Grid Systems || ₹10–22 LPA || High
+Grid Modernization Engineer || Domain 2 – Grid Systems || ₹10–22 LPA || Emerging-High
+Energy Manager || Domain 2 – Energy Systems || ₹8–16 LPA || Moderate-High
+[/TABLE]

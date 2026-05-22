@@ -1,0 +1,878 @@
+KL DEEMED TO BE UNIVERSITY
+Koneru Lakshmaiah Education Foundation
+Department of Computer Science & Engineering  |  Skill Development Centre
+CSE CERTIFICATION PATHWAYS
+& SKILL DEVELOPMENT
+STRATEGIC POLICY BOOK
+Stringent L0 – L3 Certification Framework
+Advanced & Regular Tracks  |  Placement Strategy  |  2026 – 2030
+COMPLETE CAREER PATHWAY GUIDE FOR 5,000+ CSE STUDENTS
+10 Specializations  |  176 Faculty  |  60+ Global Vendor Certifications
+Advanced + Regular Tracks  |  CRT Full Stack (MERN) Mandatory  |  ₹8 LPA+ Company Mapping
+LeetCode 100 / 200 / 300 Progression  |  GitHub Copilot + Claude Code (Mandatory)
+Version 4.0  |  Academic Year 2026 – 2027
+Issued by: Dean, Skill Development Centre
+Confidential — For Internal Use Only
+Table of Contents
+PART A  —  STRATEGIC POLICY & CERTIFICATION FRAMEWORK
+1.  Executive Summary & Vision	5
+2.  Stringent Certification Framework — L0 to L3	7
+3.  Priority Specializations & Master Overview	9
+4.  Mandatory LeetCode & Problem-Solving Requirements	12
+5.  CRT Full Stack (MERN) — Mandatory for All CSE Students	13
+6.  Mandatory AI Coding Tools (GitHub Copilot + Claude Code)	15
+7.  Cross-Specialization Certification Policy	17
+8.  Compliance, Accountability & Governance	18
+PART B  —  PRIORITY SPECIALIZATIONS (HIGHLIGHTED FOCUS)
+9.  Priority 1 — Artificial Intelligence & Machine Learning	20
+10.  Priority 2 — Generative AI, LLMs & Agentic AI	24
+11.  Priority 3 — Cyber Security & Ethical Hacking	28
+12.  Priority 4 — Cloud Computing (AWS / Azure / GCP)	32
+PART C  —  ADDITIONAL SPECIALIZATIONS (L0 – L3 PATHWAYS)
+13.  Full Stack Development	36
+14.  Data Science & Analytics	38
+15.  Game Development & Interactive Media	40
+16.  Blockchain, Web3 & Smart Contracts	42
+17.  Networking & Infrastructure	44
+18.  Programming, DSA & Software Engineering	46
+PART D  —  PLACEMENT STRATEGY & COMPANY MAPPING
+19.  Four-Year Certification Roadmap	48
+20.  Pyramid Distribution Model (L0–L3)	50
+21.  Master Distribution Table — Students × Faculty × Level	51
+22.  Certification → Company → Salary Mapping (₹8 LPA+)	53
+23.  Faculty Training Requirements	56
+24.  Budget & Fund Planning	57
+PART E  —  GOVERNANCE, KPIs & IMPLEMENTATION
+25.  Governance Structure & KPIs	59
+26.  Future Technology Career Roles (2026 – 2035)	60
+27.  Five-Phase Implementation Roadmap (2026 – 2030)	61
+28.  Placement Impact Projections	62
+29.  Conclusion & Strategic Recommendations	63
+PART A
+STRATEGIC POLICY &
+CERTIFICATION FRAMEWORK
+Vision  •  Objectives  •  Framework  •  Tools  •  Governance
+1. Executive Summary & Vision
+1.1 Preamble
+This Strategic Policy Book establishes a stringent, industry-aligned certification framework for the Department of Computer Science & Engineering at KL Deemed to be University. Covering 5,000+ CSE students across all programs, this document mandates a structured L0 – L3 certification pathway with Advanced and Regular tracks across 10 technology specializations, integrates mandatory Full Stack (MERN) training for every CSE student through CRT, and aligns every recommended certification with global industry recognition and companies offering packages of ₹8 LPA and above.
+This revision (Version 4.0) reflects the Department's firm position that only globally recognized vendor certifications will be accepted toward the SDC framework. MOOC-based certificates (Coursera, edX, Udemy, and other platform-issued course certificates) and free foundation badges are explicitly excluded from the formal certification credit framework. Every certification listed in this book is a paid, proctored, globally recognized credential issued by a primary technology vendor (AWS, Azure, Google Cloud, Cisco, CompTIA, Oracle, Red Hat, Unity, NVIDIA, MongoDB, Databricks, and equivalent).
+1.2 Vision Statement
+To establish KL University's Computer Science & Engineering department as a nationally benchmarked center of excellence — producing globally certified, industry-ready graduates who command an average placement package of ₹10 – 15 LPA, with top performers reaching ₹30 – 50 LPA in AI, GenAI, Cyber Security, and Cloud Computing specializations.
+1.3 Key Strategic Objectives
+Stringent Certification Mandate — Every CSE student must complete the prescribed L0 – L3 certification sequence in their chosen specialization. Only paid, global vendor certifications qualify.
+Priority Specializations — Four specializations — AI/ML, Generative AI, Cyber Security, and Cloud Computing — are designated as priority tracks receiving dedicated resources and industry partnerships.
+Mandatory Full Stack for All — Every CSE student, regardless of specialization, must complete Full Stack Development (MongoDB + Node.js + React) as part of CRT. This is non-negotiable for placement eligibility.
+Advanced + Regular Tracks — Each specialization offers two parallel certification tracks. Advanced for students targeting premium ₹15 LPA+ placements; Regular for students targeting stable ₹8 – 12 LPA placements.
+LeetCode Progression — Year 1: 100+ problems | Year 2: 200+ problems | Year 3: 300+ problems. Verified via LeetCode profile audit by department coordinators.
+AI Coding Fluency — GitHub Copilot (Year 1) and Claude Code (Year 2+) are mandatory. Demonstrated proficiency is required by Semester 3.
+Faculty First — All 176 assigned faculty must be certified at their designated level before the student drive begins in that domain.
+Placement Uplift — Raise the average CSE placement package from ₹5 – 7 LPA to ₹10 – 15 LPA by 2030, with ≥ 90% placement rate within 6 months of graduation.
+Industry Partnerships — Build 50+ active industry MoUs for certification sponsorship, guest lectures, internships, and direct placement pipelines.
+1.4 Current vs. Target Placement Impact
+2. Stringent Certification Framework — L0 to L3
+The SDC framework mandates a four-level certification pathway. Every CSE student must complete certifications progressively from L0 upward in their chosen specialization. Each specialization offers two parallel tracks — Advanced (for students targeting premium placements) and Regular (for students targeting stable industry placements). The levels are defined as follows:
+2.1 Certification Levels
+2.2 Advanced vs. Regular Track Philosophy
+Every specialization offers two parallel pathways. Students choose their track based on academic performance, career ambition, and prerequisite competencies. The track choice is formally recorded in the SDC student portal at the beginning of each academic year and reviewed semesterly.
+2.3 Exclusions from the SDC Framework
+Not counted toward SDC certification credit: MOOC-platform-issued certificates (Coursera specialization certificates, edX MicroMasters, Udemy, Udacity nanodegrees, Great Learning, Simplilearn, Internshala, LinkedIn Learning), online course completion badges, free foundation badges (even from major vendors such as Azure AZ-900 and AWS introductory badges are counted only as prerequisite study material, not as formal SDC credit), and any credentials that do not require a proctored vendor examination.
+Accepted as formal SDC credit: only paid, proctored, globally recognized vendor certifications issued directly by the primary technology vendor (AWS, Microsoft Azure, Google Cloud, Cisco, CompTIA, Oracle, Red Hat, VMware, NVIDIA Deep Learning Institute paid tracks, MongoDB University paid exams, Databricks certifications, EC-Council, Offensive Security, HashiCorp, CNCF, Linux Foundation paid exams, Unity, and equivalent).
+3. Priority Specializations & Master Overview
+The CSE department has identified four priority specializations based on market demand, salary trajectories, industry partnership strength, and future job-market projections through 2030. These priority domains receive dedicated resources including enhanced faculty training, industry-sponsored certification vouchers, preferred lab infrastructure, and targeted placement drives with premier product companies.
+3.1 Four Priority Specializations
+3.2 Master Overview — All 10 Specializations
+The following table summarizes all 10 CSE specializations. Priority specializations are highlighted in the left column.
+★ = Priority Specialization (see Part B for detailed L0 – L3 pathways and full company mapping)
+4. Mandatory LeetCode & Problem-Solving Requirements
+Non-Negotiable Requirement: All CSE students, regardless of specialization or track, must complete the LeetCode problem-solving milestones listed below. This requirement is mandatory for placement eligibility and is independent of the specialization-specific L0 – L3 certifications.
+4.1 Year-wise LeetCode Targets
+4.2 Verification & Evidence
+Students must submit LeetCode profile screenshots with verified timestamps to the SDC portal.
+Department coordinators conduct periodic audits; discrepancies are escalated to the Dean, SDC.
+LeetCode profile URL is linked to the student's SDC dashboard and mirrored to placement CRM.
+Weekly automated email reports flag students below their year-wise target.
+Students falling below the target by Semester 6 are flagged for placement-readiness review.
+4.3 Supplementary Problem-Solving Platforms
+While LeetCode is the primary mandated platform, students are encouraged to supplement practice on Codeforces (rated contests), CodeChef (DSA ladders), AtCoder (algorithmic contests), and HackerRank (company-specific assessments). Only LeetCode is used for SDC-mandated audit purposes.
+5. CRT Full Stack (MERN) — Mandatory for All CSE Students
+Policy Change from Version 3: The earlier WTN (Web Technology Networking) CRT track has been replaced with Full Stack Development (MongoDB + Express.js + React + Node.js) for all CSE students across every branch. This applies regardless of specialization. Every CSE graduate will demonstrate working proficiency in building, deploying, and maintaining a full-stack MERN application by the end of Year 3.
+5.1 Scope — Who Is Covered
+All CSE students across every CSE branch (CSE, CSE-AI, CSE-DS, CSE-CS, CSE-BT, CSE-IoT, CSE-SE).
+Both Advanced and Regular track students.
+Covers roughly 5,000 students across the B.Tech CSE cohort.
+5.2 CRT Full Stack Certification Stack
+5.3 Required Capstone Deliverable
+By the end of Semester 6, every CSE student must submit a production-ready MERN application with the following minimum components: (i) MongoDB schema design with at least 5 collections and appropriate indexing; (ii) Node.js + Express REST API with JWT authentication, role-based access control, and input validation; (iii) React front-end with responsive design, state management (Redux Toolkit or Context API), and form validation; (iv) Docker-based deployment; (v) CI/CD pipeline on GitHub Actions; (vi) complete README with architecture diagram and API documentation. The project must be pushed to a public GitHub repository and linked in the student's SDC portfolio.
+5.4 Follow-up CRT Enterprise Tools (3rd Year, Choose One)
+After completing Stages 1 – 3 of the MERN track, CRT students in 3rd Year must additionally complete one enterprise tool certification from the list below. These tools commonly appear in campus drives from consulting and enterprise companies.
+MuleSoft certification (MuleSoft Certified Developer – Level 1) is optional and may be pursued only after successful completion of the MERN track and one primary + one follow-up enterprise certification.
+6. Mandatory AI Coding Tools
+All CSE students must demonstrate working proficiency in AI-assisted coding tools by Semester 3. The Department recognizes GitHub Copilot as the industry-standard daily driver and Claude Code as the advanced agentic coding environment for specialists. These tools are not optional, and proficiency is assessed in both internal evaluations and mock interviews.
+6.1 GitHub Copilot — Primary (All 5,000 Students)
+GitHub Copilot is available free of charge to all students through the GitHub Student Developer Pack. It integrates natively with VS Code, JetBrains, Eclipse, Xcode, the browser, and the CLI. Agent Mode enables autonomous multi-file editing, terminal execution, auto-fix, and self-healing. Coding Agent runs in the background via GitHub Actions and can create pull requests from GitHub issues. Multi-model support (Claude, GPT-4o, Gemini, Grok) lets students compare model outputs. MCP protocol enables enterprise tool integration across GitHub, Jira, Slack, databases, and APIs. Proficiency with Copilot is now an expected skill in most industry hiring interviews.
+6.2 Claude Code — Advanced (Year 2+ Specialists)
+Claude Code is a terminal-native agentic coding tool available via Claude Pro ($20/month) or Anthropic API. It offers deep codebase understanding without manual context, a sub-agent architecture supporting up to 10 parallel agents, 300+ MCP integrations, CLAUDE.md project configuration for coding standards and architecture rules, and a Hooks system for automated formatting, linting, security scanning, and CI/CD workflows. It is cross-IDE compatible with VS Code, Cursor, Windsurf, and JetBrains. For Advanced-track students targeting ₹30 LPA+ GenAI and MLOps roles, Claude Code fluency is a significant differentiator.
+6.3 Year-by-Year AI Tool Progression
+7. Cross-Specialization Certification Policy
+Students who have not obtained L2 or L3 certifications in their primary specialization may, with prior approval, pursue L2/L3 certifications from a different specialization. This flexibility enables students to broaden their expertise while maintaining the required certification depth.
+7.1 Conditions
+Prior written approval must be obtained from the Department HOD and the Dean, SDC.
+Cross-specialization certifications are permitted only at L2 and L3 levels.
+L0 and L1 certifications must be completed within the student's own primary specialization.
+All cross-specialization certifications must be documented in the SDC portal with evidence.
+Faculty mentors are required to submit a feasibility note before approval is granted.
+Certifications must be from the approved global vendor list in this policy book.
+7.2 Recommended Cross-Specialization Combinations
+8. Compliance, Accountability & Governance
+8.1 Student Obligations
+All prescribed certifications are mandatory per the year-wise timeline.
+Certification proofs (PDF certificate + verification URL) must be uploaded to the SDC portal within 7 days of completion.
+Certification status is mirrored to the placement CRM and visible to recruiters.
+Failure to complete certifications by the deadline triggers a remedial pathway and may impact placement eligibility.
+8.2 Faculty Obligations
+Every faculty assigned to a specialization must achieve at least L1 certification before teaching that level.
+L2 and L3 faculty must hold the corresponding level certifications to supervise capstone projects.
+Faculty mentors guide students through track selection, examination scheduling, and examination readiness.
+Annual faculty certification refresh is mandatory for vendor re-certification cycles.
+8.3 Departmental Obligations
+The SDC conducts quarterly reviews of student certification progress per specialization.
+Non-compliance cases are escalated to the Dean of Academics.
+Department coordinators maintain audit logs for every student across the 4-year journey.
+Industry Advisory Board reviews certification relevance every 6 months and updates the policy book annually.
+8.4 Governance Structure
+This framework is issued by the Office of the Dean, Skill Development Centre, KL Deemed to be University, Vijayawada, for Academic Year 2026 – 2027 and remains in force until superseded.
+PART B
+PRIORITY SPECIALIZATIONS
+Focused L0 – L3 Pathways (Advanced & Regular)
+AI & ML  •  Generative AI  •  Cyber Security  •  Cloud Computing
+Every certification listed is paid, proctored, globally recognized
+Company mappings shown for ₹8 LPA+ placements only
+9. Priority 1 — Artificial Intelligence & Machine Learning ★
+AI & ML is the foundational specialization for students targeting roles in machine learning engineering, applied ML research, and ML platform engineering. The domain commands premium salaries across product companies, AI-first startups, and enterprise AI divisions.
+9.1 Certification Pathway (L0 – L3, Advanced + Regular Tracks)
+9.2 Tools & Step-by-Step Preparation
+9.3 Capstone Project
+Build an end-to-end ML pipeline including data ingestion, feature store, model training with experiment tracking, A/B deployment, and production monitoring. Submission requires deployment on AWS SageMaker, Google Vertex AI, or Azure ML, along with Kubeflow or MLflow pipeline artifacts, a technical report, and a deployed inference endpoint.
+9.4 Certification → Company Mapping (₹8 LPA+)
+10. Priority 2 — Generative AI, LLMs & Agentic AI ★
+Generative AI is the fastest-growing specialization in the industry. LLM engineers, RAG developers, agentic AI architects, and prompt optimization specialists are in acute demand. The Department positions GenAI as the flagship specialization for students aspiring to premium ₹40 LPA+ roles.
+10.1 Certification Pathway (L0 – L3, Advanced + Regular Tracks)
+10.2 Tools & Step-by-Step Preparation
+10.3 Capstone Project
+Build a production RAG application with multi-agent orchestration using LangGraph or CrewAI, a managed vector database (Pinecone or Weaviate), a fine-tuned open-source LLM (via LoRA or QLoRA), an evaluation pipeline (RAGAS or equivalent), and an agentic workflow with tool-use via MCP servers. The application must be deployed to cloud and demonstrate sub-2-second p95 latency on standard retrieval queries.
+10.4 Certification → Company Mapping (₹8 LPA+)
+11. Priority 3 — Cyber Security & Ethical Hacking ★
+Cyber Security specialists are in critical shortage across BFSI, healthcare, public sector, and enterprise IT. With DPDPA 2023 and CERT-In mandates driving compliance hiring, certified penetration testers, SOC analysts, cloud security engineers, and CISO-track professionals command premium salaries.
+11.1 Certification Pathway (L0 – L3, Advanced + Regular Tracks)
+11.2 Tools & Step-by-Step Preparation
+11.3 Capstone Project
+Conduct a full penetration test on a simulated enterprise network comprising web applications, internal network services, Active Directory, and cloud infrastructure. Deliverables: reconnaissance report, vulnerability assessment, exploitation walkthrough with proof-of-concept scripts, executive summary, and remediation recommendations. The report must follow CVSS scoring and MITRE ATT&CK framework mapping.
+11.4 Certification → Company Mapping (₹8 LPA+)
+12. Priority 4 — Cloud Computing (AWS / Azure / GCP) ★
+Cloud Computing is the broadest and most consistently hiring specialization. Every product, enterprise, and service company hires Cloud Engineers across development, operations, and architecture. Multi-cloud fluency is the differentiator for senior roles.
+12.1 Certification Pathway (L0 – L3, Advanced + Regular Tracks)
+12.2 Tools & Step-by-Step Preparation
+12.3 Capstone Project
+Build a multi-cloud infrastructure deploying microservices across AWS, Azure, and GCP with auto-scaling, CI/CD pipelines, centralized observability (Prometheus + Grafana + ELK), secret management (HashiCorp Vault), and infrastructure-as-code (Terraform). Deliverables: architecture diagrams, Terraform modules, Helm charts, CI/CD pipelines, cost report, and a post-incident runbook.
+12.4 Certification → Company Mapping (₹8 LPA+)
+PART C
+ADDITIONAL SPECIALIZATIONS
+L0 – L3 Certification Pathways
+Full Stack  •  Data Science  •  Game Dev  •  Blockchain  •  Networking  •  Programming
+13. Full Stack Development
+Full Stack Development is both a standalone specialization and a mandatory CRT component for all CSE students. Those selecting it as their primary specialization pursue deeper certifications in enterprise frameworks (Spring Boot, Red Hat EAP) and advanced database tiers.
+13.1 Certification Pathway (L0 – L3)
+13.2 Capstone Project
+Build a production-grade MERN or Java Spring Boot application with authentication (OAuth2/JWT), role-based access control, RESTful APIs, real-time features (WebSockets or SSE), Docker deployment, CI/CD via GitHub Actions, comprehensive test coverage (80%+), and API documentation (OpenAPI/Swagger).
+13.3 Certification → Company Mapping (₹8 LPA+)
+14. Data Science & Analytics
+Data Science specialists apply statistical modeling, machine learning, and business analytics to solve real-world problems across BFSI, retail, healthcare, and consumer internet. The track emphasizes hands-on experience with industry-standard platforms (Databricks, Snowflake, SAS).
+14.1 Certification Pathway (L0 – L3)
+14.2 Capstone Project
+Build a complete data science pipeline: exploratory data analysis, feature engineering, model comparison across 3+ algorithms, dashboard visualization (PowerBI or Tableau), A/B testing framework, and deployed inference endpoint. Dataset must be real-world (Kaggle competition-scale or partner-provided).
+14.3 Certification → Company Mapping (₹8 LPA+)
+15. Game Development & Interactive Media
+Game Development covers Unity, Unreal Engine, 3D art pipelines, and interactive media. Graduates target both the domestic gaming industry (Nazara, Dream11, Games24x7) and international studios.
+15.1 Certification Pathway (L0 – L3)
+15.2 Capstone Project
+Build a multiplayer 3D game with physics, AI enemies, networked multiplayer, VR support, and publish on itch.io or Steam (early access). Deliverables: gameplay trailer, design document, technical postmortem, and playable build.
+15.3 Certification → Company Mapping (₹8 LPA+)
+16. Blockchain, Web3 & Smart Contracts
+Blockchain developers build decentralized applications, smart contracts, and Web3 infrastructure. The track emphasizes Ethereum, Hyperledger, and emerging Layer-2 technologies.
+16.1 Certification Pathway (L0 – L3)
+16.2 Capstone Project
+Build a DeFi application with smart contracts, token economics, NFT integration, cross-chain bridge, and a security audit report. Deploy on Ethereum testnet and Polygon. Deliverables: Solidity contracts, front-end DApp, audit report, tokenomics paper.
+16.3 Certification → Company Mapping (₹8 LPA+)
+17. Networking & Infrastructure
+Networking specialists engineer, operate, and secure enterprise and telco-grade networks. The track emphasizes Cisco and Juniper as the two dominant global vendor ecosystems.
+17.1 Certification Pathway (L0 – L3)
+17.2 Capstone Project
+Design and implement a complete enterprise network including VLAN segmentation, OSPF/BGP routing, firewall policies, site-to-site VPN, SDN controller deployment, and centralized monitoring. Documentation must include design rationale, configuration files, and incident response playbooks.
+17.3 Certification → Company Mapping (₹8 LPA+)
+18. Programming, DSA & Software Engineering
+The Programming specialization is the foundational bedrock for every CSE student. All 5,000 students follow the mandatory LeetCode progression from Year 1 onward. Those selecting Programming as their primary specialization pursue advanced language-vendor certifications and framework mastery.
+18.1 Certification Pathway (L0 – L3)
+18.2 Capstone Project
+Build a multi-module application demonstrating SOLID principles, 15+ design patterns, comprehensive unit + integration tests (80%+ coverage), CI/CD, and clean architecture. The project must be peer-reviewed and accompanied by an architectural decision record (ADR) log.
+18.3 Certification → Company Mapping (₹8 LPA+)
+PART D
+PLACEMENT STRATEGY
+& COMPANY MAPPING
+Roadmap  •  Distribution  •  Mapping  •  Faculty  •  Budget
+19. Four-Year Certification Roadmap
+Every CSE student follows a four-year structured roadmap. The Year-wise milestones below are mandatory and tracked on the SDC portal. Specialization-specific certifications layer on top of the common foundations.
+19.1 Year-wise Roadmap
+19.2 Year 1 Detailed Milestones (All Students)
+GitHub Copilot enabled and used daily from Week 2 of Semester 1.
+Linux terminal, Git workflow, and basic Bash scripting mastered by Sem 1 mid-term.
+Python or C++ as primary programming language; Object-Oriented Programming covered by Sem 2.
+LeetCode account created in Week 1; 100 problems by end of Year 1.
+Foundational AWS / Azure / GCP cloud account created with free-tier exploration.
+AWS CCP / Azure AZ-900 / GCP CDL completed as preparation for L0 vendor cert.
+First L0 vendor cert taken by Sem 2 end (per chosen specialization).
+19.3 Year 2 Detailed Milestones (All Students)
+CRT MERN Stage 1 begins — MongoDB Associate Developer by end of Sem 3.
+CRT MERN Stage 2 — MongoDB Associate Dev for Node.js by end of Sem 4.
+Cloud L1 cert (AWS SAA / Azure AZ-104) by end of Year 2.
+Specialization L1 vendor cert in chosen track.
+Claude Code introduced; Agent Mode + MCP servers explored.
+LeetCode milestone: 200 problems with Easy + Medium + initial Hard.
+First open-source contribution (any project, documented in portfolio).
+19.4 Year 3 Detailed Milestones (All Students)
+CRT MERN Stage 3 — MongoDB Professional Developer by Sem 5.
+Enterprise CRT cert — Workday OR ServiceNow CSA OR Salesforce ADM-201 (one mandatory).
+Specialization L2 vendor cert.
+Capstone project initiated; production deployment by Sem 6.
+LeetCode milestone: 300 problems with strong Hard-tier coverage.
+Mock placement drive performance reviewed by SDC.
+19.5 Year 4 Detailed Milestones
+Specialization L3 vendor cert (Advanced track) or premium L2/L3 (Regular track).
+Industry internship (mandatory; 8 – 12 weeks).
+Capstone project completed, defended, published on GitHub.
+Placement drives — minimum 5 product company applications.
+Optional: research paper submission (Advanced track expectation).
+20. Pyramid Distribution Model (L0 – L3)
+Realistic certification distribution follows a pyramid model. L0 has 100% participation since it is mandatory. Higher levels have progressively narrower student funnels reflecting industry-typical depth distributions.
+20.1 Pyramid Model
+These percentages are aspirational for the 2026 – 2030 strategic horizon. Year 1 (2026 – 2027) baseline expectations are L0: 100%, L1: 50%, L2: 25%, L3: 10%. Annual targets uplift by 5 – 10 percentage points per level.
+21. Master Distribution Table — Students × Faculty × Level
+The table below maps each specialization to its total student strength, faculty allocation, and projected student counts at each certification level by 2030.
+* Programming/DSA covers all 5,000 students as a universal foundational track. Specialization counts above are mutually exclusive.
+★ = Priority Specialization (additional faculty support and infrastructure investment).
+22. Master Certification → Company → Salary Mapping (₹8 LPA+)
+The following consolidated mapping summarizes how each level of certification across the 10 specializations translates to target companies and expected CTC. Only companies offering ₹8 LPA+ are listed. This is a company shortlist for placement coordinators and Domain Certification Leads.
+22.1 By Level — Cross-Specialization Snapshot
+22.2 Top 50 Target Companies (₹10 LPA+ Drives)
+23. Faculty Training Requirements
+Faculty are the cornerstone of certification success. Every faculty member assigned to a specialization must achieve their L1 (or higher) certification before commencing student instruction at that level. The Department targets 100% faculty certification across all 10 specializations by Q4 2027.
+24. Budget & Fund Planning
+The four-year budget below covers certification examination vouchers, faculty training, lab infrastructure, exam-prep platform subscriptions, and industry partnership fees. Per-domain allocations are aligned to student strength and certification cost intensity.
+24.1 Year-wise Total Budget
+Cumulative 4-Year Investment: ₹23.2 Cr  |  Per-student average annual investment: ~₹11,600  |  Expected ROI through placement uplift: 8 – 12× over 4 years
+24.2 Funding Sources
+University General Budget (60%)
+Industry Partnership Sponsorships — AWS, Microsoft, Google Cloud, Cisco, NVIDIA Inception (25%)
+Student Co-pay (15%) — significantly subsidized exam vouchers; full scholarships for top performers
+Special grants — ANRF, NMEICT, AICTE, PMKVY Tech for advanced labs (project-based)
+PART E
+GOVERNANCE, KPIs &
+IMPLEMENTATION ROADMAP
+Future Roles  •  5-Phase Roadmap  •  KPIs  •  Conclusion
+25. Governance Structure & KPIs
+The KPIs below define quantitative success metrics for the strategic horizon. Each KPI is owned by a designated body, reviewed quarterly, and reported to the Vice-Chancellor's office annually.
+26. Future Technology Career Roles (2026 – 2035)
+Industry analysts and top recruiters consistently identify the following technology roles as high-growth career destinations through 2035. The CSE certification framework is engineered to feed graduates into these roles.
+★ = Direct mapping to one of the four priority specializations (AI/ML, GenAI, Cyber, Cloud).
+27. Five-Phase Implementation Roadmap (2026 – 2030)
+The strategic implementation is structured across five phases, each spanning 12 to 18 months. Each phase has clearly defined deliverables, success criteria, and exit gates that must be met before moving to the next phase.
+Phase 1 — Foundation (Q1 – Q2 2026)
+Finalize policy book v4.0 and disseminate to all faculty and students.
+Complete faculty certification baseline audit; identify training gaps.
+Roll out GitHub Copilot to 100% of CSE students.
+Initiate AWS / Microsoft / NVIDIA / MongoDB academic alliance MoUs.
+Pilot certification voucher program with 500 students across 3 specializations.
+Activate SDC portal for certification tracking and student dashboards.
+Launch first cohort of LeetCode bootcamp for Year 1 students.
+Phase 2 — Pilot (Q3 – Q4 2026)
+Scale certification voucher program to 2,000 students.
+Complete L1 faculty certification for all 4 priority specializations.
+Launch CRT MERN program for first Year-2 cohort (1,200 students).
+Onboard Claude Code for top 1,000 Advanced-track students.
+Conduct first quarterly Industry Advisory Board meeting.
+First placement drive with new framework — set baseline metrics.
+Establish AI/ML Center of Excellence and Cyber Range labs.
+Phase 3 — Scale-Up (2027 – 2028)
+100% certification voucher coverage for all 5,000 CSE students.
+Achieve 100% faculty L1 certification across all 10 specializations.
+Launch L2 capstone projects across all priority specializations.
+Onboard 30+ industry MoUs covering certifications, internships, placements.
+Implement automated certification verification via vendor APIs.
+First batch of L3 students places at premium product companies.
+Launch international exchange/fellowship program with 3 partner universities.
+Phase 4 — Optimization (2029)
+Optimize curriculum based on placement and certification data feedback.
+Increase L3 student count to 20% of L2 cohort.
+Cross-specialization L2/L3 certifications operational at scale.
+Average placement package targeting ₹12 LPA range.
+Launch student startup incubation specifically for AI/GenAI ventures.
+Publish departmental research outputs in top venues (NeurIPS, ICML, USENIX).
+Phase 5 — Excellence (2030)
+Average placement package reaches ₹10 – 15 LPA target.
+11% of cohort graduates with L3 expert certification.
+CSE department recognized among top 5 nationally for placement quality.
+Top performers placed in FAANG and AI-first product companies.
+50+ active industry partnerships fueling continuous curriculum updates.
+Publish updated Strategic Policy Book v5.0 for 2030 – 2034 horizon.
+28. Placement Impact Projections
+The following projections estimate the placement outcomes by 2030 assuming successful implementation of the strategic framework. Calculations are based on the master distribution table (Section 21), expected industry hiring patterns, and pyramid certification distribution.
+28.1 Projected Placement Distribution by 2030
+28.2 Strategic Outcomes by 2030
+Average CSE placement package: ₹10 – 15 LPA (vs ₹5 – 7 LPA baseline).
+Top 5% students placing at ₹30 – 50+ LPA in FAANG / AI-first companies.
+25% of students placing at ₹15+ LPA premium product companies.
+≥ 90% placement rate within 6 months of graduation.
+100% mandatory CRT MERN compliance ensures every graduate has full-stack proficiency.
+551 students annually achieving L3 expert certification.
+100% faculty certification across all 10 specializations.
+29. Conclusion & Strategic Recommendations
+29.1 Strategic Summary
+This Strategic Policy Book establishes a comprehensive, stringent framework for transforming the CSE department at KL Deemed to be University into a globally benchmarked center of certification and placement excellence. By mandating only paid global vendor certifications, integrating Full Stack (MERN) as a universal CRT requirement, and prioritizing four high-growth specializations — AI/ML, Generative AI, Cyber Security, and Cloud Computing — the Department is positioned to fundamentally shift student outcomes over the 2026 – 2030 horizon.
+The framework deliberately excludes MOOC-based and free-tier credentials from formal SDC credit. This is a stringent but necessary stance: industry hiring increasingly distinguishes proctored global certifications from completion certificates. By aligning SDC standards with industry recognition, the Department ensures graduates are credentialed at parity with peer institutions globally.
+29.2 Critical Success Factors
+Dean SDC and HOD CSE jointly commit to weekly progress reviews during Phase 1.
+Faculty certification must reach 100% by Q4 2027 — non-negotiable timeline.
+CRT MERN must achieve 80%+ completion rate by 2027 batch.
+Industry partnerships must be active and producing measurable placement outcomes.
+Annual policy review with student and recruiter feedback to refresh certifications.
+Adequate budget commitment from University leadership across the 4-year horizon.
+29.3 Recommendations to University Leadership
+Approve the four-year ₹23.2 Cr budget commitment for the CSE certification program.
+Authorize the Dean SDC to negotiate enterprise agreements with AWS, Microsoft, Google, NVIDIA, MongoDB, Cisco, CompTIA, Databricks, and Red Hat.
+Constitute the Industry Advisory Board with 10 – 15 senior industry representatives.
+Allocate dedicated GPU infrastructure for AI/ML and GenAI specializations (Phase 1 priority).
+Establish dedicated Cyber Range and SOC simulation labs by Q4 2026.
+Set up a placement cell sub-committee specifically for premium product company outreach.
+Mandate annual review of this policy book with formal sign-off by the Vice-Chancellor.
+29.4 Closing Statement
+This Strategic Policy Book is a binding framework for academic year 2026 – 2027 and remains in force for the strategic horizon 2026 – 2030. It supersedes Version 3.0 (the 15-domain framework) and all earlier policy documents on certification matters. The 10-specialization L0 – L3 model with Advanced and Regular tracks, mandatory CRT Full Stack MERN, and ₹8 LPA+ company mapping defines the new operating standard for the CSE Department at KL University.
+Issued by:
+Office of the Dean, Skill Development Centre
+Department of Computer Science & Engineering
+KL Deemed to be University, Vijayawada
+Academic Year 2026 – 2027  |  Version 4.0
+— END OF DOCUMENT —
+
+[TABLE 0]
+ || 
+[/TABLE]
+
+
+[TABLE 1]
+Metric || Current (Without Certification) || Target (With Stringent Framework)
+Average Package || ₹5 – 7 LPA || ₹10 – 15 LPA
+Top 10% Performers || ₹8 – 12 LPA || ₹30 – 50 LPA
+Placement Rate (6 months) || ≈ 75% || ≥ 90%
+Global Certification Rate || < 5% || > 60%
+Industry-Ready Graduates || Low || High
+Full Stack (MERN) Proficiency || Uneven / Optional || 100% Mandatory
+[/TABLE]
+
+
+[TABLE 2]
+Level || Stage || Purpose || Examples of Global Vendor Certifications || Target CTC
+L0 || Foundation | (Year 1) || Entry-level vendor certifications establishing core domain fundamentals || AWS Cloud Practitioner, Cisco CCST, MongoDB Associate Developer, CompTIA Security+ || ₹8 – 10 LPA
+L1 || Intermediate | (Year 2) || Associate-level certifications demonstrating applied, hands-on skills || AWS SA Associate, Azure AI Engineer, CCNA, MongoDB Associate Dev (Node.js), CompTIA PenTest+ || ₹10 – 18 LPA
+L2 || Advanced | (Year 3) || Professional-grade certifications validating specialized expertise || CKAD, GCP Prof ML Engineer, EC-Council CEH v13, Databricks GenAI Prof, MongoDB Prof Developer || ₹15 – 30 LPA
+L3 || Expert | (Year 3 – 4) || Specialist certifications for industry leadership and architect-level roles || AWS DevOps Engineer Pro, Azure DevOps (AZ-400), OSCP, AWS ML Specialty, Spring Professional || ₹30 – 50+ LPA
+[/TABLE]
+
+
+[TABLE 3]
+Dimension || Advanced Track || Regular Track
+Student Profile || Top 40 – 50% of the cohort; CGPA ≥ 8.0; strong problem-solving; demonstrated project work || Core 50 – 60% of the cohort; CGPA 6.5 – 8.0; steady progression; foundational competency
+Placement Target || ₹15 – 50+ LPA  |  Product companies, FAANG, AI-first startups || ₹8 – 15 LPA  |  Mid-tier product + top service companies
+Certification Rigor || Premium vendor certifications (e.g., AWS Pro, OSCP, NVIDIA Advanced DL) || Associate-tier vendor certifications (e.g., AWS SAA, CCNA, CompTIA Security+)
+AI Tools Expectation || GitHub Copilot + Claude Code (daily driver), MCP servers, custom agents || GitHub Copilot (primary), basic prompt engineering, agent mode familiarity
+LeetCode Target || 500+ problems including Hard tier; consistent weekly practice || 300+ problems (Easy + Medium as per mandate)
+Capstone Expectation || Industry-sponsored project with production deployment || Departmental capstone with full documentation and viva
+[/TABLE]
+
+
+[TABLE 4]
+Priority Specialization || Why Priority? || Expected CTC (Specialist+)
+1. AI & Machine Learning || Highest sustained demand; cross-industry applicability; core building block for GenAI || ₹15 – 35 LPA
+2. Generative AI, LLMs & Agentic AI || Explosive growth; ₹45 LPA+ packages common; shortage of qualified engineers in India || ₹18 – 50 LPA
+3. Cyber Security & Ethical Hacking || Regulatory mandates (DPDPA, CERT-In) driving demand; CISO-track roles highly paid || ₹15 – 30 LPA
+4. Cloud Computing (Multi-Cloud) || Every product & enterprise company hires Cloud Engineers; Architect roles reach ₹30 LPA+ || ₹12 – 30 LPA
+[/TABLE]
+
+
+[TABLE 5]
+Specialization || Salary (India) || Salary (US) || Students || Faculty || Key Anchor Certifications
+★ AI & Machine Learning || ₹8 – 35 LPA || $100 – 190K || 900 || 14 || NVIDIA DLI DL, GCP Prof ML, AWS ML Specialty
+★ Generative AI & LLMs || ₹10 – 45 LPA || $120 – 220K || 700 || 14 || NVIDIA GenAI/RAG, DASAC GenAI, Databricks GenAI
+★ Cyber Security || ₹8 – 30 LPA || $85 – 170K || 600 || 16 || CompTIA Sec+/PenTest+, CEH v13, OSCP
+★ Cloud Computing || ₹8 – 30 LPA || $90 – 180K || 1200 || 20 || AWS SAA/DVA, Azure AZ-104/400, GCP ACE/PCA
+Full Stack Development || ₹8 – 28 LPA || $85 – 165K || 600 || 12 || MongoDB Associate/Prof, Red Hat EAP, Spring Prof
+Data Science & Analytics || ₹8 – 30 LPA || $90 – 170K || 500 || 10 || DASAC Data Analyst, Databricks DE Associate, SAS
+Game Development || ₹8 – 20 LPA || $70 – 140K || 200 || 4 || Unity Certified Assoc/Prof Programmer
+Blockchain & Web3 || ₹8 – 20 LPA || $70 – 140K || 200 || 5 || Certified Blockchain Dev/Architect, ConsenSys
+Networking & Infrastructure || ₹8 – 18 LPA || $65 – 120K || 100 || 4 || Juniper JNCIA, Cisco CCNA/CCNP
+Programming, DSA & SE || ₹8 – 25 LPA || $80 – 160K || 5000 || 30 || Oracle Java SE 11/17, Python PCAP, Spring Prof
+TOTAL || — || — || 5,000 || 129+ || Each student certifies in 1 specialization + mandatory Full Stack
+[/TABLE]
+
+
+[TABLE 6]
+Academic Year || Minimum Target || Difficulty Mix || Audit Frequency
+1st Year || 100+ problems || Easy (70) + Medium (30) || End of each semester
+2nd Year || 200+ problems || Easy (80) + Medium (100) + Hard (20) || Monthly + Semester
+3rd Year (CRT) || 300+ problems || Easy (80) + Medium (180) + Hard (40) || Bi-weekly + Placement drives
+4th Year (Advanced Track) || 500+ problems || Full mix, Hard-tier focus || Mock interview rotation
+[/TABLE]
+
+
+[TABLE 7]
+Stage || Primary Global Certification || Cost (USD / INR) || Year Target
+Stage 1 — Database || MongoDB Associate Developer (globally recognized) || $150 / ₹12,525 || Year 2, Sem 3
+Stage 2 — Backend || MongoDB Associate Developer for Node.js || $150 / ₹12,525 || Year 2, Sem 4
+Stage 3 — Professional || MongoDB Professional Developer || $150 / ₹12,525 || Year 3, Sem 5
+Stage 4 — Enterprise (Advanced) || Red Hat Certified EAP Developer  or  Spring Professional Certification (VMware/Broadcom) || $300 / ₹25,050  or  $320 / ₹26,720 || Year 3 – 4
+[/TABLE]
+
+
+[TABLE 8]
+Primary Enterprise Certification (Choose One) || Issuer || Cost
+Workday Financial Management Certification || Workday Inc. || $500 / ₹41,750
+ServiceNow Certified System Administrator (CSA) || ServiceNow || $300 / ₹25,050
+Salesforce Administrator (ADM-201) || Salesforce || $200 / ₹16,700
+Follow-up Certification || Issuer || Cost
+ServiceNow Certified System Developer (CSD) || ServiceNow || $300 / ₹25,050
+Salesforce Platform Developer I (PDI) || Salesforce || $200 / ₹16,700
+[/TABLE]
+
+
+[TABLE 9]
+Year / Sem || Tools to Master || Skills Developed || Proficiency Target
+Y1 S1 || GitHub Copilot (Week 2 onwards) || Autocomplete, comment-driven generation, evaluating AI suggestions || 70% using Copilot daily; 30% coding speedup
+Y1 S2 || Copilot + Cursor IDE || Multi-file context, prompt engineering for code, AI-assisted debugging || 100% Copilot proficient; 50% productivity gain
+Y2 S3 || Copilot Agent Mode + Claude Code CLI intro || Agent-based multi-file edits, terminal-native workflows, CI/CD assist || 80% using Agent Mode; 50% introduced to Claude Code
+Y2 S4 || Claude Code daily + Copilot Coding Agent + MCP Servers || Background delegation, MCP integration, sub-agent workflows || All students using 2+ AI tools; 70% productivity gain
+Y3 S5 – S6 || Claude Code advanced, custom MCP, Hooks, Agent Skills || Custom MCP servers, multi-agent orchestration, AI code review || Specialists build custom MCP; 90% productivity gain
+Y4 S7 – S8 || Full AI dev stack + custom agents & plugins || Enterprise AI workflows, agent-first architecture, AI-driven testing || Placement-ready AI fluency; 2× productivity in interviews
+[/TABLE]
+
+
+[TABLE 10]
+Primary Specialization || Recommended L2 / L3 from Other Specialization || Career Rationale
+AI & ML || Cloud L2 (AWS Developer / GCP PCE) || ML deployment requires strong cloud engineering fundamentals
+Generative AI || Cloud L3 (AWS DevOps Pro / Azure AZ-400) || GenAI production systems demand DevOps + cloud architecture
+Cyber Security || Cloud L2 (AWS SAA or Azure AZ-104) || Cloud security is the highest-growth subdomain within CySec
+Cloud Computing || AI/ML L2 (AWS ML Associate) or Cyber L2 (PenTest+) || Cloud architects benefit from ML or security depth for senior roles
+Full Stack || Cloud L2 (AWS Developer) or AI L2 (AWS ML Associate) || Full-stack engineers with cloud/AI depth command premium salaries
+Data Science || GenAI L2 (Databricks GenAI Prof) || DS + GenAI is one of the hottest combinations on the market
+[/TABLE]
+
+
+[TABLE 11]
+Body || Composition || Responsibilities
+Certification Governance Committee || Dean SDC (Chair), HOD-CSE, Principal, Placement Head || Policy ratification, budget approval, annual review
+Domain Certification Leads || 1 Senior Faculty per specialization (10 total) || Track execution, examination coordination, faculty mentoring
+Industry Advisory Board || 10 – 15 senior industry professionals, quarterly meetings || Curriculum alignment, certification relevance, placement feedback
+Student Certification Council || 2 elected students per year per specialization || Student voice, peer mentoring, certification preparation drives
+[/TABLE]
+
+
+[TABLE 12]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 35 LPA || $100 – 190K || 900 || 14
+[/TABLE]
+
+
+[TABLE 13]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || NVIDIA DLI Deep Learning Certification | NVIDIA Deep Learning Institute || $100 / ₹8,350 || DASAC Certified Data Scientist  —  $250 / ₹20,875
+L1 || Year 2 | Sem 3 – 4 || NVIDIA DLI Computer Vision Specialization | NVIDIA DLI (paid, proctored track) || $90 / ₹7,515 || Google Cloud Professional ML Engineer  —  $200 / ₹16,700
+L2 || Year 2 – 3 | Sem 4 – 5 || NVIDIA DLI Advanced Deep Learning | NVIDIA DLI (paid, proctored track) || $90 / ₹7,515 || Google Cloud Professional ML Engineer (Advanced)  —  $200 / ₹16,700
+L3 || Year 3 | Sem 5 – 6 || AWS Certified Machine Learning – Specialty (MLS-C01) | Amazon Web Services || $300 / ₹25,050 || AWS Certified Machine Learning Engineer – Associate (MLA-C01)  —  $150 / ₹12,525
+[/TABLE]
+
+
+[TABLE 14]
+Level || Year / Sem || Tools to Practice || Step-by-Step Preparation
+L0 || Y1 S1 – 2 || Python, NumPy, Pandas, Jupyter, PyTorch basics || 1. Python + linear algebra mastery | 2. Kaggle micro-courses | 3. Build 5 baseline models | 4. NVIDIA DLI DL course
+L1 || Y2 S3 – 4 || PyTorch, TensorFlow, Vertex AI, SageMaker || 1. 5 ML algorithms implemented end-to-end | 2. CNN + RNN projects | 3. Kaggle competitions (min 2) | 4. Model deployment on cloud
+L2 || Y2 – 3 S4 – 5 || Vertex AI, SageMaker, MLflow, W&B || 1. End-to-end ML pipeline | 2. Feature engineering at scale | 3. A/B testing framework | 4. Hyperparameter optimization
+L3 || Y3 S5 – 6 || Kubeflow, MLflow, DVC, Triton, Ray || 1. Production MLOps pipeline | 2. Research paper submission | 3. Open-source contribution | 4. Conference presentation
+[/TABLE]
+
+
+[TABLE 15]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || NVIDIA DLI Deep Learning / DASAC Data Scientist || Infosys, Wipro, Cognizant, TCS Digital, HCL, Accenture (AI Track) || ₹8 – 12 LPA
+L1 || NVIDIA DLI Computer Vision / GCP Prof ML Engineer || Deloitte, Capgemini, EY (GDS AI), Bosch, Schneider, Honeywell, LTIMindtree || ₹10 – 18 LPA
+L2 || NVIDIA Advanced DL / GCP Prof ML (Adv) || Microsoft (MAQ), Amazon ML, Flipkart, Myntra, Ola, Swiggy, Razorpay, Zoho || ₹15 – 28 LPA
+L3 || AWS ML Specialty (MLS-C01) || Google, Meta, Amazon, Microsoft (Core), NVIDIA, Uber, Netflix, Salesforce Einstein || ₹25 – 50 LPA
+[/TABLE]
+
+
+[TABLE 16]
+Salary (India) || Salary (US) || Students || Faculty
+₹10 – 45 LPA || $120 – 220K || 700 || 14
+[/TABLE]
+
+
+[TABLE 17]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || NVIDIA DLI Generative AI with LLMs | NVIDIA Deep Learning Institute || $90 / ₹7,515 || Google Cloud Generative AI Leader  —  $99 / ₹8,266
+L1 || Year 2 | Sem 3 – 4 || NVIDIA DLI Building RAG Agents with LLMs | NVIDIA DLI (paid, proctored track) || $90 / ₹7,515 || DASAC Certified GenAI Engineer  —  $350 / ₹29,225
+L2 || Year 2 – 3 | Sem 4 – 5 || NVIDIA DLI Advanced Generative AI | NVIDIA DLI (paid, proctored track) || $90 / ₹7,515 || Databricks Certified Generative AI Engineer Professional  —  $200 / ₹16,700
+L3 || Year 3 | Sem 5 – 6 || AWS Certified Machine Learning – Specialty (MLS-C01) | Amazon Web Services || $300 / ₹25,050 || Google Cloud Professional ML Engineer (GenAI focus)  —  $200 / ₹16,700
+[/TABLE]
+
+
+[TABLE 18]
+Level || Year / Sem || Tools to Practice || Step-by-Step Preparation
+L0 || Y1 S1 – 2 || Python, HuggingFace, OpenAI API, Anthropic API, Google AI Studio || 1. NLP fundamentals | 2. Prompt engineering practice | 3. Build first chatbot | 4. API integration patterns
+L1 || Y2 S3 – 4 || LangChain, LlamaIndex, HuggingFace Transformers, ChromaDB || 1. Transformer architecture deep-dive | 2. Fine-tune an LLM | 3. Build a RAG application | 4. LLM evaluation frameworks
+L2 || Y2 – 3 S4 – 5 || LoRA, QLoRA, vLLM, Pinecone, Weaviate || 1. Fine-tune with LoRA/QLoRA | 2. Multi-agent system design | 3. Vector DB optimization | 4. Evaluation + guardrails
+L3 || Y3 S5 – 6 || MCP, CrewAI, AutoGen, LangGraph, Claude Agent SDK || 1. Production LLM deployment | 2. Multi-modal AI | 3. AI safety + guardrails | 4. Agentic AI systems at scale
+[/TABLE]
+
+
+[TABLE 19]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || NVIDIA DLI GenAI / GCP GenAI Leader || Infosys (Topaz), Wipro (ai360), TCS (WisdomNext), Accenture (GenAI Studio), HCL GenAI Labs || ₹8 – 14 LPA
+L1 || NVIDIA DLI RAG Agents / DASAC GenAI Engineer || Deloitte AI&D, EY GenAI, Capgemini I&D, Bosch, Mercedes-Benz R&D, MathWorks, Adobe || ₹12 – 22 LPA
+L2 || NVIDIA Advanced GenAI / Databricks GenAI Prof || Microsoft Azure OpenAI, Amazon (Bedrock team), Flipkart, Ola Krutrim, Swiggy, Zomato || ₹18 – 35 LPA
+L3 || AWS ML Specialty (MLS-C01) / GCP Prof ML (GenAI) || Google DeepMind India, Meta AI, Anthropic, Nvidia, Sarvam AI, Fractal, Glean, Perplexity || ₹30 – 50+ LPA
+[/TABLE]
+
+
+[TABLE 20]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 30 LPA || $85 – 170K || 600 || 16
+[/TABLE]
+
+
+[TABLE 21]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || CompTIA Security+ (SY0-701) | CompTIA (globally recognized, proctored) || $411 / ₹34,318 || Cisco CCST Cybersecurity  —  $75 / ₹6,262
+L1 || Year 2 | Sem 3 – 4 || CompTIA PenTest+ (PT0-003) | CompTIA (globally recognized, proctored) || $411 / ₹34,318 || CompTIA CySA+ (CS0-003)  —  $411 / ₹34,318
+L2 || Year 2 – 3 | Sem 4 – 5 || EC-Council Certified Ethical Hacker v13 (312-50) | EC-Council (globally recognized, proctored) || $1,200 / ₹1,00,200 || Cisco CyberOps Associate (200-201)  —  $300 / ₹25,050  (optional)
+L3 || Year 3 | Sem 5 – 6 || Offensive Security Certified Professional (OSCP — PEN-200) | Offensive Security (hands-on, 24-hr proctored) || $1,749 / ₹1,46,042 || eLearnSecurity eCPPT (INE) / AWS Security Specialty  —  $400 / ₹33,400
+[/TABLE]
+
+
+[TABLE 22]
+Level || Year / Sem || Tools to Practice || Step-by-Step Preparation
+L0 || Y1 S1 – 2 || Kali Linux, Wireshark, Nmap, TryHackMe || 1. Networking + TCP/IP fundamentals | 2. Linux administration | 3. TryHackMe beginner rooms | 4. Security+ domain mastery
+L1 || Y2 S3 – 4 || Burp Suite, Metasploit, OWASP ZAP, Splunk || 1. Vulnerability scanning | 2. Web application testing (OWASP Top 10) | 3. SIEM fundamentals | 4. PenTest+ hands-on labs
+L2 || Y2 – 3 S4 – 5 || Cobalt Strike, Nessus, Nuclei, BloodHound || 1. Network penetration testing | 2. Web pentest depth | 3. Cloud security assessments | 4. Threat hunting
+L3 || Y3 S5 – 6 || Active Directory, BloodHound, Autopsy, Volatility || 1. OSCP 90-day lab | 2. AD exploitation (kerberoasting, DCSync) | 3. Incident response | 4. Forensics project
+[/TABLE]
+
+
+[TABLE 23]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || CompTIA Security+ / Cisco CCST Cybersecurity || Infosys (Cyber Defence), TCS (Cyber), Wipro (CRS), HCL, Accenture Security, DXC, Tech Mahindra || ₹8 – 12 LPA
+L1 || CompTIA PenTest+ / CySA+ || Deloitte Cyber, EY Cyber, KPMG, PwC, Capgemini Cyber, NTT Data, IBM Security, Broadcom || ₹10 – 18 LPA
+L2 || EC-Council CEH v13 / Cisco CyberOps Assoc || Microsoft (Defender), Cisco Security, Palo Alto Networks, Fortinet, Qualys, Trellix, CrowdStrike India || ₹15 – 25 LPA
+L3 || OSCP / eCPPT / AWS Security Specialty || Google (TAG), Amazon Security, Microsoft MSRC, Okta, Cloudflare, Palantir, Bishop Fox, NCC Group || ₹22 – 45 LPA
+[/TABLE]
+
+
+[TABLE 24]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 30 LPA || $90 – 180K || 1200 || 20
+[/TABLE]
+
+
+[TABLE 25]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || Google Cloud Associate Cloud Engineer | Google Cloud (proctored, globally recognized) || $125 / ₹10,438 || AWS Certified Cloud Practitioner (CLF-C02)  —  $100 / ₹8,350
+L1 || Year 2 | Sem 3 – 4 || AWS Certified Solutions Architect – Associate (SAA-C03) | Amazon Web Services || $150 / ₹12,525 || Microsoft Certified: Azure Administrator Associate (AZ-104)  —  $165 / ₹13,778
+L2 || Year 2 – 3 | Sem 4 – 5 || CKAD — Certified Kubernetes Application Developer | Cloud Native Computing Foundation (CNCF) || $395 / ₹32,982 || AWS Certified Developer – Associate (DVA-C02)  —  $150 / ₹12,525
+L3 || Year 3 | Sem 5 – 6 || AWS Certified DevOps Engineer – Professional | Amazon Web Services || $300 / ₹25,050 || Microsoft Certified: DevOps Engineer Expert (AZ-400)  —  $165 / ₹13,778
+[/TABLE]
+
+
+[TABLE 26]
+Level || Year / Sem || Tools to Practice || Step-by-Step Preparation
+L0 || Y1 S1 – 2 || AWS Console, Azure Portal, GCP Console, Terraform || 1. Linux + networking | 2. Foundational exam prep | 3. Hands-on sandbox labs | 4. Cloud compute basics
+L1 || Y2 S3 – 4 || EC2, S3, VPC, IAM, ARM, Docker, kubectl || 1. 100+ hours hands-on | 2. Practice exams | 3. Free-tier project deployments | 4. Multi-cloud deploy comparison
+L2 || Y2 – 3 S4 – 5 || Lambda, API Gateway, Functions, K8s, Helm || 1. Cloud-native application patterns | 2. CI/CD pipelines | 3. Container orchestration | 4. Serverless architecture
+L3 || Y3 S5 – 6 || CloudFormation, Terraform, ArgoCD, Prometheus || 1. Multi-cloud project | 2. GitOps workflow | 3. Observability stack | 4. Cost optimization audit
+[/TABLE]
+
+
+[TABLE 27]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || GCP Associate Cloud Engineer / AWS Cloud Practitioner || Infosys, TCS, Wipro, HCL, Tech Mahindra, Cognizant, LTIMindtree, Accenture (Cloud) || ₹8 – 12 LPA
+L1 || AWS SAA (SAA-C03) / Azure AZ-104 || Deloitte, Capgemini, EY, IBM Cloud, Oracle, DXC, Publicis Sapient, ThoughtWorks || ₹10 – 18 LPA
+L2 || CKAD (CNCF) / AWS Developer Associate || Microsoft, Amazon, Walmart Labs, Flipkart, PhonePe, Razorpay, Zomato, Swiggy, Atlassian || ₹16 – 30 LPA
+L3 || AWS DevOps Engineer Pro / Azure AZ-400 || Google Cloud, AWS, Microsoft Azure, Meta, Uber, Airbnb India, Snowflake, Databricks, HashiCorp || ₹25 – 50 LPA
+[/TABLE]
+
+
+[TABLE 28]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 28 LPA || $85 – 165K || 600 || 12
+[/TABLE]
+
+
+[TABLE 29]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || GitHub Foundations Certification | GitHub (globally recognized, proctored) || $99 / ₹8,266 || MongoDB Associate Developer  —  $150 / ₹12,525
+L1 || Year 2 | Sem 3 – 4 || MongoDB Associate Developer for Node.js | MongoDB University (proctored) || $150 / ₹12,525 || Oracle Certified Associate Java SE 11 Programmer (1Z0-819)  —  $245 / ₹20,458
+L2 || Year 2 – 3 | Sem 4 – 5 || MongoDB Professional Developer | MongoDB University (proctored) || $150 / ₹12,525 || Oracle Certified Professional Java SE 11 Programmer II  —  $245 / ₹20,458
+L3 || Year 3 | Sem 5 – 6 || Red Hat Certified EAP (Enterprise Application Platform) Developer | Red Hat (globally recognized, performance-based) || $300 / ₹25,050 || Spring Professional Certification (VMware / Broadcom)  —  $320 / ₹26,720
+[/TABLE]
+
+
+[TABLE 30]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || GitHub Foundations / MongoDB Associate Developer || Infosys, TCS Digital, Wipro, HCL, Cognizant, Tech Mahindra, LTIMindtree || ₹8 – 12 LPA
+L1 || MongoDB Associate Dev (Node.js) / Oracle Java SE 11 || Deloitte, Capgemini, EY, ThoughtWorks, Publicis Sapient, Cognizant Digital, Accenture Tech || ₹10 – 18 LPA
+L2 || MongoDB Professional Developer / Oracle Java SE 11 Prof II || Microsoft, Flipkart, Myntra, Swiggy, Zomato, Razorpay, PhonePe, Freshworks, Zoho || ₹15 – 24 LPA
+L3 || Red Hat EAP / Spring Professional || Google, Amazon, Microsoft, Goldman Sachs, JPMC, Morgan Stanley, Atlassian, Adobe, Intuit || ₹20 – 35 LPA
+[/TABLE]
+
+
+[TABLE 31]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 30 LPA || $90 – 170K || 500 || 10
+[/TABLE]
+
+
+[TABLE 32]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || DASAC Certified Data Analyst | Data Science Council (proctored certification) || $200 / ₹16,700 || SAS Certified Specialist: Base Programming  —  $180 / ₹15,030
+L1 || Year 2 | Sem 3 – 4 || Databricks Data Engineer Associate | Databricks (globally recognized) || $200 / ₹16,700 || Microsoft Certified: Azure Data Scientist Associate (DP-100)  —  $165 / ₹13,778
+L2 || Year 2 – 3 | Sem 4 – 5 || AWS Certified Machine Learning Engineer – Associate (MLA-C01) | Amazon Web Services || $150 / ₹12,525 || Databricks Machine Learning Associate  —  $200 / ₹16,700
+L3 || Year 3 | Sem 5 – 6 || AWS Certified Machine Learning – Specialty (MLS-C01) | Amazon Web Services || $300 / ₹25,050 || Google Cloud Professional Data Engineer  —  $200 / ₹16,700
+[/TABLE]
+
+
+[TABLE 33]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || DASAC Data Analyst / SAS Base Programming || Tiger Analytics, LatentView, Fractal, Mu Sigma, TCS Analytics, Infosys Analytics || ₹8 – 12 LPA
+L1 || Databricks Data Eng Associate / Azure DP-100 || Deloitte, EY, KPMG, Genpact, Accenture Analytics, ZS Associates, Tredence || ₹10 – 18 LPA
+L2 || AWS ML Associate / Databricks ML Associate || American Express, JP Morgan, Goldman Sachs, Flipkart, Myntra, Swiggy, Nielsen, Gartner || ₹14 – 25 LPA
+L3 || AWS ML Specialty / GCP Prof Data Engineer || Microsoft, Amazon, Google, Meta, Netflix, Uber, LinkedIn, Walmart Labs, Databricks || ₹20 – 38 LPA
+[/TABLE]
+
+
+[TABLE 34]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 20 LPA || $70 – 140K || 200 || 4
+[/TABLE]
+
+
+[TABLE 35]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || Unity Certified Associate: Developer | Unity Technologies (proctored, globally recognized) || $150 / ₹12,525 || Unity Certified User: Programmer  —  $60 / ₹5,010
+L1 || Year 2 | Sem 3 – 4 || Unity Certified Professional: Programmer | Unity Technologies (proctored) || $350 / ₹29,225 || Autodesk Certified User: 3ds Max  —  $150 / ₹12,525
+L2 || Year 2 – 3 | Sem 4 – 5 || Unity Certified Expert: Gameplay Programmer | Unity Technologies (proctored) || $350 / ₹29,225 || Unity Certified Associate: Artist  —  $150 / ₹12,525
+L3 || Year 3 | Sem 5 – 6 || AWS Certified Solutions Architect (GameLift / Game Tech focus) | Amazon Web Services || $150 / ₹12,525 || Adobe Certified Professional: After Effects  —  $180 / ₹15,030
+[/TABLE]
+
+
+[TABLE 36]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || Unity Certified User / Associate Developer || Nazara Technologies, Games24x7, JetSynthesys, Reliance Jio Games, Zynga India || ₹8 – 12 LPA
+L1 || Unity Certified Professional: Programmer || Ubisoft India, Rockstar Games India, Electronic Arts (EA), Dream11, MPL, Winzo || ₹10 – 16 LPA
+L2 || Unity Certified Expert Gameplay || Microsoft Game Studios, Epic Games, King (Candy Crush), Niantic, Scopely || ₹14 – 20 LPA
+L3 || AWS GameLift / Advanced Unity || Google Stadia Engineering, Amazon Games, Meta Reality Labs, Unity / Unreal (Epic) || ₹18 – 30 LPA
+[/TABLE]
+
+
+[TABLE 37]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 20 LPA || $70 – 140K || 200 || 5
+[/TABLE]
+
+
+[TABLE 38]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || Certified Blockchain Practitioner (CBP) | Blockchain Council / Blockchain Training Alliance || $150 / ₹12,525 || ConsenSys Ethereum Developer Fundamentals  —  $180 / ₹15,030
+L1 || Year 2 | Sem 3 – 4 || Certified Blockchain Developer (CBD) | Blockchain Council (proctored) || $300 / ₹25,050 || Hyperledger Fabric Certified Developer (Linux Foundation)  —  $350 / ₹29,225
+L2 || Year 2 – 3 | Sem 4 – 5 || Certified Blockchain Architect | Blockchain Council (proctored) || $400 / ₹33,400 || Certified Smart Contract Auditor  —  $500 / ₹41,750
+L3 || Year 3 | Sem 5 – 6 || Certified Blockchain Security Professional | Blockchain Council (proctored) || $500 / ₹41,750 || Cosmos SDK Certified Developer  —  $350 / ₹29,225
+[/TABLE]
+
+
+[TABLE 39]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || Certified Blockchain Practitioner (CBP) || Infosys Blockchain, TCS BaNCS, Wipro Blockchain Services, Tech Mahindra || ₹8 – 12 LPA
+L1 || Certified Blockchain Developer / Hyperledger Fabric Dev || Polygon Labs, WazirX, CoinDCX, CoinSwitch, Unocoin, Zerodha (tokenization) || ₹10 – 16 LPA
+L2 || Certified Blockchain Architect / Smart Contract Auditor || ConsenSys India, Chainalysis, Trail of Bits, Quillhash, Certik, Near Protocol || ₹14 – 22 LPA
+L3 || Certified Blockchain Security Prof / Cosmos SDK Dev || Polygon (core), Ethereum Foundation, Solana Labs, Ripple, Coinbase India, OpenSea || ₹18 – 35 LPA
+[/TABLE]
+
+
+[TABLE 40]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 18 LPA || $65 – 120K || 100 || 4
+[/TABLE]
+
+
+[TABLE 41]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || Juniper JNCIA-Junos | Juniper Networks (paid proctored variant) || $200 / ₹16,700 || Cisco CCST Networking  —  $75 / ₹6,262
+L1 || Year 2 | Sem 3 – 4 || Juniper JNCIA-Cloud | Juniper Networks (proctored) || $200 / ₹16,700 || Cisco CCNA (200-301)  —  $300 / ₹25,050
+L2 || Year 2 – 3 | Sem 4 – 5 || Cisco DevNet Associate (200-901) | Cisco (proctored) || $300 / ₹25,050 || Palo Alto Networks PCNSA  —  $155 / ₹12,942
+L3 || Year 3 | Sem 5 – 6 || Cisco CCNP Enterprise Core (350-401 ENCOR) | Cisco (proctored) || $400 / ₹33,400 || Palo Alto Networks PCNSE  —  $160 / ₹13,360
+[/TABLE]
+
+
+[TABLE 42]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || Juniper JNCIA-Junos / Cisco CCST Networking || TCS Networks, Infosys Infrastructure, Wipro Networking, HCL Netservices, Tech Mahindra || ₹8 – 11 LPA
+L1 || Juniper JNCIA-Cloud / Cisco CCNA || Airtel, Jio, Tata Communications, VMware, Juniper India, DXC, NTT Data, Amdocs || ₹10 – 15 LPA
+L2 || Cisco DevNet Associate / Palo Alto PCNSA || Cisco Systems, Juniper Networks, Palo Alto Networks, Fortinet, Arista, F5 Networks || ₹13 – 20 LPA
+L3 || Cisco CCNP Enterprise / Palo Alto PCNSE || Cisco (core engineering), Amazon (AWS Networking), Microsoft Azure Networking, Google Cloud Networking || ₹18 – 32 LPA
+[/TABLE]
+
+
+[TABLE 43]
+Salary (India) || Salary (US) || Students || Faculty
+₹8 – 25 LPA || $80 – 160K || 5000 || 30
+[/TABLE]
+
+
+[TABLE 44]
+Level || Year / Sem || Advanced Track — Primary Vendor Cert || Cost (USD / INR) || Regular Track
+L0 || Year 1 | Sem 1 – 2 || Python Institute PCEP — Certified Entry-Level Python Programmer | Python Institute (proctored by Pearson VUE) || $59 / ₹4,926 || LeetCode 100 Problems (Easy + Medium)  —  mandatory milestone
+L1 || Year 2 | Sem 3 – 4 || Python Institute PCAP — Certified Associate in Python Programming | Python Institute (proctored) || $295 / ₹24,632 || Oracle Certified Associate Java SE 11 Programmer (1Z0-819)  —  $245 / ₹20,458
+L2 || Year 2 – 3 | Sem 4 – 5 || Python Institute PCPP1 — Certified Professional Python Programmer | Python Institute (proctored) || $295 / ₹24,632 || Oracle Certified Professional Java SE 11 Programmer II  —  $245 / ₹20,458
+L3 || Year 3 | Sem 5 – 6 || Spring Professional Certification (VMware / Broadcom) | VMware Tanzu / Broadcom || $320 / ₹26,720 || Oracle Certified Professional Java SE 17 Developer  —  $245 / ₹20,458
+[/TABLE]
+
+
+[TABLE 45]
+Level || Certification Held || Target Companies (₹8 LPA+) || Expected CTC
+L0 || Python PCEP + LeetCode 100 || TCS, Infosys, Wipro, HCL, Cognizant, Tech Mahindra, LTIMindtree, Accenture || ₹8 – 11 LPA
+L1 || PCAP / Oracle Java SE 11 Programmer I || Deloitte, EY, Capgemini, ThoughtWorks, Publicis Sapient, DXC, Wipro (Digital), Cognizant Digital || ₹10 – 16 LPA
+L2 || PCPP1 / Oracle Java SE 11 Prof II || Microsoft, Amazon, Adobe, Intuit, SAP Labs, Oracle, Salesforce, VMware, ServiceNow || ₹14 – 25 LPA
+L3 || Spring Professional / Oracle Java SE 17 || Google, Meta, Uber, Airbnb, Netflix, Goldman Sachs, JPMC, Morgan Stanley, Atlassian || ₹22 – 45 LPA
+[/TABLE]
+
+
+[TABLE 46]
+Year || Theme || Mandatory Common Foundations || LeetCode || Certification Level
+Year 1 || Foundations || Programming (C/C++/Python), DSA, Git/GitHub, GitHub Copilot, Cloud Practitioner basics || 100+ || L0 (entry vendor cert)
+Year 2 || Cloud + Database + AI Tools || MongoDB Associate Dev (CRT), Cloud SAA/AZ-104, Claude Code intro, OOP languages || 200+ || L1 (associate cert)
+Year 3 || Specialization Depth + CRT || CRT Full Stack (MERN), specialization L2 cert, enterprise tool (Workday/ServiceNow/SF) || 300+ || L2 (advanced cert)
+Year 4 || Capstone + Placement || L3 advanced cert, capstone project, placement drives, industry internship || 500+ (Adv) || L3 (expert cert)
+[/TABLE]
+
+
+[TABLE 47]
+Level || % of Cohort (Realistic) || Approx. Student Count (5,000) || Track Bias
+L0 || 100% of all students || 5,000 || Universal — every CSE student; mandatory
+L1 || 70% of L0 cohort || 3,500 || Both tracks proceed; some Regular pause here
+L2 || 45% of L1 cohort || 1,575 || Bias toward Advanced track + serious Regular
+L3 || 35% of L2 cohort || 551 || Predominantly Advanced track; expert tier
+[/TABLE]
+
+
+[TABLE 48]
+Specialization || Students || Faculty || L0 (100%) || L1 (70%) || L2 (45% of L1) || L3 (35% of L2)
+★ AI & ML || 900 || 14 || 900 || 630 || 284 || 99
+★ Generative AI || 700 || 14 || 700 || 490 || 221 || 77
+★ Cyber Security || 600 || 16 || 600 || 420 || 189 || 66
+★ Cloud Computing || 1200 || 20 || 1,200 || 840 || 378 || 132
+Full Stack || 600 || 12 || 600 || 420 || 189 || 66
+Data Science || 500 || 10 || 500 || 350 || 158 || 55
+Game Development || 200 || 4 || 200 || 140 || 63 || 22
+Blockchain || 200 || 5 || 200 || 140 || 63 || 22
+Networking || 100 || 4 || 100 || 70 || 32 || 11
+Programming, DSA & SE || 5,000* || 30 || 5,000 || 3,500 || 1,575 || 551
+TOTAL (Specialization) || 5,000 || 129+ || 5,000 || 3,500 || 1,575 || 551
+[/TABLE]
+
+
+[TABLE 49]
+Level || Indicative Certifications || Company Tier (Examples) || CTC Band
+L0 || AWS CCP, GCP CDL, MongoDB Associate, CompTIA Sec+, Unity Cert User, Python PCEP || Tier-3 Service: Infosys, TCS, Wipro, HCL, Cognizant, Tech Mahindra, LTIMindtree, Accenture (Cloud / AI / Cyber tracks) || ₹8 – 12 LPA
+L1 || AWS SAA, Azure AZ-104, NVIDIA DLI CV, MongoDB Dev (Node), CCNA, CompTIA PenTest+, Oracle Java SE || Tier-2 Consulting / Mid-Tier Product: Deloitte, EY, Capgemini, KPMG, PwC, ThoughtWorks, Publicis Sapient, Bosch, Mercedes-Benz R&D, Adobe, ZS, Tredence || ₹10 – 18 LPA
+L2 || CKAD, NVIDIA Adv DL/GenAI, EC-Council CEH v13, Databricks GenAI Prof, AWS DVA, MongoDB Prof || Tier-1 Product India: Microsoft, Amazon, Flipkart, Walmart Labs, Myntra, Razorpay, PhonePe, Ola, Swiggy, Zomato, Atlassian, Salesforce, Cisco, Palo Alto, Intuit, Adobe || ₹15 – 30 LPA
+L3 || AWS DevOps Pro, AWS ML Specialty, OSCP, Spring Pro, Red Hat EAP, Azure AZ-400 || Premium Product / FAANG / AI-First: Google, Meta, Amazon, Microsoft (core), Uber, Netflix, NVIDIA, DeepMind India, Anthropic, Sarvam AI, Perplexity, Goldman Sachs, JPMC, Morgan Stanley, Snowflake, Databricks, Atlassian (engineering), HashiCorp || ₹25 – 50+ LPA
+[/TABLE]
+
+
+[TABLE 50]
+Premium Product (₹25 LPA+) || Tier-1 Product (₹15 – 25 LPA) || Mid-Tier / Top Service (₹8 – 15 LPA)
+Google, Meta, Amazon, Microsoft (Core), Apple, Netflix, Uber, NVIDIA, Anthropic, OpenAI India, DeepMind India, Sarvam AI, Perplexity, Snowflake, Databricks, HashiCorp, Atlassian, Salesforce (Einstein), Goldman Sachs, JPMC, Morgan Stanley, Stripe, Palantir, Cloudflare, GitHub, Linear, Notion, Vercel || Microsoft (MAQ), Amazon (Tier-2), Flipkart, Walmart Labs, Myntra, Adobe, Intuit, Cisco, Palo Alto, ServiceNow, VMware, Oracle, SAP Labs, MathWorks, Ola, Swiggy, Zomato, PhonePe, Razorpay, CRED, Atlassian (Junior), Salesforce, Adobe (India), Glean, Fractal, ZS Associates, Tredence, MakeMyTrip || Infosys (Tech / Digital / Cyber), TCS (Digital / Cyber / Wisdom), Wipro (Digital / CRS / ai360), HCL, Cognizant, Tech Mahindra, LTIMindtree, Accenture (Tech / Cyber / Cloud / AI), Capgemini, Deloitte (Cyber / Cloud / AI), EY (GDS / Cyber), KPMG, PwC, ThoughtWorks, Publicis Sapient, DXC, NTT Data, IBM, Oracle, Cisco India, Bosch, Mercedes-Benz R&D, Schneider, Honeywell, Amdocs
+[/TABLE]
+
+
+[TABLE 51]
+Specialization || Faculty || Min. Required Cert || Target Date || Refresh Cycle
+AI & ML || 14 || AWS ML Associate (MLA-C01) + 1 cap-stone || Q4 2026 || Annual
+Generative AI || 14 || Databricks GenAI Associate + NVIDIA RAG || Q4 2026 || Annual
+Cyber Security || 16 || CompTIA PenTest+ + CEH v13 by Sep 2027 || Q1 2027 || Bi-annual
+Cloud Computing || 20 || AWS SAA + Azure AZ-104 + GCP ACE || Q4 2026 || Bi-annual
+Full Stack || 12 || MongoDB Prof + Spring Prof || Q1 2027 || Annual
+Data Science || 10 || Databricks DE Associate + AWS ML Assoc || Q1 2027 || Annual
+Game Development || 4 || Unity Certified Professional Programmer || Q3 2027 || Bi-annual
+Blockchain || 5 || Certified Blockchain Developer (CBD) || Q3 2027 || Annual
+Networking || 4 || Cisco CCNA / CCNP || Q4 2026 || Per Cisco cycle
+Programming, DSA & SE || 30 || Oracle Java SE 11 / Python PCAP || Q3 2026 || Annual
+TOTAL || 129+ || 100% certified faculty target by Q4 2027 || — || —
+[/TABLE]
+
+
+[TABLE 52]
+Category || FY 2026 – 27 || FY 2027 – 28 || FY 2028 – 29 || FY 2029 – 30
+Certification Vouchers (Students) || ₹2.5 Cr || ₹3.0 Cr || ₹3.5 Cr || ₹4.0 Cr
+Faculty Training & Cert || ₹50 L || ₹40 L || ₹35 L || ₹30 L
+Lab Infrastructure (GPU / Cloud / Cyber Range) || ₹1.5 Cr || ₹80 L || ₹60 L || ₹60 L
+Industry Tools & Licenses (GH Copilot, Claude, AWS Edu) || ₹40 L || ₹50 L || ₹60 L || ₹70 L
+Industry Partnership / Engagement || ₹30 L || ₹40 L || ₹50 L || ₹50 L
+Contingency (10%) || ₹52 L || ₹51 L || ₹52 L || ₹56 L
+TOTAL || ₹5.72 Cr || ₹5.61 Cr || ₹5.72 Cr || ₹6.16 Cr
+[/TABLE]
+
+
+[TABLE 53]
+Key Performance Indicator || 2026 Baseline || 2028 Target || 2030 Target || Owner
+% Students with L0 Cert || < 20% || 80% || 100% || Domain Lead
+% Students with L1+ Cert || < 5% || 45% || 70% || Domain Lead
+% Students with L2+ Cert || < 2% || 20% || 30% || Dean SDC
+% Students with L3 Cert || < 0.5% || 5% || 11% || Dean SDC
+Average Placement Package || ₹5 – 7 LPA || ₹8 – 10 LPA || ₹10 – 15 LPA || Placement Cell
+Placement Rate (6 months) || ~75% || 85% || ≥ 90% || Placement Cell
+% Students with Premium Offer (₹15 LPA+) || ~5% || 15% || 25% || Domain Lead
+Faculty Certification Rate || < 20% || 100% || 100% || Dean SDC
+LeetCode 300+ (3rd Year) || < 10% || 70% || 90% || Coordinator
+Active Industry MoUs || ~10 || 30+ || 50+ || HOD CSE
+CRT MERN Completion Rate || N/A || 80% || 95% || Placement Cell
+[/TABLE]
+
+
+[TABLE 54]
+Role || Skill Stack || CTC India || CTC Global
+Cloud Solutions Architect || AWS / Azure / GCP, Terraform, Kubernetes, microservices || ₹25 – 50 LPA || $140 – 220K
+GenAI / LLM Engineer || Transformers, RAG, fine-tuning, MCP, agentic AI || ₹30 – 60 LPA || $150 – 280K
+Agentic AI Architect || Multi-agent systems, LangGraph, CrewAI, Claude Agent SDK || ₹35 – 70 LPA || $170 – 320K
+Cyber Security / SOC Lead || SIEM, XDR, threat hunting, OSCP-grade penetration testing || ₹25 – 50 LPA || $130 – 200K
+MLOps / AI Platform Engineer || Kubeflow, MLflow, model registries, drift detection || ₹25 – 45 LPA || $130 – 200K
+Site Reliability Engineer (SRE) || Prometheus, observability, chaos engineering, K8s || ₹20 – 40 LPA || $120 – 180K
+Data Engineer (Streaming) || Databricks, Snowflake, Kafka, Spark || ₹15 – 35 LPA || $100 – 170K
+AI Product Engineer || Full-stack + AI integration, LLM-powered SaaS || ₹20 – 40 LPA || $120 – 200K
+Quantum Software Engineer || Qiskit, Cirq, hybrid classical-quantum, error correction || ₹25 – 50 LPA || $140 – 240K
+Robotics / Embedded AI Engineer || ROS2, edge AI, NVIDIA Jetson, sensor fusion || ₹15 – 30 LPA || $100 – 170K
+[/TABLE]
+
+
+[TABLE 55]
+Tier || Approx. Students || % of Cohort || Package Range || Representative Companies
+Top Premium (FAANG / AI-First) || 250 || 5% || ₹30 – 50+ LPA || Google, Meta, Microsoft, Anthropic, DeepMind India, Sarvam
+Premium Tier-1 Product || 1,000 || 20% || ₹15 – 30 LPA || Microsoft, Amazon, Adobe, Atlassian, Salesforce, Razorpay, PhonePe, Flipkart
+Mid-Tier Product / Top Service || 2,000 || 40% || ₹10 – 18 LPA || Deloitte, EY, Capgemini, ThoughtWorks, Cognizant Digital, Bosch, Adobe
+Service Companies (Quality) || 1,500 || 30% || ₹8 – 12 LPA || Infosys, TCS, Wipro, HCL, Cognizant, Tech Mahindra, Accenture (Tracks)
+Higher Studies / Entrepreneurship || 250 || 5% || — || MS abroad, IITs / IISc, AI startup founders
+TOTAL || 5,000 || 100% || ₹10–15 LPA avg || Premium placement share rises significantly
+[/TABLE]

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import docx; import openpyxl; print\\('OK'\\)\")",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(node --check \"C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\ENGAPP\\\\index.html\")",
+      "Bash(python -c ' *)",
+      "Bash(node --input-type=module)",
+      "Bash(node --check \"C:/Users/Dr T Satish/AppData/Local/Temp/klef3.js\")",
+      "Bash(node --check \"C:/Users/Dr T Satish/AppData/Local/Temp/klef4.js\")",
+      "Bash(powershell -command \"\\(Get-Content 'C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\ENGAPP\\\\index.html'\\).Count; \\(Get-Item 'C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\ENGAPP\\\\index.html'\\).length / 1KB\")",
+      "Bash(start \"\" \"C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\ENGAPP\\\\index.html\")",
+      "Bash(node --check \"C:/Users/Dr T Satish/AppData/Local/Temp/klef5.js\")",
+      "Bash(powershell -command \"\\(Get-Content 'C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\ENGAPP\\\\index.html'\\).Count; '{0:N1} KB' -f \\(\\(Get-Item 'C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\ENGAPP\\\\index.html'\\).length / 1KB\\)\")",
+      "Bash(node --check \"C:/Users/Dr T Satish/AppData/Local/Temp/klef6.js\")",
+      "Bash(mkdir \"C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\MHSAPP\")",
+      "Bash(dir \"C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\")",
+      "Bash(cp \"C:/Users/Dr T Satish/Desktop/SKILLAPPS/ENGAPP/Havish new_logo_KL logo1 \\(1\\).png\" \"C:/Users/Dr T Satish/Desktop/SKILLAPPS/MHSAPP/\")",
+      "Bash(cp \"C:/Users/Dr T Satish/Desktop/SKILLAPPS/ENGAPP/Skill Development Logo-01.png\" \"C:/Users/Dr T Satish/Desktop/SKILLAPPS/MHSAPP/\")",
+      "Read(//c/Users/Dr T Satish/Desktop/SKILLAPPS/MHSAPP/**)",
+      "Bash(node --check \"C:/Users/Dr T Satish/AppData/Local/Temp/mhscheck.js\")",
+      "Bash(python)",
+      "Bash(node --check \"C:/Users/Dr T Satish/AppData/Local/Temp/mhsfinal.js\")",
+      "Read(//c/Users/Dr T Satish/AppData/Local/Temp/**)",
+      "Bash(python \"C:/Users/Dr T Satish/AppData/Local/Temp/replace_ug.py\")",
+      "Bash(python \"C:/Users/Dr T Satish/AppData/Local/Temp/ug_updates.py\")",
+      "Bash(node --check \"C:/Users/Dr T Satish/AppData/Local/Temp/ugcheck.js\")",
+      "Bash(start \"\" \"C:\\\\Users\\\\Dr T Satish\\\\Desktop\\\\SKILLAPPS\\\\MHSUG\\\\index.html\")"
+    ]
+  }
+}

@@ -1,0 +1,951 @@
+{
+  "Role Mapping": [
+    [
+      "Program",
+      "Program Duration",
+      "Expected Graduation / Placement Year",
+      "Domain: Specialization",
+      "Job role(s)",
+      "Projected number of openings",
+      "Companies/ Industries having these openings",
+      "Offered / Projected Highest Annual CTC (₹ LPA)",
+      "Link of source from where this information is gathered",
+      "Projection Remarks / Assumptions"
+    ],
+    [
+      "B.Tech. CSE",
+      "4 Years",
+      "2030",
+      "Software Engineering / Full Stack Development",
+      "Full Stack Software Developer",
+      "160000",
+      "IT services, SaaS, product engineering, GCCs, e-commerce; TCS, Infosys, Wipro, Accenture, HCLTech, Cognizant, Capgemini, Amazon, Microsoft, Google, Flipkart, Zoho",
+      "35",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://wheebox.com/assets/pdf/ISR_Report_2026.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.glassdoor.co.in/Salaries/software-engineer-salary-SRCH_KO0%2C17.htm",
+      "Rounded India-level annual opportunity estimate for 2030 placement season; includes campus, fresher and early-career software engineering roles."
+    ],
+    [
+      "B.Tech. CSE",
+      "4 Years",
+      "2030",
+      "Cloud Computing / Platform Engineering",
+      "Cloud Engineer / DevOps Engineer",
+      "70000",
+      "Cloud providers, IT services, BFSI GCCs, telecom, product companies; AWS partners, Microsoft Azure partners, Google Cloud partners, IBM, Oracle, Deloitte, Accenture, TCS, Infosys",
+      "30",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/cloud-engineer-salary-SRCH_KO0%2C14.htm\nhttps://www.glassdoor.co.in/Salaries/devops-engineer-salary-SRCH_KO0%2C15.htm",
+      "Based on cloud, AI-native development and GCC platform-engineering demand; projected CTC is high-skill upper-end, not average pay."
+    ],
+    [
+      "B.Tech. CSE",
+      "4 Years",
+      "2030",
+      "Cybersecurity / Secure Software",
+      "Cybersecurity Analyst / Security Engineer",
+      "65000",
+      "BFSI, IT/ITES, telecom, cloud, government, GCC SOCs; Palo Alto Networks, Cisco, IBM, Deloitte, EY, KPMG, Accenture, TCS, Infosys, HCLTech, Wipro",
+      "22",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://wheebox.com/assets/pdf/ISR_Report_2026.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.glassdoor.co.in/Salaries/cyber-security-analyst-salary-SRCH_KO0%2C22.htm",
+      "Demand linked to preemptive cybersecurity, AI security platforms, SOC operations, cloud security and compliance-led hiring."
+    ],
+    [
+      "B.Tech. CSE",
+      "4 Years",
+      "2030",
+      "Data Engineering / Big Data",
+      "Data Engineer / Big Data Engineer",
+      "85000",
+      "GCCs, retail analytics, banking, healthcare, telecom, product firms; Walmart Global Tech, JP Morgan, Goldman Sachs, Amazon, Microsoft, Google, Fractal, Tiger Analytics, TCS, Infosys",
+      "32",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://zinnov.com/centers-of-excellence/zinnov-nasscom-india-gcc-landscape-report-the-5-year-journey-report/\nhttps://www.glassdoor.co.in/Salaries/data-engineer-salary-SRCH_KO0%2C13.htm",
+      "Projection includes data pipelines, lakehouse engineering, analytics engineering and AI-data platform roles."
+    ],
+    [
+      "B.Tech. CSE",
+      "4 Years",
+      "2030",
+      "Software Quality / Automation",
+      "QA Automation Engineer / SDET",
+      "90000",
+      "IT services, product engineering, SaaS, fintech, telecom, GCCs; TCS, Infosys, Cognizant, Capgemini, Accenture, IBM, Oracle, Salesforce, Amazon, Paytm, Razorpay",
+      "22",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/software-engineer-salary-SRCH_KO0%2C17.htm",
+      "Estimate includes automation testing, API testing, performance testing and quality engineering roles in digital delivery teams."
+    ],
+    [
+      "B.Tech. ECE",
+      "4 Years",
+      "2030",
+      "VLSI / Semiconductor Design",
+      "VLSI Design / Verification Engineer",
+      "60000",
+      "Semiconductors, EDA, electronics, automotive chips; Qualcomm, Intel, AMD, NVIDIA, Synopsys, Cadence, Texas Instruments, Micron, Tata Electronics, Samsung Semiconductor, Applied Materials",
+      "35",
+      "https://ncvet.gov.in/wp-content/uploads/2025/07/semiconductor-strategy-report-2025.pdf\nhttps://taggd.in/blogs/semiconductor-workforce-in-india/\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2115171\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.glassdoor.co.in/Salaries/vlsi-design-engineer-salary-SRCH_KO0%2C20.htm",
+      "Based on India Semiconductor Mission, ATMP/fab expansion and chip-design hiring; estimate includes design verification and physical design entry roles."
+    ],
+    [
+      "B.Tech. ECE",
+      "4 Years",
+      "2030",
+      "Embedded Systems / Firmware",
+      "Embedded Systems Engineer / Firmware Engineer",
+      "55000",
+      "Automotive, electronics, medical devices, industrial IoT, defence, semiconductors; Bosch, Continental, Siemens, Honeywell, Schneider Electric, Qualcomm, Intel, Tata Elxsi, L&T Technology Services",
+      "32",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://ncvet.gov.in/wp-content/uploads/2025/07/semiconductor-strategy-report-2025.pdf\nhttps://www.ibef.org/industry/electric-vehicle\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.glassdoor.co.in/Salaries/embedded-software-engineer-salary-SRCH_KO0%2C26.htm",
+      "Demand driven by physical AI, IoT, EV electronics, smart devices, industrial automation and automotive software."
+    ],
+    [
+      "B.Tech. ECE",
+      "4 Years",
+      "2030",
+      "Telecom / 5G / Network Engineering",
+      "Telecom Network Engineer / 5G Engineer",
+      "45000",
+      "Telecom, network equipment, 5G rollouts, cloud networking; Reliance Jio, Airtel, Vodafone Idea, Nokia, Ericsson, Cisco, Tejas Networks, Tech Mahindra, STL",
+      "24",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.glassdoor.co.in/Salaries/network-engineer-salary-SRCH_KO0%2C16.htm",
+      "Projection covers 5G/6G network planning, NOC, telecom software and private-network deployment roles."
+    ],
+    [
+      "B.Tech. ECE",
+      "4 Years",
+      "2030",
+      "RF / Communication Systems",
+      "RF Engineer / Communication Systems Engineer",
+      "22000",
+      "Telecom infrastructure, defence, aerospace, satellite, wireless test labs; ISRO vendors, Bharat Electronics, DRDO labs, Qualcomm, Keysight, Tejas Networks, Astra Microwave, Data Patterns",
+      "20",
+      "https://ncvet.gov.in/wp-content/uploads/2025/07/semiconductor-strategy-report-2025.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.glassdoor.co.in/Salaries/network-engineer-salary-SRCH_KO0%2C16.htm",
+      "Specialized but smaller role pool; estimate includes RF design, testing, antenna systems and wireless communication engineering."
+    ],
+    [
+      "B.Tech. ECE",
+      "4 Years",
+      "2030",
+      "Electronics Hardware / PCB Design",
+      "Electronics Hardware Engineer / PCB Design Engineer",
+      "35000",
+      "Electronics manufacturing, EMS, consumer electronics, EV chargers, defence electronics; Dixon, Syrma SGS, Kaynes, Tata Electronics, Samsung, LG, L&T, Bharat Electronics, Amber Enterprises",
+      "18",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115171\nhttps://ncvet.gov.in/wp-content/uploads/2025/07/semiconductor-strategy-report-2025.pdf\nhttps://taggd.in/blogs/semiconductor-workforce-in-india/\nhttps://www.glassdoor.co.in/Salaries/embedded-software-engineer-salary-SRCH_KO0%2C26.htm",
+      "Estimate tied to electronics manufacturing, PCB, camera modules, power electronics and component localization."
+    ],
+    [
+      "B.Tech. Biotechnology",
+      "4 Years",
+      "2030",
+      "Bioprocess / Biomanufacturing",
+      "Bioprocess Engineer / Production Scientist",
+      "25000",
+      "Biopharma, vaccines, fermentation, biologics, CDMO; Biocon, Serum Institute of India, Bharat Biotech, Dr. Reddy's, Cipla, Syngene, Laurus Bio, Thermo Fisher, Sartorius",
+      "16",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242405\nhttps://birac.nic.in/webcontent/IBER_2024.pdf\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/biotech-engineer-salary-SRCH_KO0%2C16.htm",
+      "India bioeconomy target and biomanufacturing expansion used as demand basis; role pool includes upstream/downstream processing."
+    ],
+    [
+      "B.Tech. Biotechnology",
+      "4 Years",
+      "2030",
+      "Quality Assurance / Quality Control",
+      "QA/QC Executive / Quality Control Scientist",
+      "45000",
+      "Pharmaceuticals, biotech, food biotech, diagnostics, CROs; Sun Pharma, Dr. Reddy's, Aurobindo, Cipla, Lupin, Biocon, Mankind, Zydus, Thermo Fisher",
+      "12",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242405\nhttps://birac.nic.in/webcontent/IBER_2024.pdf\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/biotech-engineer-salary-SRCH_KO0%2C16.htm",
+      "High-volume entry pathway across GMP, GLP, validation, analytical testing and regulated manufacturing."
+    ],
+    [
+      "B.Tech. Biotechnology",
+      "4 Years",
+      "2030",
+      "Clinical Research / Regulatory Affairs",
+      "Clinical Research Associate / Regulatory Affairs Associate",
+      "35000",
+      "CROs, pharma, medical devices, hospitals, regulatory consulting; IQVIA, Parexel, Syneos Health, ICON, Novotech, Dr. Reddy's, Sun Pharma, Apollo Hospitals",
+      "14",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242405\nhttps://birac.nic.in/webcontent/IBER_2024.pdf\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/clinical-research-associate-salary-SRCH_KO0%2C27.htm",
+      "Estimate includes clinical trial coordination, data monitoring, documentation and regulatory-submission support roles."
+    ],
+    [
+      "B.Tech. Biotechnology",
+      "4 Years",
+      "2030",
+      "Bioinformatics / Computational Biology",
+      "Bioinformatics Analyst / Genomics Data Analyst",
+      "25000",
+      "Genomics, diagnostics, precision medicine, biotech IT, research labs; Strand Life Sciences, MedGenome, Mapmygenome, Tata Medical, Syngene, Eurofins, Thermo Fisher",
+      "22",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242405\nhttps://birac.nic.in/webcontent/IBER_2024.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.glassdoor.co.in/Salaries/data-scientist-salary-SRCH_KO0%2C14.htm",
+      "Higher CTC reflects hybrid biology + coding + data skills; estimate includes genomics pipelines, omics analytics and AI-assisted biology roles."
+    ],
+    [
+      "B.Tech. Biotechnology",
+      "4 Years",
+      "2030",
+      "R&D / Industrial Biotechnology",
+      "R&D Associate - Biotech / Pharma",
+      "30000",
+      "Biopharma, industrial biotech, agri-biotech, diagnostics, enzymes; Biocon, Syngene, Novozymes, Merck Life Science, Thermo Fisher, Panacea Biotec, Bharat Biotech",
+      "15",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242405\nhttps://birac.nic.in/webcontent/IBER_2024.pdf\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/biotech-engineer-salary-SRCH_KO0%2C16.htm",
+      "Includes lab research, assay development, process development, diagnostics and application-science roles."
+    ],
+    [
+      "B.Tech. EEE",
+      "4 Years",
+      "2030",
+      "EV Powertrain / Battery Systems",
+      "EV Powertrain Engineer / Battery Systems Engineer",
+      "40000",
+      "EV OEMs, battery, charging, automotive electronics; Tata Motors, Mahindra Electric, Ola Electric, Ather Energy, TVS, Hero MotoCorp, Bosch, Exide, Amara Raja, Hyundai",
+      "24",
+      "https://www.ibef.org/industry/electric-vehicle\nhttps://diyguru.org/guide/ev-jobs-in-india-2025-2030/\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.glassdoor.co.in/Salaries/electrical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Projection derived from EV manufacturing, battery systems and charging infrastructure opportunity through 2030."
+    ],
+    [
+      "B.Tech. EEE",
+      "4 Years",
+      "2030",
+      "Renewable Energy / Solar / Wind",
+      "Renewable Energy Design Engineer / Solar PV Engineer",
+      "35000",
+      "Renewable EPC, utilities, solar/wind developers, green energy; Adani Green, Tata Power Solar, ReNew, Suzlon, Siemens Gamesa, L&T, Waaree, Sterling & Wilson",
+      "18",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.ibef.org/industry/electric-vehicle\nhttps://www.investindia.gov.in/sector/construction\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/electrical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Includes design, commissioning, energy yield, O&M analytics and grid integration roles."
+    ],
+    [
+      "B.Tech. EEE",
+      "4 Years",
+      "2030",
+      "Power Systems / Smart Grid",
+      "Power Systems Engineer / Grid Automation Engineer",
+      "30000",
+      "Utilities, substations, smart-grid vendors, EPC, industrial power; Power Grid, NTPC, Tata Power, Siemens, ABB, Schneider Electric, GE Vernova, L&T, Hitachi Energy",
+      "17",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://indiainvestmentgrid.gov.in/national-infrastructure-pipeline\nhttps://www.investindia.gov.in/sector/construction\nhttps://www.glassdoor.co.in/Salaries/electrical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Demand driven by grid modernization, renewable integration, substations, protection systems and automation."
+    ],
+    [
+      "B.Tech. EEE",
+      "4 Years",
+      "2030",
+      "Electrical Design / Building Services",
+      "Electrical Design Engineer",
+      "45000",
+      "Construction, infrastructure, MEP, airports, metros, data centers; L&T, Tata Projects, Shapoorji Pallonji, AECOM, Jacobs, WSP, Cushman & Wakefield, Sterling & Wilson",
+      "16",
+      "https://content.knightfrank.com/research/2729/documents/en/skilled-employment-in-construction-sector-in-india-2023-10450.pdf\nhttps://www.reuters.com/world/india/indias-booming-construction-sector-could-add-30-mln-jobs-by-2030-knight-frank-2023-08-03/\nhttps://www.investindia.gov.in/sector/construction\nhttps://indiainvestmentgrid.gov.in/national-infrastructure-pipeline\nhttps://www.glassdoor.co.in/Salaries/electrical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Estimate tied to infrastructure, buildings, data centers, MEP design and industrial electrical systems."
+    ],
+    [
+      "B.Tech. EEE",
+      "4 Years",
+      "2030",
+      "Industrial Automation / Controls",
+      "Control Systems Engineer / PLC Automation Engineer",
+      "35000",
+      "Manufacturing, process industries, automation vendors, robotics; Siemens, ABB, Rockwell Automation, Schneider Electric, Honeywell, Bosch, Yokogawa, L&T, Tata Steel",
+      "18",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/electrical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Industry 4.0, robotics, physical AI and smart manufacturing are used as demand multipliers."
+    ],
+    [
+      "B.Tech. Civil Engineering",
+      "4 Years",
+      "2030",
+      "Construction Project Execution",
+      "Site Engineer / Project Engineer",
+      "120000",
+      "Construction, real estate, EPC, infrastructure; L&T, Tata Projects, Shapoorji Pallonji, NCC, Afcons, GMR, GVK, Megha Engineering, Sobha, Prestige, Brigade",
+      "12",
+      "https://content.knightfrank.com/research/2729/documents/en/skilled-employment-in-construction-sector-in-india-2023-10450.pdf\nhttps://www.reuters.com/world/india/indias-booming-construction-sector-could-add-30-mln-jobs-by-2030-knight-frank-2023-08-03/\nhttps://www.investindia.gov.in/sector/construction\nhttps://indiainvestmentgrid.gov.in/national-infrastructure-pipeline\nhttps://www.glassdoor.co.in/Salaries/civil-engineer-salary-SRCH_KO0%2C14.htm",
+      "Large-volume estimate based on construction and infrastructure growth; includes roads, buildings, bridges, metros and industrial projects."
+    ],
+    [
+      "B.Tech. Civil Engineering",
+      "4 Years",
+      "2030",
+      "BIM / Digital Construction",
+      "BIM Engineer / BIM Modeler",
+      "55000",
+      "AEC, design consultancies, infrastructure, global engineering centers; AECOM, WSP, Jacobs, AtkinsRéalis, Arcadis, L&T, Tata Consulting Engineers, Dar Al-Handasah",
+      "18",
+      "https://content.knightfrank.com/research/2729/documents/en/skilled-employment-in-construction-sector-in-india-2023-10450.pdf\nhttps://www.investindia.gov.in/sector/construction\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/bim-engineer-salary-SRCH_KO0%2C12.htm",
+      "Higher CTC due to BIM/Revit/Navisworks/4D/5D skills and global delivery center demand."
+    ],
+    [
+      "B.Tech. Civil Engineering",
+      "4 Years",
+      "2030",
+      "Structural Engineering",
+      "Structural Design Engineer",
+      "35000",
+      "Design consultancies, real estate, infrastructure, industrial structures; Ramboll, AECOM, WSP, Jacobs, L&T, Tata Consulting Engineers, SYSTRA, RITES, Stantec",
+      "16",
+      "https://content.knightfrank.com/research/2729/documents/en/skilled-employment-in-construction-sector-in-india-2023-10450.pdf\nhttps://www.reuters.com/world/india/indias-booming-construction-sector-could-add-30-mln-jobs-by-2030-knight-frank-2023-08-03/\nhttps://www.investindia.gov.in/sector/construction\nhttps://indiainvestmentgrid.gov.in/national-infrastructure-pipeline\nhttps://www.glassdoor.co.in/Salaries/civil-engineer-salary-SRCH_KO0%2C14.htm",
+      "Estimate includes entry structural analysis, design, detailing and code-compliance roles."
+    ],
+    [
+      "B.Tech. Civil Engineering",
+      "4 Years",
+      "2030",
+      "Planning / Quantity Survey / Contracts",
+      "Planning Engineer / Quantity Survey Engineer",
+      "45000",
+      "EPC, real estate, infra contractors, PMCs; L&T, Tata Projects, GMR, Adani Infra, RITES, CBRE, JLL, Turner & Townsend, Hill International",
+      "15",
+      "https://content.knightfrank.com/research/2729/documents/en/skilled-employment-in-construction-sector-in-india-2023-10450.pdf\nhttps://www.reuters.com/world/india/indias-booming-construction-sector-could-add-30-mln-jobs-by-2030-knight-frank-2023-08-03/\nhttps://www.investindia.gov.in/sector/construction\nhttps://www.glassdoor.co.in/Salaries/civil-engineer-salary-SRCH_KO0%2C14.htm",
+      "Includes Primavera/MS Project planning, cost estimation, billing, BOQ and contracts support."
+    ],
+    [
+      "B.Tech. Civil Engineering",
+      "4 Years",
+      "2030",
+      "Sustainable Infrastructure / Green Buildings",
+      "Sustainability Engineer / Green Building Analyst",
+      "25000",
+      "Real estate, infrastructure, ESG consulting, design firms; IGBC consultants, GBCI partners, AECOM, WSP, Jacobs, JLL, CBRE, Infosys campuses, Tata Projects",
+      "14",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.investindia.gov.in/sector/construction\nhttps://indiainvestmentgrid.gov.in/national-infrastructure-pipeline\nhttps://www.glassdoor.co.in/Salaries/civil-engineer-salary-SRCH_KO0%2C14.htm",
+      "Smaller but growing role pool linked to climate-resilient infrastructure, energy efficiency, ESG and green building compliance."
+    ],
+    [
+      "B.Tech. Mechanical Engineering",
+      "4 Years",
+      "2030",
+      "CAD / Product Design",
+      "Mechanical Design Engineer / CAD Engineer",
+      "75000",
+      "Automotive, aerospace, industrial products, engineering services; Tata Motors, Mahindra, Maruti Suzuki, Hyundai, Bosch, Siemens, L&T Technology Services, Cyient, Tata Elxsi",
+      "18",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.ibef.org/industry/electric-vehicle\nhttps://www.glassdoor.co.in/Salaries/mechanical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Includes CAD/CAE, product design, GD&T, simulation and digital engineering services."
+    ],
+    [
+      "B.Tech. Mechanical Engineering",
+      "4 Years",
+      "2030",
+      "EV / Automotive Systems",
+      "EV Systems Engineer / Automotive Engineer",
+      "55000",
+      "EV OEMs, auto ancillaries, powertrain, battery and thermal systems; Tata Motors, Mahindra, Ola Electric, Ather, TVS, Bosch, Hyundai, Maruti Suzuki, Hero MotoCorp",
+      "24",
+      "https://www.ibef.org/industry/electric-vehicle\nhttps://diyguru.org/guide/ev-jobs-in-india-2025-2030/\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.glassdoor.co.in/Salaries/mechanical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Projection uses EV direct and indirect job growth through 2030; includes battery packaging, powertrain, NVH and thermal systems."
+    ],
+    [
+      "B.Tech. Mechanical Engineering",
+      "4 Years",
+      "2030",
+      "Manufacturing / Production / Quality",
+      "Manufacturing Engineer / Production Engineer",
+      "90000",
+      "Automotive, electronics, industrial machinery, aerospace, metal, pharma manufacturing; Tata Motors, L&T, Siemens, Bosch, Schneider Electric, Dixon, Bharat Forge, HAL",
+      "15",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2115171\nhttps://www.glassdoor.co.in/Salaries/mechanical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "High-volume manufacturing estimate includes production planning, quality, lean manufacturing and industrial engineering."
+    ],
+    [
+      "B.Tech. Mechanical Engineering",
+      "4 Years",
+      "2030",
+      "Robotics / Mechatronics / Automation",
+      "Robotics Engineer / Mechatronics Engineer",
+      "35000",
+      "Automation, warehouses, electronics, automotive, industrial robotics; ABB, Siemens, Fanuc, Yaskawa, GreyOrange, Addverb, Amazon Robotics partners, Bosch, Tata Elxsi",
+      "25",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/mechanical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Demand linked to physical AI, robotics, warehouse automation and smart manufacturing."
+    ],
+    [
+      "B.Tech. Mechanical Engineering",
+      "4 Years",
+      "2030",
+      "Thermal / HVAC / Building Services",
+      "HVAC Engineer / Thermal Systems Engineer",
+      "30000",
+      "MEP, data centers, construction, manufacturing, energy; Blue Star, Voltas, Johnson Controls, Carrier, Trane, L&T, Tata Projects, Sterling & Wilson, Schneider Electric",
+      "16",
+      "https://content.knightfrank.com/research/2729/documents/en/skilled-employment-in-construction-sector-in-india-2023-10450.pdf\nhttps://www.reuters.com/world/india/indias-booming-construction-sector-could-add-30-mln-jobs-by-2030-knight-frank-2023-08-03/\nhttps://www.investindia.gov.in/sector/construction\nhttps://www.glassdoor.co.in/Salaries/mechanical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Includes HVAC design, cooling systems, industrial thermal systems and data-center infrastructure."
+    ],
+    [
+      "B.Tech. AI & DS",
+      "4 Years",
+      "2030",
+      "Artificial Intelligence / Machine Learning",
+      "AI/ML Engineer",
+      "75000",
+      "AI product firms, IT services, GCCs, fintech, healthcare, retail; Google, Microsoft, Amazon, NVIDIA, IBM, TCS, Infosys, Accenture, Fractal, Tiger Analytics, Jio Platforms",
+      "45",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/machine-learning-engineer-salary-SRCH_KO0%2C25.htm",
+      "WEF and Gartner both point to AI, data and agentic systems as major 2025-2030 demand areas; CTC reflects high-end AI engineering roles."
+    ],
+    [
+      "B.Tech. AI & DS",
+      "4 Years",
+      "2030",
+      "Data Science / Advanced Analytics",
+      "Data Scientist",
+      "65000",
+      "Analytics, BFSI, retail, healthcare, GCCs; Mu Sigma, Fractal, Tiger Analytics, Accenture, Deloitte, Amazon, Walmart Global Tech, JP Morgan, Goldman Sachs, HDFC Bank",
+      "40",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://wheebox.com/assets/pdf/ISR_Report_2026.pdf\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/data-scientist-salary-SRCH_KO0%2C14.htm",
+      "Projection includes predictive modeling, experimentation, NLP/CV analytics and decision-science roles."
+    ],
+    [
+      "B.Tech. AI & DS",
+      "4 Years",
+      "2030",
+      "Generative AI / LLM Engineering",
+      "Generative AI Engineer / LLM Application Engineer",
+      "45000",
+      "AI platforms, SaaS, IT services, BFSI GCCs, healthcare AI; Microsoft, Google, OpenAI ecosystem partners, Accenture, TCS, Infosys, Cognizant, Deloitte, Kore.ai, Zoho",
+      "50",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/machine-learning-engineer-salary-SRCH_KO0%2C25.htm",
+      "Projected high-skill role linked to AI-native development platforms, domain-specific LMs, multi-agent systems and enterprise GenAI adoption."
+    ],
+    [
+      "B.Tech. AI & DS",
+      "4 Years",
+      "2030",
+      "MLOps / AI Platform Engineering",
+      "MLOps Engineer / AI Platform Engineer",
+      "38000",
+      "Cloud, GCCs, AI product firms, banking, retail; AWS partners, Azure partners, Google Cloud partners, Databricks partners, JPMorgan, Walmart, TCS, Infosys, HCLTech",
+      "38",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/cloud-engineer-salary-SRCH_KO0%2C14.htm\nhttps://www.glassdoor.co.in/Salaries/devops-engineer-salary-SRCH_KO0%2C15.htm",
+      "Includes deployment, monitoring, model governance, feature stores, LLMOps and production AI platform roles."
+    ],
+    [
+      "B.Tech. AI & DS",
+      "4 Years",
+      "2030",
+      "Business Intelligence / Analytics",
+      "BI Analyst / Data Analyst",
+      "100000",
+      "BFSI, retail, e-commerce, IT services, consulting, GCCs; Deloitte, EY, KPMG, Accenture, TCS, Infosys, Amazon, Flipkart, Walmart Global Tech, HDFC Bank",
+      "24",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://wheebox.com/assets/pdf/ISR_Report_2026.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.glassdoor.co.in/Salaries/data-scientist-salary-SRCH_KO0%2C14.htm",
+      "Large-volume role pool across dashboarding, SQL, Power BI/Tableau, MIS analytics and business reporting."
+    ],
+    [
+      "B.Tech. CS&IT",
+      "4 Years",
+      "2030",
+      "IT Systems / Enterprise Technology",
+      "IT Systems Analyst / Application Support Engineer",
+      "75000",
+      "IT services, enterprise IT, GCCs, BFSI, healthcare; TCS, Infosys, Wipro, HCLTech, Cognizant, Accenture, IBM, Oracle, Capgemini, Deloitte",
+      "20",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://wheebox.com/assets/pdf/ISR_Report_2026.pdf\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/software-engineer-salary-SRCH_KO0%2C17.htm",
+      "Includes enterprise applications, ITSM, application support, cloud support and systems analysis."
+    ],
+    [
+      "B.Tech. CS&IT",
+      "4 Years",
+      "2030",
+      "Networks / Cyber Infrastructure",
+      "Network Security Engineer",
+      "50000",
+      "Telecom, IT infrastructure, cloud, BFSI, SOC providers; Cisco, Palo Alto Networks, Fortinet, Airtel, Jio, IBM, TCS, HCLTech, Wipro, Accenture",
+      "22",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://www.glassdoor.co.in/Salaries/cyber-security-analyst-salary-SRCH_KO0%2C22.htm\nhttps://www.glassdoor.co.in/Salaries/network-engineer-salary-SRCH_KO0%2C16.htm",
+      "Demand tied to networks, cybersecurity, zero trust, SOC operations and cloud infrastructure."
+    ],
+    [
+      "B.Tech. CS&IT",
+      "4 Years",
+      "2030",
+      "Enterprise Applications / Low-Code / ERP",
+      "Enterprise Application Developer / ERP Technical Consultant",
+      "65000",
+      "ERP, CRM, SaaS, IT consulting, GCCs; SAP, Oracle, Salesforce, ServiceNow, Microsoft Dynamics partners, Deloitte, Accenture, Infosys, TCS, Capgemini",
+      "25",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/software-engineer-salary-SRCH_KO0%2C17.htm",
+      "Projection includes ERP/CRM customization, API integration, low-code platforms and enterprise workflow automation."
+    ],
+    [
+      "B.Tech. CS&IT",
+      "4 Years",
+      "2030",
+      "Database / Data Platforms",
+      "Database Administrator / Data Platform Engineer",
+      "45000",
+      "IT services, BFSI, cloud, GCCs, SaaS; Oracle, Microsoft, AWS partners, Google Cloud partners, IBM, Accenture, TCS, Infosys, JP Morgan, HDFC Bank",
+      "24",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/data-engineer-salary-SRCH_KO0%2C13.htm",
+      "Includes database administration, cloud databases, data governance, backup, reliability and performance tuning."
+    ],
+    [
+      "B.Tech. CS&IT",
+      "4 Years",
+      "2030",
+      "Digital Transformation / IT Consulting",
+      "IT Consultant / Digital Transformation Analyst",
+      "55000",
+      "Consulting, IT services, BFSI, manufacturing, GCCs; Accenture, Deloitte, PwC, EY, KPMG, Capgemini, Infosys Consulting, TCS, Tech Mahindra",
+      "28",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/software-engineer-salary-SRCH_KO0%2C17.htm",
+      "Includes process digitization, cloud migration, AI enablement, business analysis and technology consulting entry roles."
+    ],
+    [
+      "B.Tech. CS & IOT",
+      "4 Years",
+      "2030",
+      "IoT Embedded Software",
+      "IoT Embedded Software Engineer",
+      "45000",
+      "IoT platforms, automotive, industrial automation, smart devices, electronics; Bosch, Siemens, Schneider Electric, Honeywell, Tata Elxsi, L&T Technology Services, Qualcomm, Intel",
+      "30",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://ncvet.gov.in/wp-content/uploads/2025/07/semiconductor-strategy-report-2025.pdf\nhttps://www.ibef.org/industry/electric-vehicle\nhttps://www.pib.gov.in/PressReleasePage.aspx?PRID=2115171\nhttps://www.glassdoor.co.in/Salaries/embedded-software-engineer-salary-SRCH_KO0%2C26.htm",
+      "IoT role pool linked to smart products, EV electronics, industrial devices and physical AI."
+    ],
+    [
+      "B.Tech. CS & IOT",
+      "4 Years",
+      "2030",
+      "Edge AI / Connected Devices",
+      "Edge AI / IoT Solutions Engineer",
+      "35000",
+      "Smart manufacturing, telecom, cloud IoT, robotics, smart cities; AWS IoT partners, Azure IoT partners, Google Cloud partners, Cisco, Siemens, Tata Elxsi, Bosch, Schneider Electric",
+      "36",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.glassdoor.co.in/Salaries/machine-learning-engineer-salary-SRCH_KO0%2C25.htm\nhttps://www.glassdoor.co.in/Salaries/embedded-software-engineer-salary-SRCH_KO0%2C26.htm",
+      "Projected high-end role for combining embedded systems, edge inference, device data and AI-native platforms."
+    ],
+    [
+      "B.Tech. CS & IOT",
+      "4 Years",
+      "2030",
+      "Industrial IoT / Automation",
+      "Industrial Automation Engineer / IIoT Engineer",
+      "40000",
+      "Manufacturing, process industries, energy, automotive, robotics; Siemens, ABB, Rockwell Automation, Honeywell, Schneider Electric, Bosch, L&T, Tata Steel, Reliance Industries",
+      "24",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf\nhttps://www.glassdoor.co.in/Salaries/electrical-design-engineer-salary-SRCH_KO0%2C26.htm",
+      "Includes SCADA, PLC, industrial networks, sensor integration, predictive maintenance and factory digitization."
+    ],
+    [
+      "B.Tech. CS & IOT",
+      "4 Years",
+      "2030",
+      "Cloud IoT / Platform Engineering",
+      "Cloud IoT Platform Engineer",
+      "30000",
+      "Cloud providers, IoT SaaS, telecom, smart infrastructure, GCCs; AWS, Microsoft, Google, IBM, Oracle, Cisco, Jio Platforms, Airtel, TCS, Infosys",
+      "32",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/\nhttps://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/\nhttps://www.glassdoor.co.in/Salaries/cloud-engineer-salary-SRCH_KO0%2C14.htm",
+      "Smaller but premium role pool covering device management, digital twins, telemetry, cloud-native services and data ingestion."
+    ],
+    [
+      "B.Tech. CS & IOT",
+      "4 Years",
+      "2030",
+      "IoT Security / Device Trust",
+      "IoT Cybersecurity Engineer",
+      "25000",
+      "Cybersecurity, IoT platforms, automotive, industrial automation, defence; Palo Alto Networks, Cisco, Fortinet, Bosch, Honeywell, Siemens, Tata Elxsi, HCLTech, Wipro",
+      "28",
+      "https://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026\nhttps://www.gartner.com/en/articles/top-technology-trends-2026\nhttps://www.weforum.org/publications/the-future-of-jobs-report-2025/\nhttps://www.glassdoor.co.in/Salaries/cyber-security-analyst-salary-SRCH_KO0%2C22.htm\nhttps://www.glassdoor.co.in/Salaries/embedded-software-engineer-salary-SRCH_KO0%2C26.htm",
+      "Specialized role linked to AI security, preemptive cybersecurity, device identity, secure firmware and connected-infrastructure risk."
+    ]
+  ],
+  "Program wise top5 specilisation": [
+    [
+      "Program",
+      "Domain: Specialization (having highest demand in job role based openings)"
+    ],
+    [
+      "B.Tech. CSE",
+      "Software Engineering / Full Stack Development"
+    ],
+    [
+      "",
+      "Cloud Computing / Platform Engineering"
+    ],
+    [
+      "",
+      "Cybersecurity / Secure Software"
+    ],
+    [
+      "",
+      "Data Engineering / Big Data"
+    ],
+    [
+      "",
+      "Software Quality / Automation"
+    ],
+    [
+      "B.Tech. ECE",
+      "VLSI / Semiconductor Design"
+    ],
+    [
+      "",
+      "Embedded Systems / Firmware"
+    ],
+    [
+      "",
+      "Telecom / 5G / Network Engineering"
+    ],
+    [
+      "",
+      "RF / Communication Systems"
+    ],
+    [
+      "",
+      "Electronics Hardware / PCB Design"
+    ],
+    [
+      "B.Tech. Biotechnology",
+      "Bioprocess / Biomanufacturing"
+    ],
+    [
+      "",
+      "Quality Assurance / Quality Control"
+    ],
+    [
+      "",
+      "Clinical Research / Regulatory Affairs"
+    ],
+    [
+      "",
+      "Bioinformatics / Computational Biology"
+    ],
+    [
+      "",
+      "R&D / Industrial Biotechnology"
+    ],
+    [
+      "B.Tech. EEE",
+      "EV Powertrain / Battery Systems"
+    ],
+    [
+      "",
+      "Renewable Energy / Solar / Wind"
+    ],
+    [
+      "",
+      "Power Systems / Smart Grid"
+    ],
+    [
+      "",
+      "Electrical Design / Building Services"
+    ],
+    [
+      "",
+      "Industrial Automation / Controls"
+    ],
+    [
+      "B.Tech. Civil Engineering",
+      "Construction Project Execution"
+    ],
+    [
+      "",
+      "BIM / Digital Construction"
+    ],
+    [
+      "",
+      "Structural Engineering"
+    ],
+    [
+      "",
+      "Planning / Quantity Survey / Contracts"
+    ],
+    [
+      "",
+      "Sustainable Infrastructure / Green Buildings"
+    ],
+    [
+      "B.Tech. Mechanical Engineering",
+      "CAD / Product Design"
+    ],
+    [
+      "",
+      "EV / Automotive Systems"
+    ],
+    [
+      "",
+      "Manufacturing / Production / Quality"
+    ],
+    [
+      "",
+      "Robotics / Mechatronics / Automation"
+    ],
+    [
+      "",
+      "Thermal / HVAC / Building Services"
+    ],
+    [
+      "B.Tech. AI & DS",
+      "Artificial Intelligence / Machine Learning"
+    ],
+    [
+      "",
+      "Data Science / Advanced Analytics"
+    ],
+    [
+      "",
+      "Generative AI / LLM Engineering"
+    ],
+    [
+      "",
+      "MLOps / AI Platform Engineering"
+    ],
+    [
+      "",
+      "Business Intelligence / Analytics"
+    ],
+    [
+      "B.Tech. CS&IT",
+      "IT Systems / Enterprise Technology"
+    ],
+    [
+      "",
+      "Networks / Cyber Infrastructure"
+    ],
+    [
+      "",
+      "Enterprise Applications / Low-Code / ERP"
+    ],
+    [
+      "",
+      "Database / Data Platforms"
+    ],
+    [
+      "",
+      "Digital Transformation / IT Consulting"
+    ],
+    [
+      "B.Tech. CS & IOT",
+      "IoT Embedded Software"
+    ],
+    [
+      "",
+      "Edge AI / Connected Devices"
+    ],
+    [
+      "",
+      "Industrial IoT / Automation"
+    ],
+    [
+      "",
+      "Cloud IoT / Platform Engineering"
+    ],
+    [
+      "",
+      "IoT Security / Device Trust"
+    ]
+  ],
+  "Summary": [
+    [
+      "S.No",
+      "Program",
+      "No. of Top Job Roles with specialisations",
+      "Total Projected Openings in 2029-2030",
+      "Highest Projected CTC (₹ LPA)",
+      "Placement Year",
+      "Key Demand Cluster"
+    ],
+    [
+      "1",
+      "B.Tech. CSE",
+      "5",
+      "470000",
+      "35",
+      "2030",
+      "Software, cloud, cyber, data engineering"
+    ],
+    [
+      "2",
+      "B.Tech. ECE",
+      "5",
+      "217000",
+      "35",
+      "2030",
+      "VLSI, embedded, telecom, electronics"
+    ],
+    [
+      "3",
+      "B.Tech. Biotechnology",
+      "5",
+      "160000",
+      "22",
+      "2030",
+      "Biomanufacturing, QC, clinical research, bioinformatics"
+    ],
+    [
+      "4",
+      "B.Tech. EEE",
+      "5",
+      "185000",
+      "24",
+      "2030",
+      "EV, renewable energy, smart grid, automation"
+    ],
+    [
+      "5",
+      "B.Tech. Civil Engineering",
+      "5",
+      "280000",
+      "18",
+      "2030",
+      "Construction, BIM, structural, planning, sustainability"
+    ],
+    [
+      "6",
+      "B.Tech. Mechanical Engineering",
+      "5",
+      "285000",
+      "25",
+      "2030",
+      "Design, EV, manufacturing, robotics, HVAC"
+    ],
+    [
+      "7",
+      "B.Tech. AI & DS",
+      "5",
+      "323000",
+      "50",
+      "2030",
+      "AI/ML, GenAI, data science, MLOps, BI"
+    ],
+    [
+      "8",
+      "B.Tech. CS&IT",
+      "5",
+      "290000",
+      "28",
+      "2030",
+      "Enterprise IT, networks, ERP, database, consulting"
+    ],
+    [
+      "9",
+      "B.Tech. CS & IOT",
+      "5",
+      "175000",
+      "36",
+      "2030",
+      "IoT, edge AI, IIoT, cloud IoT, IoT security"
+    ]
+  ],
+  "Source Notes": [
+    [
+      "Source / Report",
+      "URL",
+      "How used in workbook"
+    ],
+    [
+      "India Skills Report 2026",
+      "https://wheebox.com/assets/pdf/ISR_Report_2026.pdf",
+      "Used for employability and skill-readiness context, especially technology, AI, digital and graduate employability assumptions."
+    ],
+    [
+      "TeamLease EdTech Career Outlook HY1 2026",
+      "https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf",
+      "Used for fresher hiring intent, entry-level demand clusters and roles with campus hiring relevance."
+    ],
+    [
+      "World Economic Forum - Future of Jobs Report 2025",
+      "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+      "Used for 2025-2030 growth of AI, big data, software, cyber, networks, green transition and engineering roles."
+    ],
+    [
+      "Gartner Top Strategic Technology Trends 2026",
+      "https://www.gartner.com/en/articles/top-technology-trends-2026",
+      "Used for AI-native platforms, multiagent systems, domain-specific language models, physical AI, confidential computing and cybersecurity role assumptions."
+    ],
+    [
+      "Gartner 2026 Technology Trends Press Release",
+      "https://www.gartner.com/en/newsroom/press-releases/2025-10-20-gartner-identifies-the-top-strategic-technology-trends-for-2026",
+      "Used for supporting demand in multiagent systems, domain-specific LMs and AI security platforms."
+    ],
+    [
+      "Reuters / Nasscom - India IT sector FY26",
+      "https://www.reuters.com/world/india/indias-technology-sector-grow-61-fiscal-2026-industry-body-says-2026-02-24/",
+      "Used for IT sector growth, direct tech employment and net job-addition baseline."
+    ],
+    [
+      "Reuters / Nasscom-Zinnov - India GCC FY26",
+      "https://www.reuters.com/world/india/indias-offshore-tech-hubs-hit-984-bln-revenue-fy26-nearing-2030-forecast-report-2026-05-06/",
+      "Used for GCC expansion, software development, R&D and strategic technology role demand."
+    ],
+    [
+      "Zinnov-Nasscom GCC Landscape Report",
+      "https://zinnov.com/centers-of-excellence/zinnov-nasscom-india-gcc-landscape-report-the-5-year-journey-report/",
+      "Used for 2030 GCC headcount and revenue trajectory."
+    ],
+    [
+      "Semiconductor Workforce Strategy Report 2025",
+      "https://ncvet.gov.in/wp-content/uploads/2025/07/semiconductor-strategy-report-2025.pdf",
+      "Used for semiconductor, VLSI, ECE and electronics workforce demand."
+    ],
+    [
+      "Taggd Semiconductor Workforce India 2026",
+      "https://taggd.in/blogs/semiconductor-workforce-in-india/",
+      "Used for semiconductor jobs estimate and distribution across fabs, ATMP, chip design, embedded and materials roles."
+    ],
+    [
+      "PIB Electronics Manufacturing 2025",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2115171",
+      "Used for electronics manufacturing, PCB, components and domestic electronics production opportunity."
+    ],
+    [
+      "PIB Bioeconomy 2030 Target",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242405",
+      "Used for biotechnology, biomanufacturing, bioeconomy and startup demand assumptions."
+    ],
+    [
+      "BIRAC India BioEconomy Report 2024",
+      "https://birac.nic.in/webcontent/IBER_2024.pdf",
+      "Used for biotechnology sector growth, startups and bioeconomy 2030 target."
+    ],
+    [
+      "IBEF Electric Vehicle Industry India",
+      "https://www.ibef.org/industry/electric-vehicle",
+      "Used for EV, charging infrastructure, powertrain, battery and automotive engineering demand."
+    ],
+    [
+      "DIYGuru EV Jobs India 2025-2030",
+      "https://diyguru.org/guide/ev-jobs-in-india-2025-2030/",
+      "Used as a sector estimate for direct and indirect EV job creation by 2030."
+    ],
+    [
+      "Knight Frank - Skilled Employment in Construction",
+      "https://content.knightfrank.com/research/2729/documents/en/skilled-employment-in-construction-sector-in-india-2023-10450.pdf",
+      "Used for civil engineering, construction workforce, engineers and technician demand through FY2029-30."
+    ],
+    [
+      "Reuters - Construction Jobs by 2030",
+      "https://www.reuters.com/world/india/indias-booming-construction-sector-could-add-30-mln-jobs-by-2030-knight-frank-2023-08-03/",
+      "Used for construction employment and civil engineering demand."
+    ],
+    [
+      "Invest India - Construction Sector",
+      "https://www.investindia.gov.in/sector/construction",
+      "Used for construction market growth and infrastructure-linked opportunities."
+    ],
+    [
+      "National Infrastructure Pipeline",
+      "https://indiainvestmentgrid.gov.in/national-infrastructure-pipeline",
+      "Used for infrastructure sector demand context across civil, electrical and construction roles."
+    ],
+    [
+      "MSDE National Skill Gap Study for High Growth Sectors",
+      "https://www.msde.gov.in/static/uploads/2025/07/6a62ad4129b524c392ed1450393804f4.pdf",
+      "Used for skill-gap context across manufacturing, healthcare/life sciences, electronics, infrastructure and green sectors."
+    ],
+    [
+      "Glassdoor salary pages",
+      "https://www.glassdoor.co.in/Salaries/index.htm",
+      "Used as salary-validation source for role-wise pay ranges; row-wise salary pages are listed directly in Role Mapping."
+    ],
+    [
+      "Projection method note",
+      "",
+      "Projected openings are rounded India-level annual opportunity estimates for 2030 placement season. They are not guaranteed vacancies and should be reviewed annually before placement planning."
+    ]
+  ]
+}
