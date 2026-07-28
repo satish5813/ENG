@@ -360,6 +360,60 @@
   .openings-bar-wrap{ display:flex; height:8px; border-radius:8px; overflow:hidden; gap:1px; }
   .openings-bar-seg{ height:100%; border-radius:4px; transition:flex .5s ease; }
 
+  /* 2026 → 2030 specialization projection bars */
+  .proj-row{ display:flex; align-items:center; gap:8px; }
+  .proj-yr{ font-size:.62rem; font-weight:700; letter-spacing:.08em; color:#9CA3AF; width:26px; flex:none; }
+  .proj-track{ flex:1 1 auto; height:7px; border-radius:6px; background:#F3F4F6; overflow:hidden; }
+  .proj-fill{ display:block; height:100%; border-radius:6px; transition:width .6s cubic-bezier(.4,0,.2,1); }
+  .proj-val{ font-size:.72rem; font-weight:600; color:#374151; width:56px; text-align:right; flex:none; }
+
+  /* Projection strip inside a certification-journey row */
+  .cj-domain-proj{ display:flex; align-items:center; gap:7px; margin-top:7px; flex-wrap:wrap; }
+  .cj-proj-label{ font-size:.62rem; font-weight:600; color:#6B7280; white-space:nowrap; }
+  .shrink-tag{ display:inline-block; margin-left:.3rem; padding:0 .3rem; border-radius:3px;
+               font-size:.55rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase;
+               background:#FEF2F4; color:#9F1239; border:1px solid #FCE4E8; }
+
+  /* Graduating-year projection · animated 2026 → 2030 columns */
+  .gy{ display:flex; align-items:flex-end; gap:5px; }
+  .gy-col{ flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:stretch; gap:4px; }
+  .gy-slot{ height:52px; display:flex; align-items:flex-end; }
+  .gy-bar{ width:100%; height:0; border-radius:4px 4px 2px 2px; opacity:.35;
+           transition:height .95s cubic-bezier(.22,1,.36,1), opacity .95s ease; }
+  .gy.on .gy-bar{ opacity:1; }
+  .gy-col.grad .gy-bar{ box-shadow:0 0 0 2px #FFFFFF, 0 0 0 3.5px currentColor; }
+  .gy-yr{ font-size:.6rem; font-weight:700; color:#9CA3AF; text-align:center; letter-spacing:.02em; }
+  .gy-col.grad .gy-yr{ color:#0F172A; }
+  .gy-num{ font-size:.58rem; font-weight:600; color:#6B7280; text-align:center;
+           font-variant-numeric:tabular-nums; opacity:0; transition:opacity .5s ease .5s; }
+  .gy.on .gy-num{ opacity:1; }
+
+  /* Compact inline variant for the certification-journey rows */
+  .gy.mini{ gap:2.5px; display:inline-flex; vertical-align:middle; }
+  .gy.mini .gy-slot{ height:18px; }
+  .gy.mini .gy-col{ width:7px; flex:none; gap:0; }
+  .gy.mini .gy-yr, .gy.mini .gy-num{ display:none; }
+  .gy.mini .gy-col.grad .gy-bar{ box-shadow:none; }
+
+  @media (prefers-reduced-motion: reduce){
+    .gy-bar{ transition:none } .gy-num{ transition:none }
+  }
+
+  /* Data-provenance pill — amber when static, green + pulsing when a live feed is present */
+  .live-pill{ display:inline-flex; align-items:center; gap:.4rem; padding:.28rem .6rem; border-radius:9999px;
+              border:1px solid; font-size:.7rem; font-weight:600; white-space:nowrap; }
+  .live-pill.sm{ padding:.18rem .45rem; font-size:.62rem; gap:.3rem; }
+
+  /* "updated on" stamp beside a revised figure — flips green when a live feed is driving it */
+  .upd-tag{ display:inline-block; margin-left:.3rem; padding:0 .28rem; border-radius:3px;
+            font-size:.58rem; font-weight:700; letter-spacing:.02em; white-space:nowrap;
+            background:#F5F6F8; color:#6B7280; border:1px solid #E5E7EB; }
+  .upd-tag.live{ background:#ECFDF5; color:#047857; border-color:#A7F3D0; }
+  .live-dot{ width:7px; height:7px; border-radius:9999px; flex:none; }
+  .live-dot.on{ animation:livepulse 1.8s ease-in-out infinite; }
+  @keyframes livepulse{ 0%,100%{ box-shadow:0 0 0 0 currentColor; opacity:1 } 50%{ box-shadow:0 0 0 4px transparent; opacity:.55 } }
+  @media (prefers-reduced-motion: reduce){ .live-dot.on{ animation:none } }
+
   /* ═══════════════════════════════════════
      YEAR-WISE CAREER ROADMAP
   ════════════════════════════════════════ */
@@ -435,7 +489,7 @@
   .sec-nav a.active{ background:#FFFFFF; color:#0F172A; box-shadow:0 1px 2px rgba(15,23,42,.08); }
 
   /* Anchor scroll offset for sticky header + tabs (~130px) */
-  #sec-certpath, #sec-workbook, #sec-matrix, #sec-pkgs, #sec-roadmap, #sec-sources {
+  #sec-certpath, #sec-workbook, #sec-matrix, #sec-gcc, #sec-pkgs, #sec-roadmap, #sec-sources {
     scroll-margin-top: 140px;
   }
 
@@ -736,10 +790,11 @@
   .cj-row:hover{ box-shadow: 0 6px 20px -8px rgba(15,23,42,.12); }
   .cj-row.priority{ background:linear-gradient(180deg,#fff,#FFFBEB55); border-color:#FDE68A; }
   .cj-row.priority::before{
-    content:'★ PRIORITY'; position:absolute; top:-6px; left:14px;
+    content: attr(data-prio); position:absolute; top:-6px; left:14px;
     font-size:.55rem; font-weight:800; letter-spacing:.1em; color:#fff;
     background:#9F1239; padding:.13rem .42rem; border-radius:4px;
   }
+  .cj-row.priority[data-prio*="GROWTH"]:not([data-prio*="VOLUME"])::before{ background:#047857; }
   .cj-row{ position:relative; }
 
   .cj-domain-meta{
@@ -906,8 +961,17 @@
     <div class="lg:col-span-4 grid grid-cols-2 gap-3">
       <div class="kpi"><div class="label">Departments</div><div class="val"><span data-counter="6">0</span></div><div class="sub">CSE · ECE · EEE · ME · Civil · Biotech</div></div>
       <div class="kpi"><div class="label">Cert Levels · L0 → L3</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Foundation → Specialist per domain</div></div>
-      <div class="kpi"><div class="label">Academic Years</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Year 1 → Year 4 roadmap</div></div>
-      <div class="kpi"><div class="label">India Openings · 2030</div><div class="val"><span data-counter="23">0</span><span class="text-klef-700">.85L</span></div><div class="sub">across the six departments</div></div>
+      <div class="kpi col-span-2"><div class="label">Academic Years</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Year 1 → Year 4 roadmap</div></div>
+      <div class="kpi">
+        <div class="label">India Openings · Now</div>
+        <div class="val" id="heroOpenNow">—</div>
+        <div class="sub mt-1" id="heroOpenStatus"></div>
+      </div>
+      <div class="kpi">
+        <div class="label">Projected · 2030</div>
+        <div class="val" id="heroProj2030">—</div>
+        <div class="sub" id="heroProjSub"></div>
+      </div>
     </div>
   </div>
 </section>
@@ -1503,7 +1567,7 @@ function certAnimSection(b){
       const p = certPrice(l.cert); return s + (p?.inr || 0);
     }, 0);
     return `
-    <div class="cj-row ${d.priority?'priority':''}" style="animation-delay:${idx*70}ms">
+    <div class="cj-row ${isPriority(d)?'priority':''}" data-prio="${priorityLabel(d)}" style="animation-delay:${idx*70}ms">
       <div class="cj-domain-meta">
         <div class="cj-domain-icon" style="background:${ac}14;border:1px solid ${ac}33;color:${ac}">${icon(ic)}</div>
         <div class="cj-domain-name" title="${d.domain}">${d.domain}</div>
@@ -1512,6 +1576,17 @@ function certAnimSection(b){
           <span>${fmt(d.openings)} open</span>
           <span title="Total path cost">~₹${Math.round(totalDomainInr/1000)}K total</span>
         </div>
+        ${d.openings30 ? `
+        <div class="cj-domain-proj" title="Projected India openings for each graduating batch, 2026 through 2030">
+          ${gradYearsHTML(d.openings, d.openings30, ac, {mini:true})}
+          <span class="cj-proj-label">
+            → <strong class="text-ink-900">${fmt(d.openings30)}</strong> by 2030
+            <span style="color:${isShrinking(d)?'#C8102E':'#047857'};font-weight:700">
+              (${isShrinking(d)?'▼ −':'▲ +'}${fmt(Math.abs((d.openings30||0)-(d.openings||0)))})
+            </span>${d.mapped===false?' <span style="color:#9CA3AF">· est.</span>':''}
+            ${isShrinking(d)?'<span class="shrink-tag">▼ shrinking</span>':''}
+          </span>
+        </div>` : ''}
       </div>
       <div class="cj-flow">
         ${levels.map((lv,i)=>{
@@ -1575,7 +1650,7 @@ function certAnimSection(b){
           </div>
           <div>
             <div class="label">Domains in ${b.short}</div>
-            <div><strong>${b.domains.length}</strong> · ${b.domains.filter(d=>d.priority).length} priority</div>
+            <div title="★ PRIORITY is applied automatically when a domain is GROWING and reaches ${fmt(PRIORITY_THRESHOLD)}+ openings by 2030. Shrinking domains never get it, however large they are today."><strong>${b.domains.length}</strong> · ${b.domains.filter(isPriority).length} priority <span style="color:#9CA3AF;font-weight:400">(growing to ≥${Math.round(PRIORITY_THRESHOLD/1000)}K by '30)</span></div>
           </div>
           <div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">
             Prices are typical exam fees from official vendor websites.<br>
@@ -1728,6 +1803,7 @@ const BRANCHES = [
   /* ============================== CSE ============================== */
   {
     id:'cse', name:'Computer Science & Engineering', short:'CSE',
+    gccTopCTC:45, gccFirms:['Google','Microsoft','Amazon','Walmart Global Tech','Goldman Sachs','JPMorgan Chase','Morgan Stanley','Target India','Cisco','Dell Technologies'],
     accent:'#3B82F6',
     cohort:5000, faculty:176,
     averageCTC:'10–15', topCTC:50, topCTCLabel:'₹30 – 50 LPA',
@@ -1737,7 +1813,7 @@ const BRANCHES = [
       { domain:'Generative AI / LLMs / Agentic AI', priority:true,
         L0:'GitHub Copilot Foundations', L1:'NVIDIA GenAI / LangChain Pro',
         L2:'Pinecone / Weaviate Vector DB Pro', L3:'Anthropic / OpenAI Solution Architect',
-        topCTC:50, openings:45000,
+        topCTC:50, openings:70000, prevOpenings:45000, openings30:250000, mapped:true,
         focus:'RAG, multi-agent orchestration, fine-tuning, evaluation, MCP-based tool use.',
         capstone:'Production RAG with LangGraph + vector DB + LoRA-fine-tuned LLM, RAGAS evaluation, sub-2s p95.',
         companies:['Microsoft','Google','OpenAI partners','Accenture','TCS','Infosys','Cognizant','Deloitte','Kore.ai','Zoho','NVIDIA'],
@@ -1757,7 +1833,7 @@ const BRANCHES = [
       { domain:'AI / ML', priority:true,
         L0:'AWS Cloud Practitioner', L1:'AWS ML Specialty',
         L2:'Databricks ML Professional', L3:'NVIDIA DLI Enterprise / Vertex AI Pro',
-        topCTC:45, openings:75000,
+        topCTC:45, openings:250000, prevOpenings:75000, openings30:600000, mapped:true,
         focus:'Applied ML — supervised, deep, recommender, and production MLOps.',
         capstone:'End-to-end ML pipeline with feature store, A/B deployment and monitoring on SageMaker / Vertex AI.',
         companies:['Google','Microsoft','Amazon','NVIDIA','IBM','TCS','Infosys','Accenture','Fractal','Tiger Analytics','Jio Platforms'],
@@ -1777,7 +1853,7 @@ const BRANCHES = [
       { domain:'Cloud Computing', priority:true,
         L0:'AZ-900 / AWS CCP / GCP CDL', L1:'AWS SAA / Azure AZ-104',
         L2:'AWS DevOps Pro / Terraform Associate', L3:'AWS Solutions Architect Professional',
-        topCTC:30, openings:70000,
+        topCTC:30, openings:180000, prevOpenings:70000, openings30:320000, mapped:true,
         focus:'Multi-cloud architecture, IaC, observability, FinOps, secret management.',
         capstone:'Multi-cloud microservices on AWS+Azure+GCP with Terraform, Helm, Vault, Prometheus/Grafana.',
         companies:['AWS','Microsoft','Google','IBM','Oracle','Deloitte','Accenture','TCS','Infosys'],
@@ -1797,7 +1873,7 @@ const BRANCHES = [
       { domain:'Data Engineering / Big Data',
         L0:'Microsoft DP-900', L1:'Databricks Data Engineer Associate',
         L2:'Snowflake SnowPro Core', L3:'SAS Certified Data Scientist',
-        topCTC:32, openings:85000,
+        topCTC:32, openings:110000, prevOpenings:85000, openings30:230000, mapped:true,
         focus:'Lakehouse, streaming, feature stores, governance, analytics engineering.',
         capstone:'Real-time lakehouse with Kafka + Spark + Delta + online inference + drift dashboard.',
         companies:['Walmart Global Tech','JP Morgan','Goldman Sachs','Amazon','Microsoft','Google','Fractal','Tiger Analytics','TCS','Infosys'],
@@ -1817,7 +1893,7 @@ const BRANCHES = [
       { domain:'Cyber Security & Ethical Hacking', priority:true,
         L0:'CompTIA Security+', L1:'EC-Council CEH',
         L2:'Offensive Security OSCP', L3:'Cisco CCIE Security / GIAC GPEN',
-        topCTC:22, openings:65000,
+        topCTC:22, openings:130000, prevOpenings:65000, openings30:260000, mapped:true,
         focus:'Pen-testing, SOC, cloud security, application security, AI security.',
         capstone:'Full pen-test of a simulated AD + cloud estate with CVSS scoring and MITRE ATT&CK mapping.',
         companies:['Palo Alto Networks','Cisco','IBM','Deloitte','EY','KPMG','Accenture','TCS','Infosys','HCLTech','Wipro'],
@@ -1837,7 +1913,7 @@ const BRANCHES = [
       { domain:'Software Quality / Automation',
         L0:'ISTQB Foundations', L1:'Selenium / Cypress Pro',
         L2:'JMeter / k6 Performance Pro', L3:'Microsoft Playwright + SDET Architect',
-        topCTC:22, openings:90000,
+        topCTC:22, openings:120000, prevOpenings:90000, openings30:105000, mapped:true,
         focus:'Automation, API testing, load/perf, contract testing, test design.',
         capstone:'End-to-end automation suite with Playwright + Cypress + k6 + Allure dashboard, in CI.',
         companies:['TCS','Infosys','Cognizant','Capgemini','Accenture','IBM','Oracle','Salesforce','Amazon','Paytm','Razorpay'],
@@ -1857,7 +1933,7 @@ const BRANCHES = [
       { domain:'Full Stack Development (MERN — Mandatory)',
         L0:'MongoDB Associate Developer', L1:'MongoDB Associate Dev for Node.js',
         L2:'MongoDB Professional Developer', L3:'Red Hat EAP / Spring Pro',
-        topCTC:35, openings:160000,
+        topCTC:35, openings:300000, prevOpenings:160000, openings30:330000, mapped:true,
         focus:'MongoDB schema design, REST + WebSockets, React + Redux Toolkit, CI/CD.',
         capstone:'MERN marketplace with RBAC, JWT, Docker deploy, GitHub Actions CI/CD, OpenAPI docs.',
         companies:['TCS','Infosys','Wipro','Accenture','HCLTech','Cognizant','Capgemini','Amazon','Microsoft','Google','Flipkart','Zoho'],
@@ -1877,7 +1953,7 @@ const BRANCHES = [
       { domain:'Networking & Infrastructure',
         L0:'Cisco CCST', L1:'Cisco CCNA',
         L2:'Cisco CCNP Enterprise', L3:'Juniper JNCIE / Cisco CCIE',
-        topCTC:25, openings:35000,
+        topCTC:25, openings:35000, prevOpenings:35000, openings30:63000, mapped:false,
         focus:'L2/L3 networking, SDN, firewalls, network automation.',
         capstone:'Enterprise net-design: VLANs, OSPF/BGP, IPSec VPN, SDN controller, central monitoring.',
         companies:['Cisco','Juniper','Palo Alto Networks','Airtel','Reliance Jio','HCLTech','TCS','Infosys','Wipro'],
@@ -1892,25 +1968,25 @@ const BRANCHES = [
     ],
 
     matrix:[
-      { key:'fullstack', spec:'Software Engineering / Full Stack', role:'Full Stack Software Developer', openings:160000, ctc:35,
+      { key:'fullstack', spec:'Software Engineering / Full Stack', role:'Full Stack Software Developer', gccShare:0.22, openings:300000, prev:160000, openings30:330000, cagr:2.4, conf:'medium', ctc:35,
         companies:['TCS','Infosys','Wipro','Accenture','HCLTech','Cognizant','Capgemini','Amazon','Microsoft','Google','Flipkart','Zoho'],
         sources:['teamlease','isr2026','wef','gartner','reutersIT','glassSE'] },
-      { key:'cloud', spec:'Cloud Computing / Platform Engineering', role:'Cloud Engineer / DevOps Engineer', openings:70000, ctc:30,
+      { key:'cloud', spec:'Cloud Computing / Platform Engineering', role:'Cloud Engineer / DevOps Engineer', gccShare:0.3, openings:180000, prev:70000, openings30:320000, cagr:15.5, conf:'medium', ctc:30,
         companies:['AWS','Microsoft','Google','IBM','Oracle','Deloitte','Accenture','TCS','Infosys'],
         sources:['teamlease','wef','gartner','reutersIT','reutersGCC','glassCloud','glassDevops'] },
-      { key:'cyber', spec:'Cybersecurity / Secure Software', role:'Cybersecurity Analyst / Security Engineer', openings:65000, ctc:22,
+      { key:'cyber', spec:'Cybersecurity / Secure Software', role:'Cybersecurity Analyst / Security Engineer', gccShare:0.28, openings:130000, prev:65000, openings30:260000, cagr:18.9, conf:'medium', ctc:22,
         companies:['Palo Alto Networks','Cisco','IBM','Deloitte','EY','KPMG','Accenture','TCS','Infosys','HCLTech','Wipro'],
         sources:['teamlease','isr2026','wef','gartner','gartnerPR','glassCyber'] },
-      { key:'data_eng', spec:'Data Engineering / Big Data', role:'Data Engineer / Big Data Engineer', openings:85000, ctc:32,
+      { key:'data_eng', spec:'Data Engineering / Big Data', role:'Data Engineer / Big Data Engineer', gccShare:0.32, openings:110000, prev:85000, openings30:230000, cagr:20.2, conf:'medium', ctc:32,
         companies:['Walmart Global Tech','JP Morgan','Goldman Sachs','Amazon','Microsoft','Google','Fractal','Tiger Analytics','TCS','Infosys'],
         sources:['wef','gartner','reutersIT','reutersGCC','zinnov','glassData'] },
-      { key:'qa', spec:'Software Quality / Automation', role:'QA Automation Engineer / SDET', openings:90000, ctc:22,
+      { key:'qa', spec:'Software Quality / Automation', role:'QA Automation Engineer / SDET', gccShare:0.2, openings:120000, prev:90000, openings30:105000, cagr:-3.3, conf:'low', note:'Only specialization projected to shrink by 2030 — AI test agents in CI/CD compress seat count while pay per seat rises.', ctc:22,
         companies:['TCS','Infosys','Cognizant','Capgemini','Accenture','IBM','Oracle','Salesforce','Amazon','Paytm','Razorpay'],
         sources:['teamlease','reutersIT','reutersGCC','glassSE'] },
-      { key:'ai_ml', spec:'AI / ML (Allied · CSE-AI / AI&DS)', role:'AI / ML Engineer', openings:75000, ctc:45,
+      { key:'ai_ml', spec:'AI / ML (Allied · CSE-AI / AI&DS)', role:'AI / ML Engineer', gccShare:0.35, openings:250000, prev:75000, openings30:600000, cagr:24.5, conf:'medium', ctc:45,
         companies:['Google','Microsoft','Amazon','NVIDIA','IBM','TCS','Infosys','Accenture','Fractal','Tiger Analytics','Jio Platforms'],
         sources:['wef','gartner','gartnerPR','reutersIT','reutersGCC','glassML'] },
-      { key:'genai', spec:'Generative AI / LLM Engineering (Allied)', role:'Gen AI Engineer / LLM App Engineer', openings:45000, ctc:50,
+      { key:'genai', spec:'Generative AI / LLM Engineering (Allied)', role:'Gen AI Engineer / LLM App Engineer', gccShare:0.38, openings:70000, prev:45000, openings30:250000, cagr:37.5, conf:'low', note:'Fastest-growing specialization tracked, but the newest and least-measured category.', ctc:50,
         companies:['Microsoft','Google','OpenAI partners','Accenture','TCS','Infosys','Cognizant','Deloitte','Kore.ai','Zoho'],
         sources:['gartner','gartnerPR','wef','reutersIT','reutersGCC','glassML'] },
     ],
@@ -1931,6 +2007,7 @@ const BRANCHES = [
   /* ============================== ECE ============================== */
   {
     id:'ece', name:'Electronics & Communication Engineering', short:'ECE',
+    gccTopCTC:40, gccFirms:['NVIDIA','Qualcomm','Intel','AMD','Micron','Texas Instruments','Cisco','Dell Technologies'],
     accent:'#8B5CF6', cohort:450, faculty:22,
     averageCTC:'12–18', topCTC:35, topCTCLabel:'₹20 – 35 LPA',
     tagline:'India Semiconductor Mission backbone — VLSI, FPGA, Embedded/IoT, 5G, Edge-AI, Robotics.',
@@ -1939,7 +2016,7 @@ const BRANCHES = [
       { domain:'VLSI & Chip Design', priority:true,
         L0:'Cadence Allegro Foundations', L1:'Cadence Digital IC Design',
         L2:'Synopsys VLSI Design', L3:'TSMC / GlobalFoundries Process Specialist',
-        topCTC:35, openings:60000,
+        topCTC:35, openings:40000, prevOpenings:60000, openings30:85000, mapped:true,
         focus:'RTL → synthesis → P&R → DRC/LVS → tape-out flows.',
         capstone:'5-stage RISC-V SoC with AXI peripherals; UVM verification.',
         companies:['Qualcomm','Intel','AMD','NVIDIA','Synopsys','Cadence','Texas Instruments','Micron','Tata Electronics','Samsung Semiconductor','Applied Materials'],
@@ -1959,7 +2036,7 @@ const BRANCHES = [
       { domain:'FPGA Systems',
         L0:'Intel Quartus Foundations', L1:'Intel FPGA Designer',
         L2:'AMD Xilinx Vivado Design Suite', L3:'AMD Xilinx Versal AI Pro',
-        topCTC:32, openings:25000,
+        topCTC:32, openings:25000, prevOpenings:25000, openings30:41000, mapped:false,
         focus:'HDL design, timing closure, IP integration, AI on FPGA.',
         capstone:'Real-time vision pipeline on AMD Xilinx Versal with HBM+AI Engine.',
         companies:['AMD','Intel','Xilinx partners','Tata Elxsi','LTTS','Cyient','Bosch'],
@@ -1975,7 +2052,7 @@ const BRANCHES = [
       { domain:'Embedded & IoT (RTOS + Cloud)', priority:true,
         L0:'ARM Accredited Engineer L1', L1:'QNX RTOS Developer',
         L2:'Embedded Linux Professional', L3:'AWS IoT / Azure IoT Specialty',
-        topCTC:26, openings:55000,
+        topCTC:26, openings:70000, prevOpenings:55000, openings30:115000, mapped:true,
         focus:'RTOS firmware, Linux BSP, secure OTA, cloud-side digital twin.',
         capstone:'EV BMS firmware + CAN-bus telemetry to AWS IoT Core dashboard.',
         companies:['Bosch','Continental','Siemens','Honeywell','Schneider Electric','Qualcomm','Intel','Tata Elxsi','L&T Technology Services'],
@@ -1995,7 +2072,7 @@ const BRANCHES = [
       { domain:'Communication / 5G / 6G', priority:true,
         L0:'Cisco CCST', L1:'Nokia 5G Certified Associate',
         L2:'Qualcomm 5G Engineer', L3:'Nokia 5G Certified Professional',
-        topCTC:28, openings:45000,
+        topCTC:28, openings:58000, prevOpenings:45000, openings30:72000, mapped:true,
         focus:'NR PHY/MAC, RAN, slicing, private 5G, telecom ops.',
         capstone:'5G private network — Open RAN with srsRAN + Open5GS + USRP.',
         companies:['Reliance Jio','Airtel','Vodafone Idea','Nokia','Ericsson','Cisco','Tejas Networks','Tech Mahindra','STL'],
@@ -2011,7 +2088,7 @@ const BRANCHES = [
       { domain:'Edge AI Hardware', priority:true,
         L0:'Intel OpenVINO Foundations', L1:'NVIDIA Jetson Edge AI',
         L2:'NVIDIA DLI Vision AI', L3:'NVIDIA Jetson AGX Architect',
-        topCTC:35, openings:30000,
+        topCTC:35, openings:30000, prevOpenings:30000, openings30:50000, mapped:false,
         focus:'Quantization, TensorRT, DeepStream, hardware accelerators.',
         capstone:'TensorRT-quantized YOLO + DeepStream pipeline on Jetson Orin.',
         companies:['NVIDIA','Intel','Qualcomm','Bosch','Tata Elxsi','LTTS'],
@@ -2027,7 +2104,7 @@ const BRANCHES = [
       { domain:'PCB & Hardware Design',
         L0:'Altium Foundations', L1:'Altium Designer Professional',
         L2:'Mentor PADS Pro', L3:'IPC CID+ Advanced',
-        topCTC:22, openings:35000,
+        topCTC:22, openings:30000, prevOpenings:35000, openings30:55000, mapped:true,
         focus:'Mixed-signal layout, EMI, DFM/DRC, impedance control.',
         capstone:'4-layer mixed-signal power board with EMI pre-compliance scan.',
         companies:['Dixon','Syrma SGS','Kaynes','Tata Electronics','Samsung','LG','L&T','Bharat Electronics','Amber Enterprises'],
@@ -2043,7 +2120,7 @@ const BRANCHES = [
       { domain:'RF / DSP / Signal Processing',
         L0:'MATLAB Onramp', L1:'MATLAB Certified Associate',
         L2:'MATLAB Certified Professional', L3:'Keysight RF Test Specialist',
-        topCTC:24, openings:22000,
+        topCTC:24, openings:12000, prevOpenings:22000, openings30:20000, mapped:true,
         focus:'Filter design, modulation, OFDM, radar, MIMO algorithms.',
         capstone:'Adaptive beamforming for 5G + radar prototype on USRP.',
         companies:['ISRO vendors','Bharat Electronics','DRDO labs','Qualcomm','Keysight','Tejas Networks','Astra Microwave','Data Patterns'],
@@ -2059,7 +2136,7 @@ const BRANCHES = [
       { domain:'Robotics & Automation',
         L0:'Universal Robots e-Series', L1:'ABB Robotics Operator',
         L2:'FANUC Industrial Robotics', L3:'Siemens SIMATIC Robotics Pro',
-        topCTC:22, openings:18000,
+        topCTC:22, openings:18000, prevOpenings:18000, openings30:30000, mapped:false,
         focus:'ROS 2, MoveIt2, vision, PLC handshake, safety standards.',
         capstone:'UR5e cobot pick-and-place with Realsense + AprilTags + PLC.',
         companies:['ABB','Siemens','Fanuc','Universal Robots','GreyOrange','Addverb','Tata Elxsi'],
@@ -2074,19 +2151,19 @@ const BRANCHES = [
     ],
 
     matrix:[
-      { key:'vlsi', spec:'VLSI / Semiconductor Design', role:'VLSI Design / Verification Engineer', openings:60000, ctc:35,
+      { key:'vlsi', spec:'VLSI / Semiconductor Design', role:'VLSI Design / Verification Engineer', gccShare:0.45, openings:40000, prev:60000, openings30:85000, cagr:20.7, conf:'medium', note:'Lower 2026 base than previously listed — the Dholera and Sanand fab ramp puts most hiring ahead, not behind.', ctc:35,
         companies:['Qualcomm','Intel','AMD','NVIDIA','Synopsys','Cadence','Texas Instruments','Micron','Tata Electronics','Samsung Semiconductor','Applied Materials'],
         sources:['semireport','taggd','pibElec','wef','glassVLSI'] },
-      { key:'embedded', spec:'Embedded Systems / Firmware', role:'Embedded Systems / Firmware Engineer', openings:55000, ctc:32,
+      { key:'embedded', spec:'Embedded Systems / Firmware', role:'Embedded Systems / Firmware Engineer', gccShare:0.3, openings:70000, prev:55000, openings30:115000, cagr:13.2, conf:'medium', ctc:32,
         companies:['Bosch','Continental','Siemens','Honeywell','Schneider Electric','Qualcomm','Intel','Tata Elxsi','L&T Technology Services'],
         sources:['gartner','semireport','ibefEV','reutersIT','glassEmb'] },
-      { key:'telecom', spec:'Telecom / 5G / Network Engineering', role:'Telecom / 5G Engineer', openings:45000, ctc:24,
+      { key:'telecom', spec:'Telecom / 5G / Network Engineering', role:'Telecom / 5G Engineer', gccShare:0.18, openings:58000, prev:45000, openings30:72000, cagr:5.6, conf:'medium', note:'Flattest curve tracked — 5G rollout is largely complete; growth shifts to O-RAN, private 5G and early 6G R&D.', ctc:24,
         companies:['Reliance Jio','Airtel','Vodafone Idea','Nokia','Ericsson','Cisco','Tejas Networks','Tech Mahindra','STL'],
         sources:['teamlease','wef','gartner','glassNet'] },
-      { key:'rf', spec:'RF / Communication Systems', role:'RF / Communication Systems Engineer', openings:22000, ctc:20,
+      { key:'rf', spec:'RF / Communication Systems', role:'RF / Communication Systems Engineer', gccShare:0.2, openings:12000, prev:22000, openings30:20000, cagr:13.6, conf:'low', ctc:20,
         companies:['ISRO vendors','Bharat Electronics','DRDO labs','Qualcomm','Keysight','Tejas Networks','Astra Microwave','Data Patterns'],
         sources:['semireport','wef','gartner','glassNet'] },
-      { key:'pcb', spec:'Electronics Hardware / PCB Design', role:'Hardware / PCB Design Engineer', openings:35000, ctc:18,
+      { key:'pcb', spec:'Electronics Hardware / PCB Design', role:'Hardware / PCB Design Engineer', gccShare:0.1, openings:30000, prev:35000, openings30:55000, cagr:16.4, conf:'medium', ctc:18,
         companies:['Dixon','Syrma SGS','Kaynes','Tata Electronics','Samsung','LG','L&T','Bharat Electronics','Amber Enterprises'],
         sources:['pibElec','semireport','taggd','glassEmb'] },
     ],
@@ -2104,6 +2181,7 @@ const BRANCHES = [
   /* ============================== EEE ============================== */
   {
     id:'eee', name:'Electrical & Electronics Engineering', short:'EEE',
+    gccTopCTC:18, gccFirms:['Bosch','Siemens','Schneider Electric','GE Vernova','Hitachi Energy','ABB','Honeywell'],
     accent:'#F59E0B', cohort:150, faculty:10,
     averageCTC:'8–18', topCTC:25, topCTCLabel:'₹20 – 25 LPA',
     tagline:'Two-domain model: Industrial Automation/PLC and Power · Energy · EV · Renewables.',
@@ -2112,7 +2190,7 @@ const BRANCHES = [
       { domain:'EV Powertrain & Battery Systems', priority:true,
         L0:'EV Tech Foundations', L1:'Bosch BMS Engineer',
         L2:'Tesla / Tata Motors EV Powertrain', L3:'Infineon Power Management Pro',
-        topCTC:25, openings:24000,
+        topCTC:25, openings:22000, prevOpenings:24000, openings30:46000, mapped:true,
         focus:'Motor control, BMS, charging infrastructure, thermal management.',
         capstone:'EV powertrain + BMS in Simulink + STM32 firmware; HIL on dSPACE.',
         companies:['Tata Motors','Mahindra Electric','Ola Electric','Ather Energy','TVS','Hero MotoCorp','Bosch','Exide','Amara Raja','Hyundai'],
@@ -2132,7 +2210,7 @@ const BRANCHES = [
       { domain:'Renewable Energy (Solar / Wind)', priority:true,
         L0:'Renewable Energy Foundations', L1:'PVsyst Solar Designer',
         L2:'Vestas Wind Turbine Engineer', L3:'Siemens Gamesa Asset Management',
-        topCTC:22, openings:18000,
+        topCTC:22, openings:30000, prevOpenings:18000, openings30:62000, mapped:true,
         focus:'PV design, wind farm engineering, grid integration, O&M analytics.',
         capstone:'50 kW grid-tied solar with MPPT + anti-islanding + IEC 61850 comms.',
         companies:['Adani Green','Tata Power Solar','ReNew','Suzlon','Siemens Gamesa','L&T','Waaree','Sterling & Wilson'],
@@ -2152,7 +2230,7 @@ const BRANCHES = [
       { domain:'Smart Grid & Grid Modernization',
         L0:'Schneider EcoStruxure Grid', L1:'Siemens Smart Grid Associate',
         L2:'GE ADMS / Grid Solutions', L3:'Hitachi Energy Substation Architect',
-        topCTC:22, openings:17000,
+        topCTC:22, openings:45000, prevOpenings:17000, openings30:75000, mapped:true,
         focus:'IEC 61850, ADMS, distribution automation, demand response.',
         capstone:'Substation digital twin with IEC 61850 GOOSE + ADMS dashboard.',
         companies:['Power Grid','NTPC','Tata Power','Siemens','ABB','Schneider Electric','GE Vernova','L&T','Hitachi Energy'],
@@ -2168,7 +2246,7 @@ const BRANCHES = [
       { domain:'Industrial Automation & PLC',
         L0:'Schneider EcoStruxure Foundations', L1:'Siemens TIA Portal Programmer',
         L2:'Rockwell ControlLogix Professional', L3:'Honeywell Experion DCS Specialist',
-        topCTC:20, openings:18000,
+        topCTC:20, openings:35000, prevOpenings:18000, openings30:58000, mapped:true,
         focus:'PLC programming, SCADA, DCS, OPC UA, Industry 4.0.',
         capstone:'Smart-factory bottling line with vision QC, S7-1500 PLC + HMI.',
         companies:['Siemens','ABB','Rockwell Automation','Schneider Electric','Honeywell','Bosch','Yokogawa','L&T','Tata Steel'],
@@ -2184,7 +2262,7 @@ const BRANCHES = [
       { domain:'Power Systems Analysis',
         L0:'MATLAB Onramp', L1:'ETAP Power System Associate',
         L2:'ETAP Protection & Coordination', L3:'Power World Simulator Pro',
-        topCTC:18, openings:17000,
+        topCTC:18, openings:17000, prevOpenings:17000, openings30:30000, mapped:false,
         focus:'Load flow, short circuit, protection, stability, PSS®E modeling.',
         capstone:'Hybrid microgrid with HOMER optimization + RTDS HIL.',
         companies:['Power Grid','NTPC','Tata Power','Siemens','ABB','GE Vernova','L&T'],
@@ -2200,7 +2278,7 @@ const BRANCHES = [
       { domain:'Power Electronics',
         L0:'MATLAB Power Electronics', L1:'Texas Instruments Power Designer',
         L2:'Infineon Power Management', L3:'Wolfspeed SiC / GaN Specialist',
-        topCTC:20, openings:16000,
+        topCTC:20, openings:16000, prevOpenings:16000, openings30:28000, mapped:false,
         focus:'Inverter / converter design, SiC/GaN, motor drives, FOC.',
         capstone:'350 V SiC on-board EV charger (3.3 kW), >96% efficiency target.',
         companies:['Texas Instruments','Infineon','Wolfspeed','Bosch','Tata Elxsi','LTTS'],
@@ -2216,7 +2294,7 @@ const BRANCHES = [
       { domain:'Electrical Design / Building Services',
         L0:'AutoCAD Electrical Foundations', L1:'IEEE 80 Substation Designer',
         L2:'Schneider EcoStruxure Power Pro', L3:'BEE Certified Energy Auditor',
-        topCTC:16, openings:16000,
+        topCTC:16, openings:28000, prevOpenings:16000, openings30:40000, mapped:true,
         focus:'MEP electrical, lighting, ELV, switchgear sizing.',
         capstone:'MEP electrical design for a 200,000 sqft data-center hall.',
         companies:['L&T','Tata Projects','Shapoorji Pallonji','AECOM','Jacobs','WSP','Sterling & Wilson'],
@@ -2231,19 +2309,19 @@ const BRANCHES = [
     ],
 
     matrix:[
-      { key:'ev', spec:'EV Powertrain / Battery Systems', role:'EV Powertrain / Battery Systems Engineer', openings:24000, ctc:25,
+      { key:'ev', spec:'EV Powertrain / Battery Systems', role:'EV Powertrain / Battery Systems Engineer', gccShare:0.18, openings:22000, prev:24000, openings30:46000, cagr:20.3, conf:'medium', note:'Degree-engineer roles only — published EV job counts bundle in plant operators and service technicians.', ctc:25,
         companies:['Tata Motors','Mahindra Electric','Ola Electric','Ather Energy','TVS','Hero MotoCorp','Bosch','Exide','Amara Raja','Hyundai'],
         sources:['ibefEV','diyEV','wef','glassED'] },
-      { key:'renewable', spec:'Renewable Energy / Solar / Wind', role:'Renewable Energy / Solar PV Engineer', openings:18000, ctc:22,
+      { key:'renewable', spec:'Renewable Energy / Solar / Wind', role:'Renewable Energy / Solar PV Engineer', gccShare:0.08, openings:30000, prev:18000, openings30:62000, cagr:19.9, conf:'medium', note:'Engineer-level share only; the CEEW headline of 44 lakh clean-energy jobs by 2030 is mostly installers.', ctc:22,
         companies:['Adani Green','Tata Power Solar','ReNew','Suzlon','Siemens Gamesa','L&T','Waaree','Sterling & Wilson'],
         sources:['wef','ibefEV','investIndia','msde','glassED'] },
-      { key:'grid', spec:'Power Systems / Smart Grid', role:'Power Systems / Grid Automation Engineer', openings:17000, ctc:18,
+      { key:'grid', spec:'Power Systems / Smart Grid', role:'Power Systems / Grid Automation Engineer', gccShare:0.07, openings:45000, prev:17000, openings30:75000, cagr:13.6, conf:'medium', ctc:18,
         companies:['Power Grid','NTPC','Tata Power','Siemens','ABB','Schneider Electric','GE Vernova','L&T','Hitachi Energy'],
         sources:['wef','nip','investIndia','glassED'] },
-      { key:'design', spec:'Electrical Design / Building Services', role:'Electrical Design Engineer', openings:16000, ctc:18,
+      { key:'design', spec:'Electrical Design / Building Services', role:'Electrical Design Engineer', gccShare:0.12, openings:28000, prev:16000, openings30:40000, cagr:9.3, conf:'low', ctc:18,
         companies:['L&T','Tata Projects','Shapoorji Pallonji','AECOM','Jacobs','WSP','Cushman & Wakefield','Sterling & Wilson'],
         sources:['knight','reutersConst','investIndia','nip','glassED'] },
-      { key:'automation', spec:'Industrial Automation / Controls', role:'Control Systems / PLC Automation Engineer', openings:18000, ctc:18,
+      { key:'automation', spec:'Industrial Automation / Controls', role:'Control Systems / PLC Automation Engineer', gccShare:0.15, openings:35000, prev:18000, openings30:58000, cagr:13.5, conf:'low', ctc:18,
         companies:['Siemens','ABB','Rockwell Automation','Schneider Electric','Honeywell','Bosch','Yokogawa','L&T','Tata Steel'],
         sources:['wef','gartner','msde','glassED'] },
     ],
@@ -2261,6 +2339,7 @@ const BRANCHES = [
   /* ============================== ME ============================== */
   {
     id:'me', name:'Mechanical Engineering', short:'ME',
+    gccTopCTC:20, gccFirms:['Bosch','Siemens','Cummins','Caterpillar','Tata Technologies','L&T Technology Services','Cyient'],
     accent:'#10B981', cohort:80, faculty:7,
     averageCTC:'8–15', topCTC:25, topCTCLabel:'₹15 – 25 LPA',
     tagline:'AI · Robotics · Industry 4.0 · Smart Manufacturing · Digital Twin.',
@@ -2269,7 +2348,7 @@ const BRANCHES = [
       { domain:'Intelligent Systems & Robotics', priority:true,
         L0:'NVIDIA Jetson Foundations', L1:'NVIDIA AI for Mech Systems',
         L2:'ROS 2 Industrial Developer', L3:'Open Robotics Robotics Architect',
-        topCTC:25, openings:35000,
+        topCTC:25, openings:48000, prevOpenings:35000, openings30:100000, mapped:true,
         focus:'Vision, motion planning, autonomy, predictive maintenance.',
         capstone:'Autonomous mobile robot — SLAM + Nav2 + arm with MoveIt2.',
         companies:['ABB','Siemens','Fanuc','Yaskawa','GreyOrange','Addverb','Amazon Robotics','Bosch','Tata Elxsi','NVIDIA'],
@@ -2285,7 +2364,7 @@ const BRANCHES = [
       { domain:'EV / Automotive Systems', priority:true,
         L0:'Ricardo / SAE Foundations', L1:'AVL CRUISE M Engineer',
         L2:'GT-SUITE Powertrain Pro', L3:'Ansys Battery & Thermal Specialist',
-        topCTC:24, openings:55000,
+        topCTC:24, openings:90000, prevOpenings:55000, openings30:155000, mapped:true,
         focus:'Powertrain modeling, NVH, battery thermal, vehicle dynamics.',
         capstone:'EV battery pack thermal CFD + cold-plate optimization.',
         companies:['Tata Motors','Mahindra','Ola Electric','Ather','TVS','Bosch','Hyundai','Maruti Suzuki','Hero MotoCorp'],
@@ -2301,7 +2380,7 @@ const BRANCHES = [
       { domain:'Smart Manufacturing & Additive',
         L0:'Autodesk Fusion 360 Foundations', L1:'Siemens TIA Portal Programmer',
         L2:'Stratasys Additive Engineer', L3:'SME Certified Additive Mfg Pro',
-        topCTC:22, openings:40000,
+        topCTC:22, openings:200000, prevOpenings:40000, openings30:285000, mapped:true,
         focus:'Connected factory, OPC UA, IIoT, FDM/SLA/SLS/metal AM.',
         capstone:'Smart cell — UR5e cobot + vision triggered assembly + Azure IoT.',
         companies:['Siemens','Bosch','Tata Motors','Mahindra','Maruti Suzuki','Stratasys','HAL','HP'],
@@ -2321,7 +2400,7 @@ const BRANCHES = [
       { domain:'Digital Design & Simulation',
         L0:'AutoCAD Certified User', L1:'SolidWorks CSWP',
         L2:'ANSYS Mechanical Pro', L3:'Siemens NX CAD Master',
-        topCTC:22, openings:75000,
+        topCTC:22, openings:120000, prevOpenings:75000, openings30:140000, mapped:true,
         focus:'CAD/CAE workflow, FEA, CFD, GD&T, simulation-driven design.',
         capstone:'Topology-optimized lattice bracket via Ti-6Al-4V SLM.',
         companies:['L&T Technology Services','Tata Elxsi','Cyient','Quest Global','KPIT','Infosys ERS','Bosch'],
@@ -2337,7 +2416,7 @@ const BRANCHES = [
       { domain:'Digital Twin Engineering',
         L0:'Siemens Mendix Foundations', L1:'Siemens Xcelerator Associate',
         L2:'PTC ThingWorx Developer', L3:'Siemens Digital Twin Architect',
-        topCTC:24, openings:18000,
+        topCTC:24, openings:18000, prevOpenings:18000, openings30:27000, mapped:false,
         focus:'Live-asset twin, ML anomaly detection, MES integration.',
         capstone:'Digital twin of CNC mill with LSTM anomaly alerts and KPI dashboard.',
         companies:['Siemens','PTC','LTTS','Tata Elxsi','Cyient','Bosch'],
@@ -2353,7 +2432,7 @@ const BRANCHES = [
       { domain:'Thermal / HVAC',
         L0:'ASHRAE Foundations', L1:'ASHRAE Certified HVAC Designer',
         L2:'Carrier HAP Pro', L3:'BEE Certified Energy Auditor',
-        topCTC:18, openings:30000,
+        topCTC:18, openings:58000, prevOpenings:30000, openings30:95000, mapped:true,
         focus:'Cooling load, CFD, free-cooling economizer, PUE optimization.',
         capstone:'5 MW data-center cooling design with PUE ≤ 1.35.',
         companies:['Blue Star','Voltas','Johnson Controls','Carrier','Trane','L&T','Tata Projects','Sterling & Wilson','Schneider Electric'],
@@ -2368,19 +2447,19 @@ const BRANCHES = [
     ],
 
     matrix:[
-      { key:'design', spec:'CAD / Product Design', role:'Mechanical Design / CAD Engineer', openings:75000, ctc:18,
+      { key:'design', spec:'CAD / Product Design', role:'Mechanical Design / CAD Engineer', gccShare:0.25, openings:120000, prev:75000, openings30:140000, cagr:3.9, conf:'medium', note:'Routine CAD drafting is being compressed by generative design; growth sits in CAE, simulation and PLM.', ctc:18,
         companies:['Tata Motors','Mahindra','Maruti Suzuki','Hyundai','Bosch','Siemens','LTTS','Cyient','Tata Elxsi'],
         sources:['wef','msde','ibefEV','glassMD'] },
-      { key:'ev', spec:'EV / Automotive Systems', role:'EV Systems / Automotive Engineer', openings:55000, ctc:24,
+      { key:'ev', spec:'EV / Automotive Systems', role:'EV Systems / Automotive Engineer', gccShare:0.2, openings:90000, prev:55000, openings30:155000, cagr:14.6, conf:'medium', ctc:24,
         companies:['Tata Motors','Mahindra','Ola Electric','Ather','TVS','Bosch','Hyundai','Maruti Suzuki','Hero MotoCorp'],
         sources:['ibefEV','diyEV','wef','glassMD'] },
-      { key:'mfg', spec:'Manufacturing / Production / Quality', role:'Manufacturing / Production Engineer', openings:90000, ctc:15,
+      { key:'mfg', spec:'Manufacturing / Production / Quality', role:'Manufacturing / Production Engineer', gccShare:0.06, openings:200000, prev:90000, openings30:285000, cagr:9.3, conf:'medium', ctc:15,
         companies:['Tata Motors','L&T','Siemens','Bosch','Schneider Electric','Dixon','Bharat Forge','HAL'],
         sources:['wef','msde','pibElec','glassMD'] },
-      { key:'robotics', spec:'Robotics / Mechatronics / Automation', role:'Robotics / Mechatronics Engineer', openings:35000, ctc:25,
+      { key:'robotics', spec:'Robotics / Mechatronics / Automation', role:'Robotics / Mechatronics Engineer', gccShare:0.18, openings:48000, prev:35000, openings30:100000, cagr:20.1, conf:'low', ctc:25,
         companies:['ABB','Siemens','Fanuc','Yaskawa','GreyOrange','Addverb','Amazon Robotics','Bosch','Tata Elxsi'],
         sources:['wef','gartner','msde','glassMD'] },
-      { key:'hvac', spec:'Thermal / HVAC / Building Services', role:'HVAC / Thermal Systems Engineer', openings:30000, ctc:16,
+      { key:'hvac', spec:'Thermal / HVAC / Building Services', role:'HVAC / Thermal Systems Engineer', gccShare:0.1, openings:58000, prev:30000, openings30:95000, cagr:13.1, conf:'low', note:'Driven by data-centre cooling — India capacity rising from ~1.5 GW to 6.5+ GW by 2030.', ctc:16,
         companies:['Blue Star','Voltas','Johnson Controls','Carrier','Trane','L&T','Tata Projects','Sterling & Wilson','Schneider Electric'],
         sources:['knight','reutersConst','investIndia','glassMD'] },
     ],
@@ -2398,6 +2477,7 @@ const BRANCHES = [
   /* ============================== CIVIL ============================== */
   {
     id:'civil', name:'Civil Engineering', short:'CIVIL',
+    gccTopCTC:16, gccFirms:['AECOM','WSP','Jacobs','Arcadis','AtkinsRéalis','Mott MacDonald','Stantec'],
     accent:'#EC4899', cohort:136, faculty:10,
     averageCTC:'6–14', topCTC:22, topCTCLabel:'₹15 – 22 LPA',
     tagline:'Three-domain digital infrastructure: BIM-GIS · Structural-Green-PMP · Smart Construction & AI.',
@@ -2406,7 +2486,7 @@ const BRANCHES = [
       { domain:'BIM, GIS & Geospatial Infrastructure', priority:true,
         L0:'AutoCAD Certified User', L1:'Autodesk Revit Professional',
         L2:'Autodesk Navisworks / BIM Manager', L3:'Bentley iTwin / OpenBuildings Designer',
-        topCTC:18, openings:18000,
+        topCTC:18, openings:22000, prevOpenings:18000, openings30:58000, mapped:true,
         focus:'3D modeling, clash detection, 4D/5D BIM, GIS analytics.',
         capstone:'Federated 4D BIM for a 30-storey tower; clash-free MEP coordination.',
         companies:['AECOM','WSP','Jacobs','AtkinsRéalis','Arcadis','L&T','Tata Consulting Engineers','Dar Al-Handasah'],
@@ -2426,7 +2506,7 @@ const BRANCHES = [
       { domain:'Project Management', priority:true,
         L0:'PMI CAPM', L1:'Oracle Primavera P6 Professional',
         L2:'PMI PMP', L3:'PgMP / RICS APC',
-        topCTC:22, openings:15000,
+        topCTC:22, openings:120000, prevOpenings:15000, openings30:165000, mapped:true,
         focus:'Schedule, BOQ, cost, contracts, EVM, mega-project planning.',
         capstone:'Mega-project schedule + earned-value baseline for a metro line.',
         companies:['L&T','Tata Projects','GMR','Adani Infra','RITES','CBRE','JLL','Turner & Townsend','Hill International'],
@@ -2442,7 +2522,7 @@ const BRANCHES = [
       { domain:'Smart Construction & ConTech', priority:true,
         L0:'Procore Foundations', L1:'Autodesk Construction Cloud',
         L2:'Bentley iTwin Digital Twin', L3:'AI in Construction Specialist',
-        topCTC:22, openings:12000,
+        topCTC:22, openings:12000, prevOpenings:12000, openings30:19000, mapped:false,
         focus:'4D/5D, drones, AI safety, OpenSpace, twin telemetry.',
         capstone:'iTwin construction twin for a metro viaduct with AI safety alerts.',
         companies:['Bentley iTwin','Autodesk Construction Cloud','Procore','L&T Technology Services','Tata Elxsi','OpenSpace'],
@@ -2462,7 +2542,7 @@ const BRANCHES = [
       { domain:'Structural Design',
         L0:'STAAD Pro Foundations', L1:'Bentley STAAD Pro Professional',
         L2:'CSI ETABS / SAP2000 Pro', L3:'ANSYS Structural Specialist',
-        topCTC:16, openings:16000,
+        topCTC:16, openings:28000, prevOpenings:16000, openings30:41000, mapped:true,
         focus:'Code-based design, push-over analysis, base isolation, FEA.',
         capstone:'Earthquake-resilient G+15 hospital, performance-based design.',
         companies:['Ramboll','AECOM','WSP','Jacobs','L&T','Tata Consulting Engineers','SYSTRA','RITES','Stantec'],
@@ -2478,7 +2558,7 @@ const BRANCHES = [
       { domain:'Green Building / Sustainability',
         L0:'IGBC AP Foundations', L1:'GBCI LEED Green Associate',
         L2:'GBCI LEED AP BD+C', L3:'GRIHA Evaluator (Advanced)',
-        topCTC:18, openings:14000,
+        topCTC:18, openings:9000, prevOpenings:14000, openings30:22000, mapped:true,
         focus:'EnergyPlus modelling, daylight, water/waste credits, ESG.',
         capstone:'IGBC Platinum-track green campus digital twin with EnergyPlus.',
         companies:['IGBC consultants','GBCI partners','AECOM','WSP','Jacobs','JLL','CBRE'],
@@ -2494,7 +2574,7 @@ const BRANCHES = [
       { domain:'GIS / Geospatial Analytics',
         L0:'ESRI ArcGIS Foundations', L1:'ESRI ArcGIS Professional',
         L2:'Trimble Drone Mapping', L3:'Bentley OpenCities Architect',
-        topCTC:18, openings:10000,
+        topCTC:18, openings:10000, prevOpenings:10000, openings30:16000, mapped:false,
         focus:'Spatial analytics, drone surveying, photogrammetry, smart city.',
         capstone:'Smart-city stormwater GIS + ML rainfall-runoff dashboard.',
         companies:['ESRI India','RMSI','Survey of India','Trimble','Topcon','Smart City SPVs'],
@@ -2509,19 +2589,19 @@ const BRANCHES = [
     ],
 
     matrix:[
-      { key:'site', spec:'Construction Project Execution', role:'Site / Project Engineer', openings:120000, ctc:12,
+      { key:'site', spec:'Construction Project Execution', role:'Site / Project Engineer', gccShare:0.03, openings:120000, prev:120000, openings30:165000, cagr:8.3, conf:'medium', ctc:12,
         companies:['L&T','Tata Projects','Shapoorji Pallonji','NCC','Afcons','GMR','GVK','Megha Engineering','Sobha','Prestige','Brigade'],
         sources:['knight','reutersConst','investIndia','nip','glassCivil'] },
-      { key:'bim', spec:'BIM / Digital Construction', role:'BIM Engineer / BIM Modeler', openings:18000, ctc:18,
+      { key:'bim', spec:'BIM / Digital Construction', role:'BIM Engineer / BIM Modeler', gccShare:0.3, openings:22000, prev:18000, openings30:58000, cagr:27.4, conf:'medium', note:'Strongest non-software growth tracked — CPWD, NHAI and MoRTH now mandate BIM on large public projects.', ctc:18,
         companies:['AECOM','WSP','Jacobs','AtkinsRéalis','Arcadis','L&T','Tata Consulting Engineers','Dar Al-Handasah'],
         sources:['knight','investIndia','msde','glassBIM'] },
-      { key:'structural', spec:'Structural Engineering', role:'Structural Design Engineer', openings:16000, ctc:14,
+      { key:'structural', spec:'Structural Engineering', role:'Structural Design Engineer', gccShare:0.2, openings:28000, prev:16000, openings30:41000, cagr:10.0, conf:'low', ctc:14,
         companies:['Ramboll','AECOM','WSP','Jacobs','L&T','Tata Consulting Engineers','SYSTRA','RITES','Stantec'],
         sources:['knight','reutersConst','investIndia','nip','glassCivil'] },
-      { key:'planning', spec:'Planning / Quantity Survey / Contracts', role:'Planning / QS Engineer', openings:15000, ctc:18,
+      { key:'planning', spec:'Planning / Quantity Survey / Contracts', role:'Planning / QS Engineer', gccShare:0.12, openings:32000, prev:15000, openings30:50000, cagr:11.8, conf:'low', ctc:18,
         companies:['L&T','Tata Projects','GMR','Adani Infra','RITES','CBRE','JLL','Turner & Townsend','Hill International'],
         sources:['knight','reutersConst','investIndia','glassCivil'] },
-      { key:'sustain', spec:'Sustainable Infrastructure / Green Buildings', role:'Sustainability / Green Building Analyst', openings:14000, ctc:14,
+      { key:'sustain', spec:'Sustainable Infrastructure / Green Buildings', role:'Sustainability / Green Building Analyst', gccShare:0.15, openings:9000, prev:14000, openings30:22000, cagr:25.0, conf:'low', note:'Engineer and analyst roles only — not the wider green-construction workforce quoted in millions.', ctc:14,
         companies:['IGBC consultants','GBCI partners','AECOM','WSP','Jacobs','JLL','CBRE','Infosys campuses','Tata Projects'],
         sources:['wef','investIndia','nip','glassCivil'] },
     ],
@@ -2539,6 +2619,7 @@ const BRANCHES = [
   /* ============================== BIOTECH ============================== */
   {
     id:'biotech', name:'Biotechnology', short:'BIOTECH',
+    gccTopCTC:14, gccFirms:['IQVIA','Parexel','ICON','Syngene','Thermo Fisher','Novartis','Eurofins'],
     accent:'#14B8A6', cohort:150, faculty:11,
     averageCTC:'8–16', topCTC:25, topCTCLabel:'₹18 – 25 LPA',
     tagline:'Six-domain ecosystem: Genomics+CRISPR · Bioprocess · Bioinformatics+AI · Protein · SynBio · Clinical.',
@@ -2547,7 +2628,7 @@ const BRANCHES = [
       { domain:'Bioinformatics & AI Biology', priority:true,
         L0:'IBM Bioinformatics Foundations', L1:'IBM Bioinformatics Professional',
         L2:'NVIDIA BioNeMo Developer', L3:'AI for Drug Discovery Specialist',
-        topCTC:25, openings:25000,
+        topCTC:25, openings:7000, prevOpenings:25000, openings30:16000, mapped:true,
         focus:'AlphaFold, omics analytics, AI drug discovery, PyTorch for biology.',
         capstone:'AlphaFold-guided antibody engineering for an oncology target.',
         companies:['Strand Life Sciences','MedGenome','Mapmygenome','Tata Medical','Syngene','Eurofins','Thermo Fisher','IBM Research','NVIDIA'],
@@ -2563,7 +2644,7 @@ const BRANCHES = [
       { domain:'Genomics, NGS & CRISPR', priority:true,
         L0:'Illumina NGS Foundations', L1:'Illumina Genomics Certification',
         L2:'CRISPR Gene Editing Specialist (CRISPR Therapeutics)', L3:'Thermo Fisher Gene Therapy Vector Pro',
-        topCTC:22, openings:25000,
+        topCTC:22, openings:25000, prevOpenings:25000, openings30:40000, mapped:false,
         focus:'NGS, library prep, variant calling, CRISPR design + delivery.',
         capstone:'NGS variant-calling pipeline (tumor/normal) with ClinVar interpretation.',
         companies:['Illumina','Thermo Fisher','BGI','Roche','CRISPR Therapeutics','Editas Medicine','Intellia','MedGenome','Strand'],
@@ -2583,7 +2664,7 @@ const BRANCHES = [
       { domain:'Synthetic Biology',
         L0:'Ginkgo Bioworks Foundations', L1:'Ginkgo Bioworks Synthetic Biology',
         L2:'Twist Bioscience DNA Design Pro', L3:'Biofoundry Operations Specialist',
-        topCTC:22, openings:8000,
+        topCTC:22, openings:8000, prevOpenings:8000, openings30:13000, mapped:false,
         focus:'Genetic circuit design, Gibson Assembly, biofoundry workflows.',
         capstone:'SynBio cell factory for bio-based 1,3-propanediol.',
         companies:['Ginkgo Bioworks','Moderna','Amyris','Twist Bioscience','Synthego','Perfect Day'],
@@ -2599,7 +2680,7 @@ const BRANCHES = [
       { domain:'Bioprocessing & Biopharma Mfg',
         L0:'Cytiva Bioprocess Foundations', L1:'Cytiva Bioprocess Engineering',
         L2:'Cytiva Downstream Purification', L3:'Merck Biotech Manufacturing (GMP)',
-        topCTC:20, openings:25000,
+        topCTC:20, openings:22000, prevOpenings:25000, openings30:40000, mapped:true,
         focus:'Upstream/downstream, fermentation, GMP, QbD, scale-up.',
         capstone:'GMP-compliant mAb process development — bench → pilot scale-up.',
         companies:['Biocon','Serum Institute','Bharat Biotech','Dr. Reddy\'s','Cipla','Syngene','Laurus Bio','Thermo Fisher','Sartorius'],
@@ -2615,7 +2696,7 @@ const BRANCHES = [
       { domain:'Protein Engineering',
         L0:'Thermo Fisher Foundations', L1:'Thermo Fisher Protein Engineering',
         L2:'Bio-Rad Antibody Engineering', L3:'Cryo-EM Data Analyst (Industry)',
-        topCTC:18, openings:30000,
+        topCTC:18, openings:28000, prevOpenings:30000, openings30:45000, mapped:true,
         focus:'HPLC/MS, antibody design, directed evolution, cryo-EM workflows.',
         capstone:'Directed-evolution campaign for a thermostable enzyme.',
         companies:['Thermo Fisher','Pfizer','Roche','Bristol Myers Squibb','Biocon','Novozymes'],
@@ -2631,7 +2712,7 @@ const BRANCHES = [
       { domain:'Clinical Research / Reg Affairs',
         L0:'ICH-GCP Foundations', L1:'IQVIA Clinical Research Associate',
         L2:'IQVIA Clinical Research Professional', L3:'RAPS RAC (Regulatory Affairs)',
-        topCTC:16, openings:35000,
+        topCTC:16, openings:38000, prevOpenings:35000, openings30:62000, mapped:true,
         focus:'GCP, EDC, regulatory submission (FDA/EMA/CDSCO), pharmacovigilance.',
         capstone:'Multi-center RCT data pipeline using REDCap + Veeva Vault.',
         companies:['IQVIA','Parexel','Syneos Health','ICON','Novotech','Dr. Reddy\'s','Sun Pharma','Apollo Hospitals'],
@@ -2646,19 +2727,19 @@ const BRANCHES = [
     ],
 
     matrix:[
-      { key:'bioprocess', spec:'Bioprocess / Biomanufacturing', role:'Bioprocess Engineer / Production Scientist', openings:25000, ctc:16,
+      { key:'bioprocess', spec:'Bioprocess / Biomanufacturing', role:'Bioprocess Engineer / Production Scientist', gccShare:0.05, openings:22000, prev:25000, openings30:40000, cagr:16.1, conf:'medium', ctc:16,
         companies:['Biocon','Serum Institute of India','Bharat Biotech','Dr. Reddy\'s','Cipla','Syngene','Laurus Bio','Thermo Fisher','Sartorius'],
         sources:['pibBio','birac','msde','glassBio'] },
-      { key:'qa', spec:'Quality Assurance / Quality Control', role:'QA/QC Executive / QC Scientist', openings:45000, ctc:12,
+      { key:'qa', spec:'Quality Assurance / Quality Control', role:'QA/QC Executive / QC Scientist', gccShare:0.06, openings:60000, prev:45000, openings30:85000, cagr:9.1, conf:'medium', ctc:12,
         companies:['Sun Pharma','Dr. Reddy\'s','Aurobindo','Cipla','Lupin','Biocon','Mankind','Zydus','Thermo Fisher'],
         sources:['pibBio','birac','msde','glassBio'] },
-      { key:'clinical', spec:'Clinical Research / Regulatory Affairs', role:'Clinical Research / RA Associate', openings:35000, ctc:14,
+      { key:'clinical', spec:'Clinical Research / Regulatory Affairs', role:'Clinical Research / RA Associate', gccShare:0.3, openings:38000, prev:35000, openings30:62000, cagr:13.0, conf:'medium', ctc:14,
         companies:['IQVIA','Parexel','Syneos Health','ICON','Novotech','Dr. Reddy\'s','Sun Pharma','Apollo Hospitals'],
         sources:['pibBio','birac','msde','glassCRA'] },
-      { key:'bioinfo', spec:'Bioinformatics / Computational Biology', role:'Bioinformatics / Genomics Data Analyst', openings:25000, ctc:22,
+      { key:'bioinfo', spec:'Bioinformatics / Computational Biology', role:'Bioinformatics / Genomics Data Analyst', gccShare:0.35, openings:7000, prev:25000, openings30:16000, cagr:23.0, conf:'low', note:'Small absolute base — high growth, few seats. The earlier 25,000 figure counted the wider data-analyst pool.', ctc:22,
         companies:['Strand Life Sciences','MedGenome','Mapmygenome','Tata Medical','Syngene','Eurofins','Thermo Fisher'],
         sources:['pibBio','birac','wef','gartner','glassDS'] },
-      { key:'rd', spec:'R&D / Industrial Biotechnology', role:'R&D Associate — Biotech / Pharma', openings:30000, ctc:15,
+      { key:'rd', spec:'R&D / Industrial Biotechnology', role:'R&D Associate — Biotech / Pharma', gccShare:0.12, openings:28000, prev:30000, openings30:45000, cagr:12.6, conf:'medium', ctc:15,
         companies:['Biocon','Syngene','Novozymes','Merck Life Science','Thermo Fisher','Panacea Biotec','Bharat Biotech'],
         sources:['pibBio','birac','msde','glassBio'] },
     ],
@@ -2676,13 +2757,235 @@ const BRANCHES = [
 
 const $ = sel => document.querySelector(sel);
 const fmt = n => (+n).toLocaleString('en-IN');
-function totalOpenings(b){ return b.matrix.reduce((s,m)=>s+m.openings,0); }
+function totalOpenings(b){ return b.matrix.reduce((s,m)=>s+specOpenings(m),0); }
 function totalDomainProjections(b){ return b.domains.reduce((s,d)=>s+(d.openings||0),0); }
+
+/* ─── SPECIALIZATION JOB PROJECTIONS · 2026 → 2030 ───
+   openings   = estimated India annual openings in 2026 (baseline)
+   openings30 = projected India annual openings in 2030
+   cagr       = compound annual growth rate implied between the two          */
+const PROJ_BASE_YEAR = 2026, PROJ_TARGET_YEAR = 2030;
+function spec2030(m){ return m.openings30 ?? m.openings; }
+function specCagr(m){
+  if(typeof m.cagr === 'number') return m.cagr;
+  const a = specOpenings(m), z = spec2030(m);
+  if(!a || !z) return 0;
+  return +((Math.pow(z/a, 1/(PROJ_TARGET_YEAR-PROJ_BASE_YEAR)) - 1) * 100).toFixed(1);
+}
+function growthColor(c){ return c >= 15 ? '#059669' : c > 0 ? '#B45309' : c < 0 ? '#C8102E' : '#6B7280'; }
+function cagrLabel(m){
+  const c = specCagr(m);
+  const sign = c > 0 ? '+' : '';
+  return `${sign}${c}% CAGR`;
+}
+function totalOpenings2030(b){ return b.matrix.reduce((s,m)=>s+spec2030(m),0); }
+function branchCagr(b){
+  const a = totalOpenings(b), z = totalOpenings2030(b);
+  if(!a || !z) return 0;
+  return +((Math.pow(z/a, 1/(PROJ_TARGET_YEAR-PROJ_BASE_YEAR)) - 1) * 100).toFixed(1);
+}
+/* Animated graduating-year projection for a specialization card */
+function growthBarHTML(m){
+  const a = specOpenings(m), z = spec2030(m);
+  const col = growthColor(specCagr(m));
+  const delta = z - a;
+  const deltaTxt = (delta >= 0 ? '+' : '−') + fmt(Math.abs(delta));
+  return `
+    <div class="mt-3">
+      <div class="eyebrow mb-1.5"><span class="dot" style="background:${col};box-shadow:0 0 0 3px ${col}22"></span> Openings by graduating batch</div>
+      ${gradYearsHTML(a, z, col)}
+      <div class="text-[10.5px] text-ink-500 mt-2">
+        Net change to 2030: <strong style="color:${col}">${deltaTxt}</strong> openings/yr
+        ${m.conf ? ` · ${confBadge(m.conf)}` : ''}
+      </div>
+      ${m.note ? `<div class="text-[10.5px] text-ink-400 mt-1 leading-snug">${m.note}</div>` : ''}
+    </div>`;
+}
+/* How well-evidenced the estimate is — shown so readers can weight the number */
+function confBadge(c){
+  const map = {
+    high:  { t:'well-sourced',  bg:'#ECFDF5', fg:'#047857', bd:'#A7F3D0' },
+    medium:{ t:'indicative',    bg:'#FFFBEB', fg:'#B45309', bd:'#FDE68A' },
+    low:   { t:'rough estimate',bg:'#F5F6F8', fg:'#6B7280', bd:'#E5E7EB' },
+  };
+  const s = map[c] || map.low;
+  return `<span style="display:inline-block;padding:.05rem .35rem;border-radius:4px;background:${s.bg};color:${s.fg};border:1px solid ${s.bd};font-weight:600">${s.t}</span>`;
+}
+
+/* ─── GCC (GLOBAL CAPABILITY CENTRE) OPENINGS ───
+   India hosts 1,700+ GCCs employing ~1.9–2 million people, and they are moving up
+   the value chain from cost centres to R&D hubs. `gccShare` is the fraction of a
+   specialization's India openings that sit inside a GCC. These are DERIVED figures,
+   not a published per-discipline count — no such dataset exists. By 2030 the share
+   itself rises, since GCC hiring is growing faster than the wider market.          */
+const GCC_SHARE_UPLIFT = 1.25, GCC_SHARE_CAP = 0.55;
+function gccNow(m){ return Math.round(specOpenings(m) * (m.gccShare || 0) / 500) * 500; }
+function gcc2030(m){
+  const share = Math.min(GCC_SHARE_CAP, (m.gccShare || 0) * GCC_SHARE_UPLIFT);
+  return Math.round(spec2030(m) * share / 500) * 500;
+}
+function gccCagr(m){
+  const a = gccNow(m), z = gcc2030(m);
+  if(!a || !z) return 0;
+  return +((Math.pow(z/a, 1/(PROJ_TARGET_YEAR-PROJ_BASE_YEAR)) - 1) * 100).toFixed(1);
+}
+function totalGccNow(b){ return b.matrix.reduce((s,m)=>s+gccNow(m),0); }
+function totalGcc2030(b){ return b.matrix.reduce((s,m)=>s+gcc2030(m),0); }
+
+/* ─── DYNAMIC PRIORITY TAG ───
+   A domain earns ★ PRIORITY on either test, both at the 50,000 mark:
+     · VOLUME — 50,000+ India openings open right now, or
+     · GROWTH — the rise from today to 2030 is 50,000+ openings/yr.
+   Growth is the second trigger so a fast-compounding domain off a small base
+   still surfaces, instead of only the already-large ones.                      */
+const PRIORITY_THRESHOLD = 50000;
+function isRising(d){ return (d.openings30 || d.openings || 0) > (d.openings || 0); }
+function isShrinking(d){ return (d.openings30 || d.openings || 0) < (d.openings || 0); }
+function priorityReason(d){
+  if(!isRising(d)) return null;                                    // a shrinking domain is never priority
+  if((d.openings30 || 0) < PRIORITY_THRESHOLD) return null;        // must reach 50,000+ by 2030
+  return (d.openings || 0) >= PRIORITY_THRESHOLD ? 'volume' : 'growth';
+}
+function isPriority(d){ return priorityReason(d) !== null; }
+function priorityLabel(d){
+  const r = priorityReason(d);
+  if(!r) return '';
+  return r === 'growth' ? '★ PRIORITY · FAST GROWTH' : '★ PRIORITY · HIGH VOLUME';
+}
+
+/* ─── GRADUATING-YEAR PROJECTION · 2026 → 2030 ───
+   Interpolates openings geometrically between the current-year count and the 2030
+   projection, so a student can read off the market for their own graduating batch. */
+const GRAD_YEARS = [2026, 2027, 2028, 2029, 2030];
+function gradYearSeries(a, z){
+  const span = GRAD_YEARS.length - 1;
+  const r = (a > 0 && z > 0) ? Math.pow(z/a, 1/span) : 1;
+  return GRAD_YEARS.map((y, i) => ({
+    year: y,
+    value: i === span ? z : Math.round(a * Math.pow(r, i) / 500) * 500,
+  }));
+}
+/* thisYear marks the batch graduating now; peak scales every bar against the tallest */
+function gradYearsHTML(a, z, accent, opts){
+  const o = opts || {};
+  const pts = gradYearSeries(a, z);
+  const peak = Math.max(...pts.map(p=>p.value)) || 1;
+  const cols = pts.map((p, i)=>{
+    const pct = Math.max(6, Math.round(p.value / peak * 100));
+    const isGrad = p.year === 2030;
+    return `<div class="gy-col${isGrad?' grad':''}" style="color:${accent}">
+      <div class="gy-slot">
+        <div class="gy-bar" data-h="${pct}" style="background:${accent};transition-delay:${i*110}ms"
+             title="Graduating ${p.year} · ${fmt(p.value)} openings"></div>
+      </div>
+      ${o.mini ? '' : `<div class="gy-yr">'${String(p.year).slice(2)}</div>
+      <div class="gy-num">${p.value>=100000 ? (p.value/100000).toFixed(1)+'L' : Math.round(p.value/1000)+'K'}</div>`}
+    </div>`;
+  }).join('');
+  return `<div class="gy${o.mini?' mini':''}" data-gy role="img"
+    aria-label="Projected India openings by graduating year: ${pts.map(p=>p.year+' '+fmt(p.value)).join(', ')}">${cols}</div>`;
+}
+/* Bars stay at zero height until scrolled into view, then grow with a stagger */
+let gradObserver = null;
+function initGradYears(root){
+  if(!gradObserver){
+    gradObserver = new IntersectionObserver(entries=>{
+      entries.forEach(en=>{
+        if(!en.isIntersecting) return;
+        const el = en.target;
+        el.classList.add('on');
+        el.querySelectorAll('.gy-bar').forEach(bar=>{ bar.style.height = bar.dataset.h + '%'; });
+        gradObserver.unobserve(el);
+      });
+    }, { threshold:.25 });
+  }
+  (root || document).querySelectorAll('.gy[data-gy]').forEach(el=>{
+    if(el.dataset.gyBound) return;
+    el.dataset.gyBound = '1';
+    gradObserver.observe(el);
+  });
+}
+
+/* ─── DATA PROVENANCE · static estimates today, live feed when one is present ───
+   Drop a JSON file at DATA_META.feed shaped like
+     { "fetchedAt":"2026-07-28 09:00", "openings": { "cse.genai": 71234, ... } }
+   and the page switches itself to live mode on next load.                      */
+const DATA_META = {
+  mode:'static',
+  asOf:'28 Jul 2026',
+  feed:'data/openings.live.json',
+  fetchedAt:null,
+};
+/* Current-year openings — the live feed wins when it has a value for this key */
+function specOpenings(m){ return (typeof m.live === 'number' && m.live > 0) ? m.live : m.openings; }
+
+/* Old → new revision line shown under the 2026 figure */
+function revisionHTML(m){
+  if(typeof m.prev !== 'number' || m.prev === specOpenings(m)){
+    return `<div class="text-[10.5px] text-ink-500">India · annual</div>`;
+  }
+  const up = specOpenings(m) > m.prev;
+  const col = up ? '#047857' : '#C8102E';
+  const live = DATA_META.mode === 'live';
+  return `<div class="text-[10.5px] text-ink-500 mt-0.5" title="Previously published figure → current figure">
+      was <span style="text-decoration:line-through;color:#9CA3AF">${fmt(m.prev)}</span>
+      <span style="color:${col};font-weight:700">${up?'▲ +':'▼ −'}${fmt(Math.abs(specOpenings(m)-m.prev))}</span>
+      <span class="upd-tag${live?' live':''}" title="${live?'Refreshed from the live feed':'Revised on this date'}">${live?'live':'upd'} ${live ? DATA_META.fetchedAt : DATA_META.asOf}</span>
+    </div>`;
+}
+
+function dataStatusHTML(opts){
+  const live = DATA_META.mode === 'live';
+  const short = opts && opts.compact;
+  const s = live
+    ? { bg:'#ECFDF5', fg:'#047857', bd:'#A7F3D0',
+        t: short ? `Live · ${DATA_META.fetchedAt}` : `Live feed · refreshed ${DATA_META.fetchedAt}` }
+    : { bg:'#FFFBEB', fg:'#B45309', bd:'#FDE68A',
+        t: short ? `As on ${DATA_META.asOf}` : `Static estimates · compiled ${DATA_META.asOf}` };
+  return `<span class="live-pill${short?' sm':''}" style="background:${s.bg};color:${s.fg};border-color:${s.bd}"
+    title="${live?'Figures refreshed from the live openings feed':'No live feed connected — these are compiled estimates'}">
+    <span class="live-dot${live?' on':''}" style="background:${s.fg}"></span>${s.t}</span>`;
+}
+
+/* All-India hero KPIs — computed, so a live feed updates them too */
+function renderHeroKPIs(){
+  const now  = BRANCHES.reduce((s,b)=>s+totalOpenings(b), 0);
+  const p30  = BRANCHES.reduce((s,b)=>s+totalOpenings2030(b), 0);
+  const cagr = (now && p30) ? +((Math.pow(p30/now, 1/(PROJ_TARGET_YEAR-PROJ_BASE_YEAR))-1)*100).toFixed(1) : 0;
+  const asL  = v => (v/100000).toFixed(1);
+  const set = (id, html) => { const el = document.getElementById(id); if(el) el.innerHTML = html; };
+  set('heroOpenNow', `${asL(now)}<span class="text-klef-700">L</span>`);
+  set('heroOpenStatus', dataStatusHTML({compact:true}));
+  set('heroProj2030', `<span style="color:${growthColor(cagr)}">${asL(p30)}<span class="text-sm">L</span></span>`);
+  set('heroProjSub', `+${cagr}% CAGR · +${asL(p30-now)}L openings/yr`);
+}
+
+async function tryLiveFeed(){
+  try{
+    const res = await fetch(DATA_META.feed, { cache:'no-store' });
+    if(!res.ok) return;
+    const data = await res.json();
+    if(!data || typeof data.openings !== 'object') return;
+    let hits = 0;
+    BRANCHES.forEach(b=>b.matrix.forEach(m=>{
+      const v = data.openings[`${b.id}.${m.key}`];
+      if(typeof v === 'number' && v > 0){ m.live = v; hits++; }
+    }));
+    if(!hits) return;
+    DATA_META.mode = 'live';
+    DATA_META.fetchedAt = data.fetchedAt || new Date().toLocaleString('en-IN');
+    renderBranchGrid();
+    renderHeroKPIs();
+    if(chState && chState.branchId) openBranch(chState.branchId, false);
+  }catch(err){
+    /* No feed, unreachable, or malformed — the page stays on static estimates. */
+  }
+}
 
 /* ─── YEAR-WISE CAREER ROADMAP ─── */
 function yearRoadmapHTML(b){
   const ac = b.accent;
-  const pd = b.domains.filter(d=>d.priority).slice(0,4);
+  const pd = b.domains.filter(isPriority).slice(0,4);
   const sd = pd.length >= 2 ? pd : b.domains.slice(0,4);
   const topCompanies = [...new Set(b.matrix.flatMap(m=>m.companies))].slice(0,8);
   const entryCompanies = [...new Set(b.domains.flatMap(d=>d.companies.slice(0,2)))].slice(0,6);
@@ -2768,7 +3071,7 @@ function yearRoadmapHTML(b){
   <section id="sec-roadmap" class="mt-12 scroll-margin-top">
     <div class="flex items-end justify-between flex-wrap gap-4 mb-5">
       <div>
-        <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Section 05 · Career Roadmap</div>
+        <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Section 06 · Career Roadmap</div>
         <h3 class="display text-2xl text-ink-900 mt-1">Year-by-Year Industry Readiness Roadmap</h3>
         <p class="text-sm text-ink-600 mt-1">Clear milestones from Year 1 to final year — certifications, internships, projects and placement drives.</p>
       </div>
@@ -2927,8 +3230,8 @@ function renderBranchGrid(){
           <div class="num font-display text-lg text-ink-900 mt-1">${b.domains.length}</div>
         </div>
         <div>
-          <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> Cohort</div>
-          <div class="num font-display text-lg text-ink-900 mt-1">${fmt(b.cohort)}<span class="text-ink-500 text-sm">+</span></div>
+          <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> GCC Open</div>
+          <div class="num font-display text-lg mt-1" style="color:#1D4ED8">${fmt(totalGccNow(b))}</div>
         </div>
       </div>
     </button>
@@ -2975,6 +3278,7 @@ function openBranch(id, scroll=false){
   pages.innerHTML = chapterHTML(b);
   pages.classList.remove('fade-in'); void pages.offsetWidth; pages.classList.add('fade-in');
   bindChapter(b);
+  initGradYears(pages);
   history.replaceState(null,'', `#chapter-${id}`);
   if(scroll) document.getElementById('workbook').scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -3092,7 +3396,7 @@ function pathStep2HTML(){
   // For each branch compute matching domain count
   const branchSummary = BRANCHES.map(b=>{
     const matchCount = b.domains.filter(d => isAbove ? d.topCTC>=45 : d.topCTC<45).length;
-    const priorityMatch = b.domains.filter(d=> d.priority && (isAbove ? d.topCTC>=45 : d.topCTC<45)).length;
+    const priorityMatch = b.domains.filter(d=> isPriority(d) && (isAbove ? d.topCTC>=45 : d.topCTC<45)).length;
     const maxCTC = Math.max(...b.domains.filter(d => isAbove ? d.topCTC>=45 : d.topCTC<45).map(d=>d.topCTC), 0);
     return { b, matchCount, priorityMatch, maxCTC };
   });
@@ -3145,7 +3449,7 @@ function pathStep3HTML(){
   const isAbove = pathState.drive==='above50';
   const ac = b.accent;
   const matching = b.domains.map((d,idx)=>({d,idx})).filter(x => isAbove ? x.d.topCTC>=45 : x.d.topCTC<45);
-  const priority = matching.filter(x=>x.d.priority).slice(0,4);
+  const priority = matching.filter(x=>isPriority(x.d)).slice(0,4);
   const others = matching.filter(x=>!priority.find(p=>p.idx===x.idx));
   return `
   <section>
@@ -3488,6 +3792,7 @@ function masterIndexHTML(){
   const totalCerts = totalDomains * 4;
   const totalCompanies = new Set(BRANCHES.flatMap(b=>b.domains.flatMap(d=>d.companies))).size;
   const totalOpens = BRANCHES.reduce((s,b)=>s+b.domains.reduce((q,d)=>q+(d.openings||0),0), 0);
+  const totalOpens30 = BRANCHES.reduce((s,b)=>s+b.domains.reduce((q,d)=>q+(d.openings30||d.openings||0),0), 0);
 
   return `
   <header class="mb-6">
@@ -3506,7 +3811,7 @@ function masterIndexHTML(){
         <div class="kpi" style="min-width:120px"><div class="label">Departments</div><div class="val">${BRANCHES.length}</div></div>
         <div class="kpi" style="min-width:120px"><div class="label">Domains</div><div class="val">${totalDomains}</div></div>
         <div class="kpi" style="min-width:120px"><div class="label">Certifications</div><div class="val">${totalCerts}<span class="text-klef-700 text-sm">+</span></div></div>
-        <div class="kpi" style="min-width:120px"><div class="label">India Openings</div><div class="val">${(totalOpens/100000).toFixed(1)}<span class="text-klef-700 text-sm">L</span></div></div>
+        <div class="kpi" style="min-width:120px"><div class="label">Openings · 2026</div><div class="val">${(totalOpens/100000).toFixed(1)}<span class="text-klef-700 text-sm">L</span></div><div class="sub">summed by domain → ${(totalOpens30/100000).toFixed(1)}L by 2030</div></div>
       </div>
     </div>
   </header>
@@ -3688,6 +3993,10 @@ function bindMasterIndex(){
 
 function chapterHTML(b){
   const total = totalOpenings(b);
+  const total2030 = totalOpenings2030(b);
+  const gccTotal = totalGccNow(b);
+  const gccTotal2030 = totalGcc2030(b);
+  const gccPct = total ? Math.round(gccTotal / total * 100) : 0;
   const domTotal = totalDomainProjections(b);
   return `
   <header>
@@ -3707,11 +4016,19 @@ function chapterHTML(b){
         <div class="kpi" style="min-width:148px">
           <div class="label">Avg Placement</div><div class="val">₹${b.averageCTC}<span class="text-ink-500 text-sm"> LPA</span></div><div class="sub">target average</div>
         </div>
-        <div class="kpi" style="min-width:148px">
-          <div class="label">Cohort · Faculty</div><div class="val">${fmt(b.cohort)}<span class="text-klef-700">+</span></div><div class="sub">${b.faculty}+ faculty</div>
+        <div class="kpi" style="min-width:172px">
+          <div class="label">Open Now · India</div><div class="val">${fmt(total)}</div>
+          <div class="sub mt-1">${dataStatusHTML({compact:true})}</div>
         </div>
-        <div class="kpi" style="min-width:148px">
-          <div class="label">India Openings · 2030</div><div class="val">${fmt(total)}</div><div class="sub">across this branch</div>
+        <div class="kpi" style="min-width:172px">
+          <div class="label">Projected · 2030</div>
+          <div class="val" style="color:${growthColor(branchCagr(b))}">${fmt(total2030)}</div>
+          <div class="sub">${branchCagr(b)>0?'+':''}${branchCagr(b)}% CAGR · ${branchCagr(b)>0?'+':'−'}${fmt(Math.abs(total2030-total))} openings/yr</div>
+        </div>
+        <div class="kpi" style="min-width:172px">
+          <div class="label">GCC Openings · Now</div>
+          <div class="val" style="color:#1D4ED8">${fmt(gccTotal)}</div>
+          <div class="sub">${gccPct}% of branch · → <strong style="color:#1D4ED8">${fmt(gccTotal2030)}</strong> by 2030</div>
         </div>
       </div>
     </div>
@@ -3731,6 +4048,10 @@ function chapterHTML(b){
       <a href="#sec-matrix">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
         Companies
+      </a>
+      <a href="#sec-gcc" style="color:#1D4ED8;font-weight:700">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+        GCC Track
       </a>
       <a href="#sec-pkgs">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 3"/></svg>
@@ -3800,8 +4121,9 @@ function chapterHTML(b){
     <div class="flex items-end justify-between flex-wrap gap-3 mb-4">
       <div>
         <div class="eyebrow"><span class="dot"></span> Section 02 · Cross-Cut View</div>
-        <h3 class="display text-2xl text-ink-900 mt-1">Companies × Roles Matrix</h3>
-        <p class="text-sm text-ink-600 mt-1">Which companies hire for which roles, with openings and CTC per role.</p>
+        <h3 class="display text-2xl text-ink-900 mt-1">Specialization Job Projections · 2026 → 2030</h3>
+        <p class="text-sm text-ink-600 mt-1">Per specialization: India annual openings today, the 2030 projection, implied CAGR, top CTC and who hires. Struck-through figures are the previously published estimate, with ▲ ▼ showing the revision.</p>
+        <div class="mt-2">${dataStatusHTML()}</div>
       </div>
       <div class="seg" id="matrixView">
         <button data-view="roles" class="active">Role View</button>
@@ -3811,9 +4133,11 @@ function chapterHTML(b){
     <div id="matrixContainer">${matrixHTML(b, chState)}</div>
   </section>
 
+  ${gccSectionHTML(b)}
+
   <!-- PLACEMENT TIERS -->
   <section id="sec-pkgs" class="mt-12">
-    <div class="eyebrow"><span class="dot"></span> Section 03</div>
+    <div class="eyebrow"><span class="dot"></span> Section 04</div>
     <h3 class="display text-2xl text-ink-900 mt-1">Placement Packages · Three-Tier Model</h3>
     <p class="text-sm text-ink-600 mt-1">Premium · Core · Volume — calibrated to roles and CTC bands.</p>
     <div class="mt-5 grid lg:grid-cols-3 gap-4">
@@ -3823,7 +4147,7 @@ function chapterHTML(b){
 
   <!-- SOURCES (consolidated) -->
   <section id="sec-sources" class="mt-12">
-    <div class="eyebrow"><span class="dot"></span> Section 04</div>
+    <div class="eyebrow"><span class="dot"></span> Section 05</div>
     <h3 class="display text-2xl text-ink-900 mt-1">All Sources of Proof</h3>
     <p class="text-sm text-ink-600 mt-1">Consolidated bibliography for every domain in this chapter.</p>
     <div class="surface mt-4 p-2">
@@ -4070,6 +4394,122 @@ function domainDetailHTML(d, b){
 }
 
 /* MATRIX */
+/* ═════════════════════════════════════════════
+   OPEN MARKET vs GCC · one table, today and 2030
+═══════════════════════════════════════════════ */
+function gccSectionHTML(b){
+  const rows = b.matrix.slice().sort((x,y)=>gccNow(y)-gccNow(x));
+  const tNow = totalOpenings(b), t30 = totalOpenings2030(b);
+  const gNow = totalGccNow(b), g30 = totalGcc2030(b);
+  const gPctNow = tNow ? Math.round(gNow/tNow*100) : 0;
+  const gPct30  = t30  ? Math.round(g30/t30*100)  : 0;
+  const gCagr = (gNow && g30) ? +((Math.pow(g30/gNow, 1/4)-1)*100).toFixed(1) : 0;
+  return `
+  <section id="sec-gcc" class="mt-12">
+    <div class="mb-4">
+      <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> Section 03 · GCC Track</div>
+      <h3 class="display text-2xl text-ink-900 mt-1">Open Market vs Global Capability Centres</h3>
+      <p class="text-sm text-ink-600 mt-1">
+        India hosts <strong>1,700+ GCCs</strong> employing roughly <strong>1.9–2 million</strong> people, and they are shifting
+        from cost centres to product and R&amp;D hubs — which is why GCC openings grow faster than the wider market.
+        Top GCC fresher CTC in ${b.short} runs to <strong>₹${b.gccTopCTC}L</strong>.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
+      <div class="surface-inset p-3">
+        <div class="eyebrow"><span class="dot"></span> Open Market · Now</div>
+        <div class="num font-display text-xl mt-1 text-ink-900">${fmt(tNow - gNow)}</div>
+        <div class="text-[10.5px] text-ink-500">non-GCC employers</div>
+      </div>
+      <div class="surface-inset p-3">
+        <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> GCC · Now</div>
+        <div class="num font-display text-xl mt-1" style="color:#1D4ED8">${fmt(gNow)}</div>
+        <div class="text-[10.5px] text-ink-500">${gPctNow}% of all ${b.short} openings</div>
+      </div>
+      <div class="surface-inset p-3">
+        <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> GCC · 2030</div>
+        <div class="num font-display text-xl mt-1" style="color:#1D4ED8">${fmt(g30)}</div>
+        <div class="text-[10.5px] text-ink-500">${gPct30}% of all ${b.short} openings</div>
+      </div>
+      <div class="surface-inset p-3">
+        <div class="eyebrow"><span class="dot" style="background:#047857;box-shadow:0 0 0 3px #A7F3D0"></span> GCC Growth</div>
+        <div class="num font-display text-xl mt-1" style="color:#047857">+${gCagr}%</div>
+        <div class="text-[10.5px] text-ink-500">CAGR to 2030</div>
+      </div>
+    </div>
+
+    <div class="surface" style="overflow:visible">
+      <div class="tbl-wrap" style="border-radius:13px">
+        <table class="protbl" style="min-width:880px">
+          <thead>
+            <tr>
+              <th style="width:230px;min-width:230px">Specialization</th>
+              <th style="width:112px;min-width:112px">Open Market<br><span style="font-weight:400;text-transform:none;letter-spacing:0">now</span></th>
+              <th style="width:104px;min-width:104px">GCC<br><span style="font-weight:400;text-transform:none;letter-spacing:0">now</span></th>
+              <th style="width:82px;min-width:82px">GCC Share</th>
+              <th style="width:112px;min-width:112px">Open Market<br><span style="font-weight:400;text-transform:none;letter-spacing:0">2030</span></th>
+              <th style="width:104px;min-width:104px">GCC<br><span style="font-weight:400;text-transform:none;letter-spacing:0">2030</span></th>
+              <th style="width:92px;min-width:92px">GCC CAGR</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map(m=>{
+              const gN = gccNow(m), g3 = gcc2030(m);
+              const oN = specOpenings(m) - gN, o3 = spec2030(m) - g3;
+              const share = Math.round(gN / (specOpenings(m)||1) * 100);
+              const gc = gccCagr(m);
+              const heavy = share >= 25;
+              return `
+              <tr>
+                <td>
+                  <div class="font-semibold text-ink-900" style="font-size:.82rem">${m.spec}</div>
+                  <div class="text-ink-500" style="font-size:.72rem">${m.role}</div>
+                </td>
+                <td class="num">${fmt(oN)}</td>
+                <td class="num" style="color:#1D4ED8;font-weight:600">${fmt(gN)}</td>
+                <td>
+                  <span class="pill ${heavy?'pill-priority':''}" style="${heavy?'':'background:#F5F6F8;color:#6B7280;border-color:#E5E7EB'}">${share}%</span>
+                </td>
+                <td class="num">${fmt(o3)}</td>
+                <td class="num" style="color:#1D4ED8;font-weight:600">${fmt(g3)}</td>
+                <td class="num" style="color:${gc>=15?'#047857':gc>0?'#B45309':'#C8102E'};font-weight:600">${gc>0?'+':''}${gc}%</td>
+              </tr>`;
+            }).join('')}
+            <tr style="background:#FAFAFA">
+              <td class="font-semibold text-ink-900">All ${b.short} specializations</td>
+              <td class="num font-semibold">${fmt(tNow - gNow)}</td>
+              <td class="num font-semibold" style="color:#1D4ED8">${fmt(gNow)}</td>
+              <td><span class="pill" style="background:#F5F6F8;color:#6B7280;border-color:#E5E7EB">${gPctNow}%</span></td>
+              <td class="num font-semibold">${fmt(t30 - g30)}</td>
+              <td class="num font-semibold" style="color:#1D4ED8">${fmt(g30)}</td>
+              <td class="num font-semibold" style="color:#047857">+${gCagr}%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="mt-4 grid md:grid-cols-2 gap-3">
+      <div class="surface p-4">
+        <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> GCCs hiring ${b.short} freshers</div>
+        <div class="mt-2 flex flex-wrap gap-1.5">
+          ${b.gccFirms.map(c=>`<span class="chip chip-comp"><span class="b" style="background:${bulletColor(c)}">${c[0]}</span>${c}</span>`).join('')}
+        </div>
+      </div>
+      <div class="surface-inset p-4 text-[11.5px] text-ink-600 leading-relaxed">
+        <strong class="text-ink-900">How GCC figures are derived.</strong>
+        No published dataset breaks GCC openings down by engineering discipline. Each specialization carries a
+        GCC-share factor — high where global captives dominate the work (silicon design, ER&amp;D, CRO delivery
+        centres), low where the work is inherently domestic and on-site (site execution, plant manufacturing).
+        Share is grown ${GCC_SHARE_UPLIFT}× by 2030, capped at ${Math.round(GCC_SHARE_CAP*100)}%, since GCC hiring
+        outpaces the wider market. Sector scale and CTC ceilings come from the attached GCC fresher-hiring report,
+        which is itself indicative rather than current-cycle data. Treat these as planning estimates, not counts.
+      </div>
+    </div>
+  </section>`;
+}
+
 function matrixHTML(b, state){
   return state.view==='roles' ? matrixRolesHTML(b) : matrixGridHTML(b);
 }
@@ -4089,10 +4529,16 @@ function matrixRolesHTML(b){
               <div class="text-[11px] text-ink-500 mt-0.5">top CTC</div>
             </div>
           </div>
-          <div class="grid grid-cols-2 gap-2 mt-4">
+          <div class="grid grid-cols-3 gap-2 mt-4">
             <div class="surface-inset p-3">
-              <div class="eyebrow"><span class="dot"></span> Annual Openings</div>
-              <div class="num font-display text-xl mt-1 text-ink-900">${fmt(m.openings)}</div>
+              <div class="eyebrow"><span class="dot"></span> Openings 2026</div>
+              <div class="num font-display text-xl mt-1 text-ink-900">${fmt(specOpenings(m))}</div>
+              ${revisionHTML(m)}
+            </div>
+            <div class="surface-inset p-3">
+              <div class="eyebrow"><span class="dot" style="background:${growthColor(specCagr(m))};box-shadow:0 0 0 3px ${growthColor(specCagr(m))}22"></span> Projected 2030</div>
+              <div class="num font-display text-xl mt-1" style="color:${growthColor(specCagr(m))}">${fmt(spec2030(m))}</div>
+              <div class="text-[10.5px] text-ink-500">${cagrLabel(m)}</div>
             </div>
             <div class="surface-inset p-3">
               <div class="eyebrow"><span class="dot"></span> Top Hirers</div>
@@ -4100,6 +4546,7 @@ function matrixRolesHTML(b){
               <div class="text-[10.5px] text-ink-500">companies tracked</div>
             </div>
           </div>
+          ${growthBarHTML(m)}
           <div class="mt-4">
             <div class="eyebrow"><span class="dot"></span> Companies</div>
             <div class="mt-2 flex flex-wrap gap-1.5">
@@ -4282,6 +4729,7 @@ function bindChapter(b){
       btn.classList.add('active');
       chState.view = btn.dataset.view;
       pages.querySelector('#matrixContainer').innerHTML = matrixHTML(b, chState);
+      initGradYears(pages.querySelector('#matrixContainer'));
     });
   });
 }
@@ -4304,6 +4752,7 @@ function runCounters(){
 
 /* boot */
 renderBranchGrid();
+renderHeroKPIs();
 const hash = location.hash;
 if(hash === '#certpath'){
   openCertPathPicker(false);
@@ -4314,6 +4763,8 @@ if(hash === '#certpath'){
   openBranch(initial && BRANCHES.find(b=>b.id===initial) ? initial : 'cse', false);
 }
 runCounters();
+initGradYears();
+tryLiveFeed();
 new IntersectionObserver(entries=>{ if(entries.some(e=>e.isIntersecting)) runCounters(); },{ threshold:.4 }).observe(document.getElementById('top'));
 
 /* Intercept clicks on top-nav special links */
