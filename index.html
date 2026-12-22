@@ -1077,6 +1077,7 @@
         <li>· WEF Future of Jobs 2025 · Gartner Trends 2026</li>
         <li>· NASSCOM/Zinnov GCC Landscape · BIRAC IBER 2024</li>
         <li>· India Semiconductor Workforce 2025 · Knight Frank Construction</li>
+        <li>· Dec 2026 review: Naukri JobSpeak Nov 2026 · TeamLease Outlook HY2 FY27 · Adecco EV Jobs</li>
       </ul>
     </div>
   </div>
@@ -1087,6 +1088,9 @@
 <script>
 const SOURCES = {
   teamlease:'https://www.teamleaseedtech.com/pdf/cor-jan-june-2026.pdf',
+  naukriDec26:'https://www.infoedge.in/pdfs/News_Events_pdfs/Naukri-Jobspeak-November-2026.pdf',
+  teamleaseH2:'https://www.peoplematters.in/news/recruiting-and-onboarding/manufacturing-engineering-and-infra-see-63-pc-net-employment-growth-majority-employers-to-hire-more-report-53502',
+  adeccoEV:'https://www.pv-magazine-india.com/2026/08/05/indias-ev-industry-to-create-30-40-million-jobs-by-2030/',
   isr2026:  'https://wheebox.com/assets/pdf/ISR_Report_2026.pdf',
   wef:      'https://www.weforum.org/publications/the-future-of-jobs-report-2025/',
   gartner:  'https://www.gartner.com/en/articles/top-technology-trends-2026',
@@ -1125,6 +1129,7 @@ const SOURCES = {
 };
 
 const SRC_LABEL = {
+  naukriDec26:'Naukri JobSpeak Nov 2026', teamleaseH2:'TeamLease Outlook HY2 FY27', adeccoEV:'Adecco · EV Jobs 2030',
   teamlease:'TeamLease HY1 2026', isr2026:'India Skills Report 2026', wef:'WEF Future of Jobs 2025',
   gartner:'Gartner Trends 2026', gartnerPR:'Gartner PR 2026',
   reutersIT:'Reuters · IT FY26', reutersGCC:'Reuters · GCC FY26', zinnov:'Zinnov-Nasscom GCC',
@@ -2322,7 +2327,7 @@ const BRANCHES = [
       { domain:'EV Powertrain & Battery Systems', priority:true,
         L0:'EV Tech Foundations', L1:'Bosch BMS Engineer',
         L2:'Tesla / Tata Motors EV Powertrain', L3:'Infineon Power Management Pro',
-        topCTC:25, openings:22000, prevOpenings:24000, openings30:46000, mapped:true,
+        topCTC:25, openings:24000, prevOpenings:22000, openings30:46000, mapped:true,
         focus:'Motor control, BMS, charging infrastructure, thermal management.',
         capstone:'EV powertrain + BMS in Simulink + STM32 firmware; HIL on dSPACE.',
         companies:['Tata Motors','Mahindra Electric','Ola Electric','Ather Energy','TVS','Hero MotoCorp','Bosch','Exide','Amara Raja','Hyundai'],
@@ -2337,7 +2342,7 @@ const BRANCHES = [
             tools:['TI C2000','LTspice','PLECS','MATLAB'],
             outcome:'Power-electronics L3 placement.' },
         ],
-        resources:['ibefEV','diyEV','wef','glassED'] },
+        resources:['ibefEV','diyEV','wef','glassED','naukriDec26','teamleaseH2','adeccoEV'] },
 
       { domain:'Renewable Energy (Solar / Wind)', priority:true,
         L0:'Renewable Energy Foundations', L1:'PVsyst Solar Designer',
@@ -2441,7 +2446,7 @@ const BRANCHES = [
     ],
 
     matrix:[
-      { key:'ev', spec:'EV Powertrain / Battery Systems', role:'EV Powertrain / Battery Systems Engineer', gccShare:0.18, openings:22000, prev:24000, openings30:46000, cagr:20.3, conf:'medium', note:'Degree-engineer roles only — published EV job counts bundle in plant operators and service technicians.', ctc:25,
+      { key:'ev', spec:'EV Powertrain / Battery Systems', role:'EV Powertrain / Battery Systems Engineer', gccShare:0.18, openings:24000, prev:22000, upd:'22 Dec 2026', openings30:46000, cagr:17.7, conf:'medium', note:'Degree-engineer roles only — published EV job counts bundle in plant operators and service technicians.', ctc:25,
         companies:['Tata Motors','Mahindra Electric','Ola Electric','Ather Energy','TVS','Hero MotoCorp','Bosch','Exide','Amara Raja','Hyundai'],
         sources:['ibefEV','diyEV','wef','glassED'] },
       { key:'renewable', spec:'Renewable Energy / Solar / Wind', role:'Renewable Energy / Solar PV Engineer', gccShare:0.08, openings:30000, prev:18000, openings30:62000, cagr:19.9, conf:'medium', note:'Engineer-level share only; the CEEW headline of 44 lakh clean-energy jobs by 2030 is mostly installers.', ctc:22,
@@ -2496,7 +2501,7 @@ const BRANCHES = [
       { domain:'EV / Automotive Systems', priority:true,
         L0:'Ricardo / SAE Foundations', L1:'AVL CRUISE M Engineer',
         L2:'GT-SUITE Powertrain Pro', L3:'Ansys Battery & Thermal Specialist',
-        topCTC:24, openings:90000, prevOpenings:55000, openings30:155000, mapped:true,
+        topCTC:24, openings:95000, prevOpenings:90000, openings30:155000, mapped:true,
         focus:'Powertrain modeling, NVH, battery thermal, vehicle dynamics.',
         capstone:'EV battery pack thermal CFD + cold-plate optimization.',
         companies:['Tata Motors','Mahindra','Ola Electric','Ather','TVS','Bosch','Hyundai','Maruti Suzuki','Hero MotoCorp'],
@@ -2507,7 +2512,7 @@ const BRANCHES = [
             tools:['ANSYS Fluent','SolidWorks','GT-SUITE'],
             outcome:'EV thermal capstone — Tata Motors EV, Ather, Mahindra Electric.' },
         ],
-        resources:['ibefEV','diyEV','wef','glassMD'] },
+        resources:['ibefEV','diyEV','wef','glassMD','naukriDec26','teamleaseH2','adeccoEV'] },
 
       { domain:'Smart Manufacturing & Additive',
         L0:'Autodesk Fusion 360 Foundations', L1:'Siemens TIA Portal Programmer',
@@ -2582,7 +2587,7 @@ const BRANCHES = [
       { key:'design', spec:'CAD / Product Design', role:'Mechanical Design / CAD Engineer', gccShare:0.25, openings:120000, prev:75000, openings30:140000, cagr:3.9, conf:'medium', note:'Routine CAD drafting is being compressed by generative design; growth sits in CAE, simulation and PLM.', ctc:18,
         companies:['Tata Motors','Mahindra','Maruti Suzuki','Hyundai','Bosch','Siemens','LTTS','Cyient','Tata Elxsi'],
         sources:['wef','msde','ibefEV','glassMD'] },
-      { key:'ev', spec:'EV / Automotive Systems', role:'EV Systems / Automotive Engineer', gccShare:0.2, openings:90000, prev:55000, openings30:155000, cagr:14.6, conf:'medium', ctc:24,
+      { key:'ev', spec:'EV / Automotive Systems', role:'EV Systems / Automotive Engineer', gccShare:0.2, openings:95000, prev:90000, upd:'22 Dec 2026', openings30:155000, cagr:13.0, conf:'medium', note:'Revised Dec 2026: auto-sector hiring +16% YoY in Oct–Nov 2026 (Naukri JobSpeak); half of that applied since the July figure, rounded down.', ctc:24,
         companies:['Tata Motors','Mahindra','Ola Electric','Ather','TVS','Bosch','Hyundai','Maruti Suzuki','Hero MotoCorp'],
         sources:['ibefEV','diyEV','wef','glassMD'] },
       { key:'mfg', spec:'Manufacturing / Production / Quality', role:'Manufacturing / Production Engineer', gccShare:0.06, openings:200000, prev:90000, openings30:285000, cagr:9.3, conf:'medium', ctc:15,
@@ -3044,7 +3049,8 @@ function initGradYears(root){
    and the page switches itself to live mode on next load.                      */
 const DATA_META = {
   mode:'static',
-  asOf:'28 Jul 2026',
+  asOf:'22 Dec 2026',      /* date the figures were last reviewed against published sources */
+  prevAsOf:'28 Jul 2026',  /* date of the earlier revision round */
   feed:'data/openings.live.json',
   fetchedAt:null,
 };
@@ -3062,7 +3068,7 @@ function revisionHTML(m){
   return `<div class="text-[10.5px] text-ink-500 mt-0.5" title="Previously published figure → current figure">
       was <span style="text-decoration:line-through;color:#9CA3AF">${fmt(m.prev)}</span>
       <span style="color:${col};font-weight:700">${up?'▲ +':'▼ −'}${fmt(Math.abs(specOpenings(m)-m.prev))}</span>
-      <span class="upd-tag${live?' live':''}" title="${live?'Refreshed from the live feed':'Revised on this date'}">${live?'live':'upd'} ${live ? DATA_META.fetchedAt : DATA_META.asOf}</span>
+      <span class="upd-tag${live?' live':''}" title="${live?'Refreshed from the live feed':'Revised on this date'}">${live?'live':'upd'} ${live ? DATA_META.fetchedAt : (m.upd || DATA_META.prevAsOf)}</span>
     </div>`;
 }
 
@@ -3073,7 +3079,7 @@ function dataStatusHTML(opts){
     ? { bg:'#ECFDF5', fg:'#047857', bd:'#A7F3D0',
         t: short ? `Live · ${DATA_META.fetchedAt}` : `Live feed · refreshed ${DATA_META.fetchedAt}` }
     : { bg:'#FFFBEB', fg:'#B45309', bd:'#FDE68A',
-        t: short ? `As on ${DATA_META.asOf}` : `Static estimates · compiled ${DATA_META.asOf}` };
+        t: short ? `As on ${DATA_META.asOf}` : `Static estimates · reviewed ${DATA_META.asOf}` };
   return `<span class="live-pill${short?' sm':''}" style="background:${s.bg};color:${s.fg};border-color:${s.bd}"
     title="${live?'Figures refreshed from the live openings feed':'No live feed connected — these are compiled estimates'}">
     <span class="live-dot${live?' on':''}" style="background:${s.fg}"></span>${s.t}</span>`;
