@@ -906,6 +906,23 @@
     font-size:.62rem; font-weight:700; letter-spacing:.1em;
     text-transform:uppercase; color:#9CA3AF;
   }
+
+  .y25-mode-btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    border:1px solid #E5E7EB;border-radius:9999px;background:#FFFFFF;
+    padding:.55rem .9rem;color:#374151;font-size:.82rem;font-weight:700;
+    transition:all .18s ease;white-space:nowrap;
+  }
+  .y25-mode-btn:hover{border-color:#C8102E;color:#9F1239;background:#FEF2F4}
+  .y25-mode-btn.active{background:#0F172A;border-color:#0F172A;color:#FFFFFF;box-shadow:0 3px 8px rgba(15,23,42,.14)}
+  .y25-path-card{background:#FFFFFF;border:1px solid #EEF0F3;border-radius:14px;padding:1rem;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+  .y25-level-row{display:flex;align-items:center;gap:.7rem;border:1px solid #EEF0F3;border-radius:9px;padding:.55rem .65rem;background:#FAFAFA}
+  .y25-level-chip{display:flex;flex:0 0 62px;flex-direction:column;align-items:center;justify-content:center;border-radius:7px;padding:.25rem .3rem;color:#FFFFFF;font-size:.68rem;font-weight:800;line-height:1.15}
+  .y25-level-chip small{margin-top:3px;font-size:.55rem;font-weight:600;opacity:.88}
+  .level-0 .y25-level-chip{background:#1D4ED8}
+  .level-1 .y25-level-chip{background:#047857}
+  .level-2 .y25-level-chip{background:#B45309}
+  .level-3 .y25-level-chip{background:#9F1239}
 </style>
 </head>
 
@@ -922,6 +939,7 @@
     <nav class="hidden md:flex items-center gap-1 text-sm">
       <a href="#overview" class="tab">Departments</a>
       <a href="#workbook" class="tab">Career Pathways</a>
+      <a href="#y25-pathways" class="tab">Y26 Cert Paths</a>
       <a href="#certpath" class="tab tab-special">★ Choose Cert Path</a>
       <a href="#masterindex" class="tab tab-master">▦ Master Index</a>
       <a href="#colophon" class="tab">About</a>
@@ -955,11 +973,12 @@
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
         <a href="#overview" class="btn btn-ghost">View Departments</a>
+        <a href="#y25-pathways" class="btn btn-ghost">Y26 Certification Paths</a>
       </div>
     </div>
 
     <div class="lg:col-span-4 grid grid-cols-2 gap-3">
-      <div class="kpi"><div class="label">Departments</div><div class="val"><span data-counter="6">0</span></div><div class="sub">CSE · ECE · EEE · ME · Civil · Biotech</div></div>
+      <div class="kpi"><div class="label">Y26 Branches</div><div class="val"><span data-counter="9">0</span></div><div class="sub">CSE · CS&IT · AI&DS · ECE · CSE(IoT) · EEE · MECH · CIVIL · BIOTECH</div></div>
       <div class="kpi"><div class="label">Cert Levels · L0 → L3</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Foundation → Specialist per domain</div></div>
       <div class="kpi col-span-2"><div class="label">Academic Years</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Year 1 → Year 4 roadmap</div></div>
       <div class="kpi">
@@ -997,6 +1016,38 @@
   <article id="pages" class="surface mt-5 p-5 sm:p-7 lg:p-9 fade-in min-h-[760px]">
     <!-- Content rendered by JavaScript -->
   </article>
+</section>
+
+<!-- Y26 SOURCE CERTIFICATION PATHWAYS -->
+<section id="y25-pathways" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-14">
+  <div class="surface p-5 sm:p-7 lg:p-9">
+    <div class="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Y26 Curriculum · Source pathways</div>
+        <h2 class="display text-3xl text-ink-900 mt-2">Certification pathways by branch</h2>
+        <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-600">Branch-wise L0–L3 recommendations transcribed from the Y26 B.Tech programme site. Delivery modes follow the source portal.</p>
+      </div>
+      <a data-y25-source href="https://y26btech.klef.in/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost shrink-0">Open Y26 source ↗</a>
+    </div>
+
+    <div class="mt-6 grid gap-4 md:grid-cols-[minmax(240px,1fr)_2fr] md:items-end">
+      <label class="block text-sm font-semibold text-slate-700" for="y25-branch-select">
+        Branch
+        <select id="y25-branch-select" class="input mt-2 !pl-3" aria-label="Choose an engineering branch"></select>
+      </label>
+      <div>
+        <div class="mb-2 text-xs font-bold uppercase tracking-[.12em] text-slate-500">Delivery mode</div>
+        <div id="y25-mode-controls" class="flex flex-wrap gap-2" role="group" aria-label="Choose a delivery mode"></div>
+      </div>
+    </div>
+
+    <div id="y25-pathway-status" class="mt-5" aria-live="polite"></div>
+    <div id="y25-pathway-cards" class="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-3"></div>
+
+    <div class="mt-6 rounded-xl border border-blue-100 bg-blue-50 p-4 text-sm leading-6 text-blue-950">
+      <strong>Source note:</strong> These are the recommendations as displayed by the linked curriculum site, not a verification of current exam availability, fees, eligibility, or university approval. The source itself says course-to-certification mapping is preparatory guidance and does not automatically make an external exam part of course evaluation. Confirm details with the provider and course coordinator before acting.
+    </div>
+  </div>
 </section>
 
 <!-- COLOPHON -->
@@ -1111,6 +1162,8 @@ const CERT_LINKS = {
   // AWS
   "AWS Cloud Practitioner":"https://aws.amazon.com/certification/certified-cloud-practitioner/",
   "AWS ML Specialty":"https://aws.amazon.com/certification/certified-machine-learning-specialty/",
+  "AWS Certified Generative AI Developer – Professional (AIP-C01)":"https://aws.amazon.com/certification/certified-generative-ai-developer-professional/",
+  "Google Cloud Professional Machine Learning Engineer":"https://cloud.google.com/learn/certification/machine-learning-engineer",
   "AWS SAA / Azure AZ-104":"https://aws.amazon.com/certification/certified-solutions-architect-associate/",
   "AWS DevOps Pro / Terraform Associate":"https://aws.amazon.com/certification/certified-devops-engineer-professional/",
   "AWS Solutions Architect Professional":"https://aws.amazon.com/certification/certified-solutions-architect-professional/",
@@ -1122,6 +1175,7 @@ const CERT_LINKS = {
   // Databricks / Snowflake
   "Databricks Data Engineer Associate":"https://www.databricks.com/learn/certification/data-engineer-associate",
   "Databricks ML Professional":"https://www.databricks.com/learn/certification/machine-learning-professional",
+  "Databricks Certified Data Engineer Professional":"https://www.databricks.com/learn/certification/data-engineer-professional",
   "Snowflake SnowPro Core":"https://learn.snowflake.com/en/certifications/snowpro-core/",
   "SAS Certified Data Scientist":"https://www.sas.com/en_us/certification/credentials/advanced-analytics/data-scientist.html",
   // Cyber
@@ -1271,6 +1325,7 @@ function certLink(name){
   if(/offensive security|oscp|pwk|osce/.test(k)) return 'https://www.offsec.com/';
   if(/giac|gpen|gcih/.test(k))         return 'https://www.giac.org/certifications/';
   if(/istqb/.test(k))                  return 'https://www.istqb.org/certifications/';
+  if(/dasca/.test(k))                  return 'https://www.dasca.org/';
   if(/databricks/.test(k))             return 'https://www.databricks.com/learn/certification';
   if(/snowflake/.test(k))              return 'https://learn.snowflake.com/en/certifications/';
   if(/red hat|rhce|rhcsa/.test(k))     return 'https://www.redhat.com/en/services/certification';
@@ -1340,12 +1395,15 @@ const CERT_PRICES = {
   "Microsoft DP-900":                  { usd:99,   inr:8400   },
   // Cloud associate / specialty
   "AWS ML Specialty":                  { usd:300,  inr:25000  },
+  "AWS Certified Generative AI Developer – Professional (AIP-C01)": { usd:300, inr:25000 },
+  "Google Cloud Professional Machine Learning Engineer": { usd:200, inr:17000 },
   "AWS SAA / Azure AZ-104":            { usd:150,  inr:12700  },
   "AWS DevOps Pro / Terraform Associate":{ usd:300,inr:25000  },
   "AWS Solutions Architect Professional":{ usd:300,inr:25000  },
   "AWS IoT / Azure IoT Specialty":     { usd:165,  inr:14000  },
   "Databricks Data Engineer Associate":{ usd:200,  inr:17000  },
   "Databricks ML Professional":        { usd:200,  inr:17000  },
+  "Databricks Certified Data Engineer Professional": { usd:200, inr:17000 },
   "Snowflake SnowPro Core":            { usd:175,  inr:14800  },
   "SAS Certified Data Scientist":      { usd:180,  inr:15000  },
   // GenAI / vector
@@ -1535,6 +1593,78 @@ function rolesForDomain(b, d){
   return [...new Set(roles)];
 }
 
+/* ─── COMMON MANDATORY CERTIFICATION PATH · WIPRO TALENT NXT + TOOL-BASED ROUTE ─── */
+/* Applies to CSE, CS&IT, AI&DS, ECE, EEE and IoT. Not applicable to Civil, Mechanical, Biotechnology.
+   (CS&IT and AI&DS follow the CSE page; IoT follows the ECE page.) */
+const MANDATORY_APPLIES = ['cse','ece','eee'];
+const MANDATORY_PATHS = [
+  { tag:'Mandatory · All Students',
+    title:'Full Stack (Java) — Wipro Talent NXT',
+    desc:'Every student completes the Wipro Talent NXT mandatory track. Selected top students from that track move on to the Advanced Certification (Full Stack specialisation).',
+    rows:[
+      { when:'Step 1 · All students',          cert:'Wipro Talent NXT Fullstack JAVA Mandatory Track',   price:'Mandatory',    nolink:true },
+      { when:'Step 2 · Selected top students', cert:'Wipro Talent NXT FullStack Advanced Certification', price:'By selection', nolink:true },
+    ] },
+  { tag:'Alternate Route · Choose One',
+    title:'Tool-Based Certification (Choose One)',
+    desc:'For students who are not selected for, or do not meet expectations in, the Wipro Talent NXT FullStack Advanced Certification. Complete any one certification from this list.',
+    rows:[
+      { when:'Choice A · Y3', cert:'Workday Financial Management',        price:'₹41.8K' },
+      { when:'Choice B · Y3', cert:'ServiceNow CSA',                      price:'₹25.1K' },
+      { when:'Choice C · Y3', cert:'Salesforce Administrator (ADM-201)',  price:'₹16.7K', link:'https://trailhead.salesforce.com/en/credentials/administrator' },
+    ] },
+];
+
+function mandatoryPathHTML(b){
+  const rowHTML = r => {
+    const inner = `
+        <span class="font-mono text-[11px] font-semibold text-ink-900 whitespace-nowrap">${r.when}</span>
+        <span class="flex-1 min-w-0 text-[13px] font-medium leading-5 text-ink-800">${r.cert}</span>
+        <span class="font-mono text-[11px] font-semibold whitespace-nowrap ${r.price==='Free'?'text-success-600':'text-ink-500'}">${r.price}</span>`;
+    const cls = 'flex items-center gap-3 rounded-md px-3 py-2.5';
+    const st  = 'background:#FBF7E6;border-left:3px solid #B5871C';
+    const href = r.nolink ? '' : (r.link || certLink(r.cert));
+    return href
+      ? `<a href="${href}" target="_blank" rel="noopener" title="Open ${r.cert}" class="${cls} hover:shadow-card transition" style="${st}">${inner}</a>`
+      : `<div class="${cls}" style="${st}">${inner}</div>`;
+  };
+  const scope = `<strong class="text-ink-800">Applicable to:</strong> CSE, CS&amp;IT, AI&amp;DS, ECE, EEE and IoT. <strong class="text-ink-800">Not applicable to:</strong> Civil (CE), Mechanical (ME) and Biotechnology (BT).`;
+  if(!MANDATORY_APPLIES.includes(b.id)) return `
+        <!-- COMMON MANDATORY PATH · not applicable to this department -->
+        <div id="mandatoryPath" class="mb-6 rounded-xl px-4 py-3 text-[13px] leading-5 text-ink-600" style="background:#FAFAFA;border:1px solid #EEF0F3">
+          <strong class="text-ink-900">Wipro Talent NXT mandatory track — not applicable to ${b.short} students.</strong>
+          ${scope} ${b.short} students follow only the L0→L3 tracks below.
+        </div>
+`;
+  return `
+        <!-- COMMON MANDATORY PATH · CSE, CS&IT, AI&DS, ECE, EEE, IoT -->
+        <div id="mandatoryPath" class="mb-6">
+          <div class="flex items-baseline justify-between flex-wrap gap-2 mb-3">
+            <h4 class="display text-lg text-ink-900">Common Mandatory Certification Path</h4>
+            <p class="text-xs text-ink-500">Compulsory for <strong class="text-ink-800">all ${b.domains.length} ${b.short} specialisations</strong> · completed alongside the chosen L0→L3 track below.</p>
+          </div>
+          <div class="rounded-xl px-4 py-3 mb-4" style="background:#FBF7E6;border:1px solid #EADFB4">
+            <div class="text-[10.5px] font-bold uppercase tracking-[.16em] text-gold-600 mb-1.5">Rules</div>
+            <ol class="list-decimal pl-5 space-y-1 text-[13px] leading-5 text-ink-700">
+              <li><strong class="text-ink-900">Mandatory for all:</strong> every student completes the <strong>Wipro Talent NXT Fullstack JAVA Mandatory Track</strong>.</li>
+              <li><strong class="text-ink-900">Top students:</strong> selected top performers from the mandatory track go on to the <strong>Wipro Talent NXT FullStack Advanced Certification</strong> (Full Stack specialisation).</li>
+              <li><strong class="text-ink-900">Others:</strong> students who are not selected for, or do not meet expectations in, the Advanced Certification complete <strong>any one tool-based certification</strong> from the list.</li>
+              <li>${scope}</li>
+            </ol>
+          </div>
+          <div class="grid gap-4 md:grid-cols-2">
+            ${MANDATORY_PATHS.map(m=>`
+            <div class="rounded-xl bg-white p-5 flex flex-col" style="border:1px solid #EEF0F3;border-top:3px solid #B5871C">
+              <div class="text-[10.5px] font-bold uppercase tracking-[.16em] text-gold-500">${m.tag}</div>
+              <div class="display text-[17px] text-ink-900 mt-1.5">${m.title}</div>
+              <p class="text-[13px] leading-5 text-ink-600 mt-2 mb-4">${m.desc}</p>
+              <div class="mt-auto space-y-2">${m.rows.map(rowHTML).join('')}</div>
+            </div>`).join('')}
+          </div>
+        </div>
+`;
+}
+
 /* ─── CERT ANIMATION SECTION · ALL DOMAINS WITH PRICES ─── */
 function certAnimSection(b){
   const ac = b.accent;
@@ -1632,6 +1762,8 @@ function certAnimSection(b){
             </div>
           </div>
         </div>
+
+        ${mandatoryPathHTML(b)}
 
         <!-- ALL DOMAINS · Compact L0→L3 rows -->
         <div class="cj-grid" id="cjGrid">
@@ -1812,7 +1944,7 @@ const BRANCHES = [
     domains:[
       { domain:'Generative AI / LLMs / Agentic AI', priority:true,
         L0:'GitHub Copilot Foundations', L1:'NVIDIA GenAI / LangChain Pro',
-        L2:'Pinecone / Weaviate Vector DB Pro', L3:'Anthropic / OpenAI Solution Architect',
+        L2:'Pinecone / Weaviate Vector DB Pro', L3:'AWS Certified Generative AI Developer – Professional (AIP-C01)',
         topCTC:50, openings:70000, prevOpenings:45000, openings30:250000, mapped:true,
         focus:'RAG, multi-agent orchestration, fine-tuning, evaluation, MCP-based tool use.',
         capstone:'Production RAG with LangGraph + vector DB + LoRA-fine-tuned LLM, RAGAS evaluation, sub-2s p95.',
@@ -1832,7 +1964,7 @@ const BRANCHES = [
 
       { domain:'AI / ML', priority:true,
         L0:'AWS Cloud Practitioner', L1:'AWS ML Specialty',
-        L2:'Databricks ML Professional', L3:'NVIDIA DLI Enterprise / Vertex AI Pro',
+        L2:'Databricks ML Professional', L3:'Google Cloud Professional Machine Learning Engineer',
         topCTC:45, openings:250000, prevOpenings:75000, openings30:600000, mapped:true,
         focus:'Applied ML — supervised, deep, recommender, and production MLOps.',
         capstone:'End-to-end ML pipeline with feature store, A/B deployment and monitoring on SageMaker / Vertex AI.',
@@ -1872,7 +2004,7 @@ const BRANCHES = [
 
       { domain:'Data Engineering / Big Data',
         L0:'Microsoft DP-900', L1:'Databricks Data Engineer Associate',
-        L2:'Snowflake SnowPro Core', L3:'SAS Certified Data Scientist',
+        L2:'Snowflake SnowPro Core', L3:'Databricks Certified Data Engineer Professional',
         topCTC:32, openings:110000, prevOpenings:85000, openings30:230000, mapped:true,
         focus:'Lakehouse, streaming, feature stores, governance, analytics engineering.',
         capstone:'Real-time lakehouse with Kafka + Spark + Delta + online inference + drift dashboard.',
@@ -3245,7 +3377,7 @@ function renderTabs(activeId){
     return `
     <button data-branch="${b.id}" class="tab ${active?'active':''}" style="${active?`--ac:${b.accent}`:''}">
       <span class="grid place-content-center" style="width:18px;height:18px;color:${active?'#FFF':b.accent}">${icon(branchIconKey(b.id))}</span>
-      ${b.short}
+      ${b.id==='cse' ? 'CSE (includes CS&amp;IT, AI&amp;DS)' : b.id==='ece' ? 'ECE (includes IoT)' : b.short}
     </button>
   `}).join('');
   // Separator + special tabs after all departments
@@ -3278,6 +3410,7 @@ function openBranch(id, scroll=false){
   pages.innerHTML = chapterHTML(b);
   pages.classList.remove('fade-in'); void pages.offsetWidth; pages.classList.add('fade-in');
   bindChapter(b);
+  if(typeof window.renderY26BranchPathways === 'function') window.renderY26BranchPathways();
   initGradYears(pages);
   history.replaceState(null,'', `#chapter-${id}`);
   if(scroll) document.getElementById('workbook').scrollIntoView({behavior:'smooth',block:'start'});
@@ -4775,5 +4908,6 @@ document.querySelectorAll('a[href="#masterindex"]').forEach(a=>{
   a.addEventListener('click', e=>{ e.preventDefault(); openMasterIndex(true); });
 });
 </script>
+<script src="certification-pathways.js"></script>
 </body>
 </html>
