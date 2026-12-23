@@ -78,6 +78,85 @@
     ],
   };
 
+  // Second option at every level. A student completes EITHER the SETS
+  // certification OR the one listed here — both sit at the same level.
+  // These are added equivalents, not transcribed from the Y26 portal.
+  // Rows are matched to SETS by domain title: [domain, L0, L1, L2, L3].
+  const ALTERNATES = {
+    csePbl: [
+      ['AI / ML', 'AWS Certified AI Practitioner (AIF-C01)', 'Databricks Certified Machine Learning Associate', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01)', 'Databricks Certified Machine Learning Professional'],
+      ['GenAI', 'Google Cloud Generative AI Leader', 'NVIDIA-Certified Associate: Generative AI LLMs (NCA-GENL)', 'Databricks Certified Generative AI Engineer Associate', 'NVIDIA-Certified Professional: Agentic AI (NCP-AAI)'],
+      ['Cyber Security', 'ISC2 Certified in Cybersecurity (CC)', 'INE Security Junior Penetration Tester (eJPT)', 'Hack The Box Certified Penetration Testing Specialist (HTB CPTS)', 'GIAC Penetration Tester (GPEN)'],
+      ['Cloud', 'Microsoft Azure Fundamentals (AZ-900)', 'Microsoft Azure Administrator Associate (AZ-104)', 'CKA — Certified Kubernetes Administrator', 'Google Cloud Professional Cloud DevOps Engineer'],
+      ['Full Stack', 'Meta Front-End Developer Professional Certificate', 'OpenJS Node.js Application Developer (JSNAD)', 'AWS Certified Developer – Associate (DVA-C02)', 'Google Cloud Professional Cloud Developer'],
+      ['Data Science', 'Microsoft Power BI Data Analyst Associate (PL-300)', 'Snowflake SnowPro Core Certification', 'AWS Certified Data Engineer – Associate (DEA-C01)', 'Google Cloud Professional Data Engineer'],
+      ['Networking', 'CompTIA Network+ (N10-009)', 'Cisco CCNA (200-301)', 'Juniper JNCIS-ENT (Enterprise Routing & Switching)', 'Cisco CCNP Enterprise (ENCOR 350-401)'],
+      ['Programming/DSA', 'Oracle Certified Foundations Associate: Java (1Z0-811)', 'C++ Institute CPA — C++ Certified Associate Programmer', 'C++ Institute CPP — C++ Certified Professional Programmer', 'Oracle Certified Professional: Java SE 21 Developer (1Z0-830)'],
+    ],
+    cseRegular: [
+      ['AI / ML', 'AWS Certified AI Practitioner (AIF-C01)', 'Databricks Certified Machine Learning Associate', 'Oracle Cloud Infrastructure Data Science Professional', 'Databricks Certified Machine Learning Professional'],
+      ['GenAI', 'Oracle Cloud Infrastructure AI Foundations Associate', 'NVIDIA-Certified Associate: Generative AI LLMs (NCA-GENL)', 'Oracle Cloud Infrastructure Generative AI Professional', 'AWS Certified Generative AI Developer – Professional (AIP-C01)'],
+      ['Cyber Security', 'Microsoft Security, Compliance & Identity Fundamentals (SC-900)', 'CompTIA Security+ (SY0-701)', 'Microsoft Security Operations Analyst Associate (SC-200)', 'Google Cloud Professional Cloud Security Engineer'],
+      ['Cloud', 'Google Cloud Digital Leader', 'Google Cloud Associate Cloud Engineer', 'Microsoft Azure Developer Associate (AZ-204)', 'AWS Certified Solutions Architect – Professional (SAP-C02)'],
+      ['Full Stack', 'GitHub Foundations Certification', 'OpenJS Node.js Application Developer (JSNAD)', 'OpenJS Node.js Services Developer (JSNSD)', 'Red Hat Certified Cloud-Native Developer (EX378)'],
+      ['Data Science', 'Tableau Desktop Specialist', 'AWS Certified Data Engineer – Associate (DEA-C01)', 'Snowflake SnowPro Core Certification', 'Databricks Certified Data Engineer Professional'],
+      ['Networking', 'Juniper JNCIA-Junos', 'CompTIA Network+ (N10-009)', 'Juniper JNCIS-ENT (Enterprise Routing & Switching)', 'Cisco CCNP Enterprise (ENCOR 350-401)'],
+      ['Programming/DSA', 'HackerRank Problem Solving (Basic) Certificate', 'Python Institute PCAP — Associate', 'Python Institute PCPP1 — Professional', 'Oracle Certified Professional: Java SE 21 Developer (1Z0-830)'],
+    ],
+    electronicsPbl: [
+      ['VLSI', 'Intel FPGA Quartus Prime Design Foundation (Lab)', 'Synopsys Custom Compiler Certified Designer (Analog Lab)', 'Cadence Genus Synthesis Solution Certified Engineer (Lab)', 'Synopsys IC Compiler II Certified Implementation Engineer (Lab)'],
+      ['Embedded / IoT', 'Cisco Networking Academy: Introduction to IoT (Lab)', 'NXP MCUXpresso Embedded Developer (Lab)', 'Linux Foundation Embedded Linux Development (LFD450, Lab)', 'Linux Foundation Yocto Project Embedded Linux (LFD460, Lab)'],
+      ['Edge AI', 'Intel Edge AI Certification — OpenVINO Toolkit (Lab)', 'HarvardX Tiny Machine Learning (TinyML) Professional Certificate (Lab)', 'NVIDIA DLI Building Video AI Applications at the Edge on Jetson (Lab)', 'NVIDIA-Certified Associate: AI Infrastructure and Operations (NCA-AIIO)'],
+      ['Comms / RF', 'MathWorks Certified MATLAB Associate (Hands-On)', 'Juniper JNCIA-Junos (MCQ)', 'Ansys HFSS Associate Certification (Lab)', 'Rohde & Schwarz Technology Academy — RF & Microwave Measurement (Lab)'],
+      ['Robotics', 'Universal Robots e-Series Core Track (Lab)', 'The Construct ROS 2 Developer Certificate (Lab)', 'NVIDIA DLI Isaac Sim Robotics Fundamentals (Lab)', 'FANUC HandlingTool Operation & Programming (Lab)'],
+      ['Software / AI', 'C++ Institute CPE — C++ Certified Entry-Level Programmer (Lab)', 'C++ Institute CPA — C++ Certified Associate Programmer (Lab)', 'NVIDIA DLI Fundamentals of Deep Learning (Lab)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, Mixed)'],
+    ],
+    electronicsRegular: [
+      ['VLSI', 'NPTEL Digital Circuits (Theory)', 'NPTEL Hardware Modeling using Verilog (Theory)', 'NPTEL CMOS Digital VLSI Design (Theory)', 'NPTEL VLSI Physical Design (Theory)'],
+      ['Embedded / IoT', 'NPTEL Introduction to Internet of Things (Theory)', 'NPTEL Embedded System Design with ARM (Theory)', 'NPTEL Introduction to Industry 4.0 and Industrial IoT (Theory)', 'AWS Certified Developer – Associate (DVA-C02, MCQ)'],
+      ['Edge AI', 'AWS Certified AI Practitioner (AIF-C01, MCQ)', 'Databricks Certified Machine Learning Associate (MCQ)', 'NPTEL Deep Learning for Computer Vision (Theory)', 'Databricks Certified Machine Learning Professional (MCQ)'],
+      ['Comms / RF', 'Juniper JNCIA-Junos (MCQ)', 'CompTIA Network+ (N10-009, MCQ)', 'Nokia Bell Labs 5G Certification — Associate (MCQ)', 'Nokia Bell Labs 5G Certification — Professional (MCQ)'],
+      ['Robotics', 'NPTEL Introduction to Robotics (Theory)', 'Universal Robots e-Series Core Track (Online, MCQ)', 'NPTEL Robotics (Theory)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)'],
+      ['Software / AI', 'Python Institute PCEP — Entry-Level (MCQ)', 'Python Institute PCAP — Associate (MCQ)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)', 'Databricks Certified Machine Learning Professional (MCQ)'],
+    ],
+    mechPbl: [
+      ['Smart Manufacturing', 'Siemens Solid Edge Certified Associate (Performance-Based)', 'Mastercam Associate Certification (CAM Hands-On)', 'SolidWorks CAM Professional (CSWP-CAM)', 'SME Additive Manufacturing Fundamentals Certification (CAM-F)'],
+      ['Mechatronics', 'Siemens Mechatronic Systems Certification (SMSCP) Level 1', 'Siemens Mechatronic Systems Certification (SMSCP) Level 2', 'FANUC HandlingTool Operation & Programming (Lab)', 'ABB Robotics IRC5 Programming (Hands-On)'],
+      ['Mechanical Design', 'Autodesk Certified User: Fusion 360 — Modelling', 'SolidWorks Simulation Associate — FEA (CSWA-Simulation)', 'Siemens NX Design Professional (Live Model Build)', 'PTC Creo Parametric Professional (Performance-Based)'],
+      ['Thermal & Energy', 'COMSOL Heat Transfer Module Training Certificate (Hands-On)', 'SolidWorks Flow Simulation Professional (CSWP-Flow) — Hands-On', 'ISHRAE Certified Professional — HVAC Design (Hands-On Design)', 'AEE Certified Energy Manager (CEM)'],
+      ['AI for Engineering', 'MathWorks Certified MATLAB Associate (Lab)', 'NVIDIA DLI Fundamentals of Deep Learning (Lab)', 'MathWorks Certified MATLAB Professional (Lab)', 'Altair Inspire Generative Design & Topology Optimization (Lab)'],
+      ['Simulation / CAE', 'Altair HyperMesh Certified Associate (Hands-On)', 'Siemens Simcenter STAR-CCM+ CFD Certificate (Hands-On)', 'SIMULIA Abaqus Associate Certification (Lab)', 'Altair OptiStruct / HyperWorks Professional Certification (Lab)'],
+    ],
+    mechRegular: [
+      ['Smart Manufacturing', 'Autodesk Certified User: Fusion 360', 'Siemens Solid Edge Certified Associate (MCQ + Modelling)', 'NPTEL Introduction to Industry 4.0 and Industrial IoT (Theory)', 'SME Certified Manufacturing Technologist (CMfgT, MCQ)'],
+      ['Mechatronics', 'NPTEL Mechatronics (Theory)', 'Siemens Mechatronic Systems Certification (SMSCP) Level 1', 'NPTEL Robotics (Theory)', 'Siemens Mechatronic Systems Certification (SMSCP) Level 2'],
+      ['Mechanical Design', 'NPTEL Engineering Graphics and Design (Theory)', 'NPTEL Design of Machine Elements (Theory)', 'SolidWorks Simulation Associate — FEA (CSWA-Simulation)', 'Autodesk Certified Professional: Inventor for Mechanical Design'],
+      ['Thermal & Energy', 'NPTEL Heat Transfer (Theory)', 'NPTEL Computational Fluid Dynamics (Theory)', 'NPTEL Refrigeration and Air Conditioning (Theory)', 'AEE Certified Energy Manager (CEM, MCQ)'],
+      ['AI for Engineering', 'MathWorks Certified MATLAB Associate (MCQ)', 'AWS Certified AI Practitioner (AIF-C01, MCQ)', 'NPTEL Machine Learning for Engineering and Science Applications (Theory)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)'],
+      ['Simulation / CAE', 'NPTEL Basics of Finite Element Analysis (Theory)', 'Ansys Fluent Associate (Theory)', 'Altair HyperMesh Certified Associate (MCQ + Workshop)', 'SolidWorks Simulation Professional (CSWP-Simulation)'],
+    ],
+    civilPbl: [
+      ['Structural', 'NPTEL Design of Reinforced Concrete Structures (Theory)', 'CSI SAP2000 Structural Analysis Certificate (Lab)', 'Trimble Tekla Structures Certified Modeler (Performance-Based)', 'MIDAS Civil / Gen Certified Engineer (Lab)'],
+      ['Infrastructure', 'Esri ArcGIS Pro Foundation Certification (GIS Lab)', 'Autodesk Certified Professional: Civil 3D for Infrastructure Design (Lab)', 'Autodesk InfraWorks Certificate (Lab)', 'PTV Vissim Traffic Simulation Certificate (Lab)'],
+      ['BIM / Digital', 'Autodesk Certified Professional: AutoCAD for Design and Drafting (Lab)', 'Autodesk Certified Professional: Revit for Mechanical Design (MEP, Lab)', 'Autodesk Construction Cloud — BIM Collaborate Certification (Lab)', 'RICS Certificate in Building Information Modelling (Project Management)'],
+      ['Geotechnical', 'NPTEL Soil Mechanics (Theory)', 'Seequent GeoStudio SLOPE/W Certificate (Lab)', 'Rocscience RS2 / Slide2 Certificate (Lab)', 'MIDAS GTS NX Certified Engineer (Lab)'],
+      ['Construction Mgmt', 'Google Project Management Professional Certificate', 'AXELOS PRINCE2 Foundation (MCQ)', 'AXELOS PRINCE2 Practitioner (MCQ)', 'PMI Construction Professional (PMI-CP)'],
+    ],
+    civilRegular: [
+      ['Structural', 'NPTEL Strength of Materials (Theory)', 'NPTEL Design of Steel Structures (Theory)', 'CSI SAP2000 Associate (MCQ + Theory)', 'Trimble Tekla Structures Certified Modeler (MCQ + Modelling)'],
+      ['Infrastructure', 'NPTEL Digital Land Surveying and Mapping (Theory)', 'NPTEL Hydraulic Engineering (Theory)', 'NPTEL Urban Transportation Systems Planning (Theory)', 'Autodesk Certified Professional: Civil 3D for Infrastructure Design (MCQ)'],
+      ['BIM / Digital', 'Graphisoft Archicad BIM User Certification (MCQ)', 'Autodesk Certified Professional: AutoCAD for Design and Drafting (MCQ)', 'RICS Certificate in Building Information Modelling (MCQ + Assignments)', 'Autodesk Certified Professional: Revit for Architectural Design (MCQ)'],
+      ['Geotechnical', 'NPTEL Soil Mechanics (Theory)', 'NPTEL Foundation Engineering (Theory)', 'NPTEL Ground Improvement (Theory)', 'Rocscience Slide2 / RS2 Associate (MCQ + Workshop)'],
+      ['Construction Mgmt', 'Google Project Management Professional Certificate (MCQ)', 'AXELOS PRINCE2 Foundation (MCQ)', 'NPTEL Project Planning and Control (Theory)', 'AXELOS PRINCE2 Practitioner (MCQ)'],
+    ],
+  };
+
+  // Alternate certifications for one domain of one set, as [L0, L1, L2, L3].
+  function alternatesFor(setKey, domainTitle) {
+    const row = (ALTERNATES[setKey] || []).find((item) => item[0] === domainTitle);
+    return row ? row.slice(1) : [];
+  }
+
   const branchInfo = [
     { id: 'cse', label: 'CSE', name: 'Computer Science & Engineering', pbl: 'csePbl', regular: 'cseRegular' },
     { id: 'csit', label: 'CS&IT', name: 'Computer Science & Information Technology', pbl: 'csePbl', regular: 'cseRegular' },
@@ -125,27 +204,33 @@
     const mode = modes.find((item) => item.label === selectedMode) || modes[0];
     const pathwaySet = SETS[mode.set] || [];
     status.innerHTML = `
-      <p class="text-sm text-slate-600">Showing <strong>${escapeHtml(mode.label)}</strong> certification ladders as listed in the <a class="font-semibold underline" href="${SOURCE_URL}" target="_blank" rel="noopener noreferrer">Y26 B.Tech portal</a>.</p>
+      <p class="text-sm text-slate-600">Showing <strong>${escapeHtml(mode.label)}</strong> certification ladders. At every level a student completes <strong>either one</strong> of the two certifications: the first is as listed in the <a class="font-semibold underline" href="${SOURCE_URL}" target="_blank" rel="noopener noreferrer">Y26 B.Tech portal</a>, the second is an added equivalent at the same level.</p>
       ${branch.sourceIssue ? '<p class="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-5 text-amber-950"><strong>Source mismatch:</strong> The Y26 portal labels this branch Biotechnology, but the certification section displays Mechanical Engineering pathways. Those displayed pathways are shown here to match the portal; please verify with the university before treating them as Biotechnology recommendations.</p>' : ''}
     `;
 
-    cardsRoot.innerHTML = pathwaySet.map(([specialization, ...certifications]) => `
+    cardsRoot.innerHTML = pathwaySet.map(([specialization, ...certifications]) => {
+      const alternates = alternatesFor(mode.set, specialization);
+      return `
       <article class="y25-path-card">
         <div class="mb-3 flex items-center justify-between gap-3">
           <h3 class="text-lg font-semibold text-slate-900">${escapeHtml(specialization)}</h3>
-          <span class="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-600">L0–L3</span>
+          <span class="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-600">L0–L3 · either one per level</span>
         </div>
         <ol class="space-y-2">
           ${certifications.map((certification, index) => {
             const level = LEVELS[index];
+            const alternate = alternates[index];
             return `<li class="y25-level-row level-${index}">
               <span class="y25-level-chip">${level.level}<small>${level.year}</small></span>
-              <span class="min-w-0 text-sm font-medium leading-5 text-slate-800">${escapeHtml(certification)}</span>
+              <span class="min-w-0 flex-1 text-sm font-medium leading-5 text-slate-800">
+                <span class="block">${escapeHtml(certification)}</span>
+                ${alternate ? `<span class="y25-or">or</span><span class="block">${escapeHtml(alternate)}</span>` : ''}
+              </span>
             </li>`;
           }).join('')}
         </ol>
-      </article>
-    `).join('');
+      </article>`;
+    }).join('');
   }
 
   const nativeBranches = {
@@ -165,81 +250,53 @@
     return SETS[`${group}${suffix}`] || [];
   }
 
-  function renderNativeBranchPathways() {
-    const branchId = typeof chState === 'undefined' ? 'cse' : chState.branchId;
-    const nativeBranch = nativeBranches[branchId];
-    const branch = BRANCHES.find((item) => item.id === branchId);
-    const chart = document.querySelector('#sec-certpath');
-    const grid = chart?.querySelector('#cjGrid');
-    if (!nativeBranch || !branch || !chart || !grid) return;
+  // Which Y26 pathway each native domain follows, by domain order.
+  const ASSIGNMENTS = {
+    cse: [1, 0, 3, 5, 2, 7, 4, 6],
+    ece: [0, 0, 1, 3, 2, 0, 3, 4],
+    eee: [1, 2, 3, 4, 0, 0, 3],
+    me: [1, 3, 0, 2, 5, 3],
+    civil: [2, 4, 2, 0, 2, 1],
+    biotech: [0, 1, 2, 3, 4, 5],
+  };
+  const LEVEL_KEYS = ['L0', 'L1', 'L2', 'L3'];
 
-    // Keep the existing visualizer, priority chips, prices, and table intact.
-    // Only replace the L0–L3 certification labels with the Y26 PBL names.
-    const assignments = {
-      cse: [1, 0, 3, 5, 2, 7, 4, 6],
-      ece: [0, 0, 1, 3, 2, 0, 3, 4],
-      eee: [1, 2, 3, 4, 0, 0, 3],
-      me: [1, 3, 0, 2, 5, 3],
-      civil: [2, 4, 2, 0, 2, 1],
-      biotech: [0, 1, 2, 3, 4, 5],
-    }[branchId] || [];
-    const pathways = SETS[`${nativeBranch.group}Pbl`] || [];
-    const certsForDomain = new Map();
-
-    branch.domains.forEach((domain, index) => {
-      const pathIndex = assignments[index];
-      const pathway = pathIndex === undefined ? null : pathways[pathIndex];
-      if (!pathway) return;
-      const certifications = pathway.slice(1);
-      ['L0', 'L1', 'L2', 'L3'].forEach((level, levelIndex) => {
-        domain[level] = certifications[levelIndex];
-      });
-      certsForDomain.set(domain.domain, domain);
-    });
-
-    grid.querySelectorAll('.cj-row').forEach((row, index) => {
-      const domain = branch.domains[index];
-      if (!domain) return;
-      row.querySelectorAll('.cj-card').forEach((card, levelIndex) => {
-        const certification = domain[`L${levelIndex}`];
-        if (!certification) return;
-        const name = card.querySelector('.cj-cert-name');
-        if (name) name.textContent = certification;
-        card.href = certLink(certification);
-        card.title = `Open ${certification}`;
+  // Put the Y26 PBL certification (L0–L3) and its either/or alternate
+  // (L0alt–L3alt) on every domain of every branch, so the journey cards,
+  // domain table, roadmap, path picker and master index all agree.
+  function applyPathwaysToBranches() {
+    if (typeof BRANCHES === 'undefined') return;
+    Object.entries(nativeBranches).forEach(([branchId, nativeBranch]) => {
+      const branch = BRANCHES.find((item) => item.id === branchId);
+      if (!branch) return;
+      const setKey = `${nativeBranch.group}Pbl`;
+      const pathways = SETS[setKey] || [];
+      const assignments = ASSIGNMENTS[branchId] || [];
+      branch.domains.forEach((domain, index) => {
+        const pathway = pathways[assignments[index]];
+        if (!pathway) return;
+        const alternates = alternatesFor(setKey, pathway[0]);
+        LEVEL_KEYS.forEach((level, levelIndex) => {
+          domain[level] = pathway[levelIndex + 1];
+          domain[`${level}alt`] = alternates[levelIndex] || '';
+        });
       });
     });
-
-    pages.querySelectorAll('#domBody .dom-row').forEach((row) => {
-      const domainName = row.querySelector('td:first-child .font-semibold')?.textContent?.trim();
-      const domain = certsForDomain.get(domainName);
-      if (!domain) return;
-      ['L0', 'L1', 'L2', 'L3'].forEach((level, index) => {
-        const line = row.querySelectorAll('.cert-line')[index];
-        if (!line) return;
-        const value = line.querySelector('.v');
-        if (value) {
-          value.title = domain[level];
-          value.innerHTML = certA(domain[level]);
-        }
-      });
-    });
-
-    pages.querySelectorAll('#domBody .expand-row').forEach((row) => {
-      const domainName = row.previousElementSibling?.querySelector('td:first-child .font-semibold')?.textContent?.trim();
-      const domain = certsForDomain.get(domainName);
-      if (!domain) return;
-      row.querySelectorAll('.lvl-badge').forEach((badge, index) => {
-        const value = badge.querySelector('.mt-1\\.5');
-        if (value) value.innerHTML = certA(domain[`L${index}`]);
-      });
-    });
-
-    const heading = chart.querySelector('h3');
-    if (heading) heading.textContent = 'Certification Journey: Foundation → Specialist';
   }
 
-  window.renderY26BranchPathways = renderNativeBranchPathways;
+  // The page draws its first view before this file loads, so redraw that
+  // view once the certifications above are in place.
+  function redrawOpenView() {
+    const hash = location.hash;
+    if (hash === '#certpath') {
+      if (typeof openCertPathPicker === 'function') openCertPathPicker(false);
+    } else if (hash === '#masterindex') {
+      if (typeof openMasterIndex === 'function') openMasterIndex(false);
+    } else if (typeof chState !== 'undefined' && chState.branchId && typeof openBranch === 'function') {
+      openBranch(chState.branchId, false);
+    }
+  }
+
 
   branchSelect.addEventListener('change', () => { selectedMode = ''; render(); });
   modeControls.addEventListener('click', (event) => {
@@ -250,5 +307,6 @@
   });
   section.querySelectorAll('[data-y25-source]').forEach((link) => { link.href = SOURCE_URL; });
   render();
-  renderNativeBranchPathways();
+  applyPathwaysToBranches();
+  redrawOpenView();
 })();

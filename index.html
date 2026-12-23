@@ -923,6 +923,21 @@
   .level-1 .y25-level-chip{background:#047857}
   .level-2 .y25-level-chip{background:#B45309}
   .level-3 .y25-level-chip{background:#9F1239}
+  /* Either/or — two equivalent certifications at one level */
+  .y25-or,.cert-or,.cj-or{display:inline-block;padding:.02rem .42rem;border-radius:999px;background:#0F172A;color:#FFFFFF;font-size:.55rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1.5}
+  .y25-or{margin:.2rem 0}
+  .cert-or{margin:0 .35rem;vertical-align:middle}
+  .cert-or.block-or{display:table;margin:.25rem 0}
+  .cj-or{align-self:flex-start;margin:5px 0 1px}
+  .cj-card.cj-either:hover{transform:none}
+  .cj-card.cj-either::after{content:none}
+  .cj-opt{display:block;text-decoration:none;color:inherit;border-radius:6px;padding:2px 4px;margin:0 -4px;transition:background .15s ease}
+  .cj-opt:hover{background:rgba(255,255,255,.8)}
+  .cj-opt .cj-cert-name{margin-top:3px}
+  .cj-opt .cj-cert-foot{margin-top:3px;padding-top:0;justify-content:flex-start}
+  .cert-line .vs{display:flex;flex-direction:column;min-width:0;flex:1}
+  .cert-line .vs .v.alt{font-weight:500}
+  .cert-line .vs .v.alt em{font-style:normal;font-weight:800;font-size:.58rem;letter-spacing:.06em;text-transform:uppercase;color:#64748B;margin-right:.25rem}
 </style>
 </head>
 
@@ -1025,7 +1040,7 @@
       <div>
         <div class="eyebrow"><span class="dot"></span> Y26 Curriculum · Source pathways</div>
         <h2 class="display text-3xl text-ink-900 mt-2">Certification pathways by branch</h2>
-        <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-600">Branch-wise L0–L3 recommendations transcribed from the Y26 B.Tech programme site. Delivery modes follow the source portal.</p>
+        <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-600">Branch-wise L0–L3 recommendations transcribed from the Y26 B.Tech programme site, each paired with an equivalent alternate — a student completes either one at every level. Delivery modes follow the source portal.</p>
       </div>
       <a data-y25-source href="https://y26btech.klef.in/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost shrink-0">Open Y26 source ↗</a>
     </div>
@@ -1578,6 +1593,19 @@ function certA(name, color){
   return `<a href="${url}" target="_blank" rel="noopener" class="cert-link" ${c} title="Open: ${name.replace(/"/g,'&quot;')}">${name}</a>`;
 }
 
+/* ─── EITHER / OR ───
+   Every level offers two equivalent certifications: d.L0 or d.L0alt, d.L1 or
+   d.L1alt, and so on. A student completes either one. The alternates are
+   filled in by certification-pathways.js. */
+const CERT_LEVELS = ['L0','L1','L2','L3'];
+function certAlt(d, lvl){ return (d && d[lvl+'alt']) || ''; }
+function certLevelNames(d){ return CERT_LEVELS.flatMap(l=>[d[l], certAlt(d,l)]).filter(Boolean); }
+function certEither(d, lvl, color, stacked){
+  const alt = certAlt(d, lvl);
+  if(!alt) return certA(d[lvl], color);
+  return `${certA(d[lvl], color)}<span class="cert-or${stacked?' block-or':''}">or</span>${certA(alt, color)}`;
+}
+
 /* Resolve job roles for a domain (from matrix or generic mapping) */
 function rolesForDomain(b, d){
   const roles = [];
@@ -1598,7 +1626,8 @@ function rolesForDomain(b, d){
   return [...new Set(roles)];
 }
 
-/* ─── COMMON MANDATORY CERTIFICATION PATH · WIPRO TALENT NXT + TOOL-BASED ROUTE ─── */
+/* ─── COMMON MANDATORY CERTIFICATION PATH · WIPRO TALENT NXT (+ OPTIONAL TOOL-BASED CERTIFICATION) ───
+   Only the Wipro Talent NXT track is mandatory. Tool-based certifications are a student's choice. */
 /* Applies to CSE, CS&IT, AI&DS, ECE, EEE and IoT. Not applicable to Civil, Mechanical, Biotechnology.
    (CS&IT and AI&DS follow the CSE page; IoT follows the ECE page.) */
 const MANDATORY_APPLIES = ['cse','ece','eee'];
@@ -1610,13 +1639,13 @@ const MANDATORY_PATHS = [
       { when:'Step 1 · All students',          cert:'Wipro Talent NXT Fullstack JAVA Mandatory Track',   price:'Mandatory',    nolink:true },
       { when:'Step 2 · Selected top students', cert:'Wipro Talent NXT FullStack Advanced Certification', price:'By selection', nolink:true },
     ] },
-  { tag:'Alternate Route · Choose One',
-    title:'Tool-Based Certification (Choose One)',
-    desc:'For students who are not selected for, or do not meet expectations in, the Wipro Talent NXT FullStack Advanced Certification. Complete any one certification from this list.',
+  { tag:'Optional · Student Choice', optional:true,
+    title:'Tool-Based Certification (Optional)',
+    desc:'Not mandatory. Any student who wishes to may take one of these tool-based certifications in addition to the chosen L0→L3 track. Students who do not opt for one are not penalised.',
     rows:[
-      { when:'Choice A · Y3', cert:'Workday Financial Management',        price:'₹41.8K' },
-      { when:'Choice B · Y3', cert:'ServiceNow CSA',                      price:'₹25.1K' },
-      { when:'Choice C · Y3', cert:'Salesforce Administrator (ADM-201)',  price:'₹16.7K', link:'https://trailhead.salesforce.com/en/credentials/administrator' },
+      { when:'Option A · Y3', cert:'Workday Financial Management',        price:'₹41.8K' },
+      { when:'Option B · Y3', cert:'ServiceNow CSA',                      price:'₹25.1K' },
+      { when:'Option C · Y3', cert:'Salesforce Administrator (ADM-201)',  price:'₹16.7K', link:'https://trailhead.salesforce.com/en/credentials/administrator' },
     ] },
 ];
 
@@ -1646,21 +1675,21 @@ function mandatoryPathHTML(b){
         <div id="mandatoryPath" class="mb-6">
           <div class="flex items-baseline justify-between flex-wrap gap-2 mb-3">
             <h4 class="display text-lg text-ink-900">Common Mandatory Certification Path</h4>
-            <p class="text-xs text-ink-500">Compulsory for <strong class="text-ink-800">all ${b.domains.length} ${b.short} specialisations</strong> · completed alongside the chosen L0→L3 track below.</p>
+            <p class="text-xs text-ink-500">Wipro Talent NXT track is compulsory for <strong class="text-ink-800">all ${b.domains.length} ${b.short} specialisations</strong> · completed alongside the chosen L0→L3 track below. Tool-based certification is optional.</p>
           </div>
           <div class="rounded-xl px-4 py-3 mb-4" style="background:#FBF7E6;border:1px solid #EADFB4">
             <div class="text-[10.5px] font-bold uppercase tracking-[.16em] text-gold-600 mb-1.5">Rules</div>
             <ol class="list-decimal pl-5 space-y-1 text-[13px] leading-5 text-ink-700">
               <li><strong class="text-ink-900">Mandatory for all:</strong> every student completes the <strong>Wipro Talent NXT Fullstack JAVA Mandatory Track</strong>.</li>
               <li><strong class="text-ink-900">Top students:</strong> selected top performers from the mandatory track go on to the <strong>Wipro Talent NXT FullStack Advanced Certification</strong> (Full Stack specialisation).</li>
-              <li><strong class="text-ink-900">Others:</strong> students who are not selected for, or do not meet expectations in, the Advanced Certification complete <strong>any one tool-based certification</strong> from the list.</li>
+              <li><strong class="text-ink-900">Tool-based certification — optional:</strong> Workday, ServiceNow or Salesforce is <strong>not mandatory</strong>. Any student may choose to take one; no student is required to.</li>
               <li>${scope}</li>
             </ol>
           </div>
           <div class="grid gap-4 md:grid-cols-2">
             ${MANDATORY_PATHS.map(m=>`
-            <div class="rounded-xl bg-white p-5 flex flex-col" style="border:1px solid #EEF0F3;border-top:3px solid #B5871C">
-              <div class="text-[10.5px] font-bold uppercase tracking-[.16em] text-gold-500">${m.tag}</div>
+            <div class="rounded-xl bg-white p-5 flex flex-col" style="border:1px solid #EEF0F3;border-top:3px ${m.optional?'dashed #94A3B8':'solid #B5871C'}">
+              <div class="text-[10.5px] font-bold uppercase tracking-[.16em] ${m.optional?'text-ink-500':'text-gold-500'}">${m.tag}</div>
               <div class="display text-[17px] text-ink-900 mt-1.5">${m.title}</div>
               <p class="text-[13px] leading-5 text-ink-600 mt-2 mb-4">${m.desc}</p>
               <div class="mt-auto space-y-2">${m.rows.map(rowHTML).join('')}</div>
@@ -1693,10 +1722,10 @@ function certAnimSection(b){
   function rowHTML(d, idx){
     const ic = getIconKey(d.domain, b.id);
     const levels = [
-      { k:'L0', cls:'lv0', cert:d.L0, color:'#1D4ED8' },
-      { k:'L1', cls:'lv1', cert:d.L1, color:'#047857' },
-      { k:'L2', cls:'lv2', cert:d.L2, color:'#B45309' },
-      { k:'L3', cls:'lv3', cert:d.L3, color:'#9F1239' },
+      { k:'L0', cls:'lv0', cert:d.L0, alt:certAlt(d,'L0'), color:'#1D4ED8' },
+      { k:'L1', cls:'lv1', cert:d.L1, alt:certAlt(d,'L1'), color:'#047857' },
+      { k:'L2', cls:'lv2', cert:d.L2, alt:certAlt(d,'L2'), color:'#B45309' },
+      { k:'L3', cls:'lv3', cert:d.L3, alt:certAlt(d,'L3'), color:'#9F1239' },
     ];
     const totalDomainInr = levels.reduce((s,l)=>{
       const p = certPrice(l.cert); return s + (p?.inr || 0);
@@ -1709,7 +1738,7 @@ function certAnimSection(b){
         <div class="cj-domain-stats">
           <span class="ctc">₹${d.topCTC}L</span>
           <span>${fmt(d.openings)} open</span>
-          <span title="Total path cost">~₹${Math.round(totalDomainInr/1000)}K total</span>
+          <span title="Total path cost, taking the first option at each level">~₹${Math.round(totalDomainInr/1000)}K total</span>
         </div>
         ${d.openings30 ? `
         <div class="cj-domain-proj" title="Projected India openings for each graduating batch, 2026 through 2030">
@@ -1725,19 +1754,27 @@ function certAnimSection(b){
       </div>
       <div class="cj-flow">
         ${levels.map((lv,i)=>{
-          const p = certPrice(lv.cert);
-          const inrLabel = !p ? '?' : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
-          const isFree = p && p.inr===0;
+          // One clickable option (name + price) inside a level card
+          const optHTML = cert => {
+            const p = certPrice(cert);
+            const inrLabel = !p ? '?' : (p.inr===0 ? 'FREE' : '₹'+(p.inr>=1000?Math.round(p.inr/1000)+'K':p.inr));
+            const isFree = p && p.inr===0;
+            return `
+              <a href="${certLink(cert)}" target="_blank" rel="noopener" class="cj-opt"
+                 title="Open ${cert.replace(/"/g,'&quot;')} — ${p?'~$'+p.usd+' / ₹'+(p.inr||'free'):'official site'}">
+                <div class="cj-cert-name">${cert}</div>
+                <div class="cj-cert-foot">
+                  <span class="cj-cert-price ${isFree?'free':''}">${inrLabel}</span>
+                  ${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}
+                </div>
+              </a>`;
+          };
           return `
-            <a href="${certLink(lv.cert)}" target="_blank" rel="noopener"
-               class="cj-card ${lv.cls}" title="Open ${lv.cert.replace(/"/g,'&quot;')} — ${p?'~$'+p.usd+' / ₹'+(p.inr||'free'):'official site'}">
-              <span class="cj-level-badge">${lv.k}</span>
-              <div class="cj-cert-name">${lv.cert}</div>
-              <div class="cj-cert-foot">
-                <span class="cj-cert-price ${isFree?'free':''}">${inrLabel}</span>
-                ${p?.usd?`<span style="font-size:.6rem;color:#9CA3AF;font-weight:600">$${p.usd}</span>`:''}
-              </div>
-            </a>
+            <div class="cj-card cj-either ${lv.cls}">
+              <span class="cj-level-badge">${lv.k}${lv.alt?' · either one':''}</span>
+              ${optHTML(lv.cert)}
+              ${lv.alt?`<span class="cj-or">or</span>${optHTML(lv.alt)}`:''}
+            </div>
             ${i<3?`<span class="cj-arrow">→</span>`:''}
           `;
         }).join('')}
@@ -1756,7 +1793,7 @@ function certAnimSection(b){
           <div>
             <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Career Pathway Visualizer · All ${b.domains.length} Domains · L0 → L3</div>
             <h3 class="display text-xl text-ink-900 mt-1.5">Certification Journey: Foundation → Specialist</h3>
-            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with full L0→L3 path. Click any cert to open the official certification page · <strong>price displayed in INR / USD</strong>.</p>
+            <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with full L0→L3 path. Each level lists two certifications — <strong>complete either one</strong>. Click any cert to open the official certification page · <strong>price displayed in INR / USD</strong>.</p>
           </div>
           <div class="flex flex-col items-end gap-2">
             <div class="text-[11px] font-semibold text-ink-500 uppercase tracking-wider">Drive Package Filter</div>
@@ -3133,7 +3170,7 @@ function yearRoadmapHTML(b){
       yr:1, level:'L0', label:'Year 1 — Foundation',
       color:'#1D4ED8', bg:'linear-gradient(135deg,#EFF6FF,#DBEAFE)', border:'#BFDBFE', yac:'rgba(29,78,216,.12)',
       tagline:'Build fundamentals, earn first certifications, explore domains.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L0})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L0, a:certAlt(d,'L0')})),
       activities:['Domain orientation seminars','Core tool installation & lab setup','Internal Hackathon (KLEF HackFest)','MERN / domain tech familiarization','Competitive Programming (LeetCode Easy 50)','GitHub student pack activation'],
       internship: null,
       skills:['Programming fundamentals','Git & GitHub','Problem-solving basics','Domain tool exposure','Technical communication'],
@@ -3147,7 +3184,7 @@ function yearRoadmapHTML(b){
       yr:2, level:'L1', label:'Year 2 — Associate',
       color:'#047857', bg:'linear-gradient(135deg,#ECFDF5,#D1FAE5)', border:'#A7F3D0', yac:'rgba(4,120,87,.12)',
       tagline:'Earn associate certifications, build first portfolio projects, first internship.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L1})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L1, a:certAlt(d,'L1')})),
       activities:['Domain capstone project (starter)','Open-source contribution (1 merged PR)','Resume v1.0 + LinkedIn + GitHub portfolio','Technical blog / LinkedIn article writing','External Hackathon participation','Industry guest lecture series'],
       internship:{
         label:'Summer Internship (Mandatory)',
@@ -3167,7 +3204,7 @@ function yearRoadmapHTML(b){
       yr:3, level:'L2', label:'Year 3 — Professional',
       color:'#B45309', bg:'linear-gradient(135deg,#FFFBEB,#FDE68A44)', border:'#FDE68A', yac:'rgba(180,83,9,.1)',
       tagline:'Professional certifications, 6-month internship, core campus drives.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L2})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L2, a:certAlt(d,'L2')})),
       activities:['Major industry-grade capstone project','System design study (HLD/LLD)','LeetCode Medium × 150 + Mock Interviews','Resume v2.0 + portfolio site (GitHub Pages)','Core campus drive preparation','Technical article / research paper'],
       internship:{
         label:'6-Month Internship / Co-op (Strongly Recommended)',
@@ -3187,7 +3224,7 @@ function yearRoadmapHTML(b){
       yr:4, level:'L3', label:'Year 4 — Specialist & Placement',
       color:'#9F1239', bg:'linear-gradient(135deg,#FEF2F4,#FCE4E8)', border:'#FECDD3', yac:'rgba(159,18,57,.1)',
       tagline:'Specialist certifications, final year project, premium placement drives.',
-      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L3})),
+      certs: sd.map(d=>({d:d.domain.split('/')[0].trim(), c:d.L3, a:certAlt(d,'L3')})),
       activities:['Final year capstone / thesis (industry partner)','Mock interviews × 20 + HR rounds','Off-campus applications: GCCs, product firms, startups','LeetCode Hard + System Design (Grokking)','Salary negotiation workshop','Alumni mentorship sessions'],
       internship:{
         label:'Pre-Placement Offer (PPO) Conversion',
@@ -3236,12 +3273,12 @@ function yearRoadmapHTML(b){
         <div class="text-[12.5px] text-ink-600 mb-3 leading-snug">${yr.tagline}</div>
 
         <!-- Certifications -->
-        <div class="year-section-head" style="color:${yr.color}">● ${yr.level} Certifications</div>
+        <div class="year-section-head" style="color:${yr.color}">● ${yr.level} Certifications · either one per domain</div>
         <div class="mb-3">
           ${yr.certs.map(c=>`
             <div class="year-cert-item">
               <span class="year-cert-dot" style="background:${yr.color}88"></span>
-              <span><strong>${c.d}</strong> · ${certA(c.c)}</span>
+              <span><strong>${c.d}</strong> · ${certA(c.c)}${c.a?`<span class="cert-or">or</span>${certA(c.a)}`:''}</span>
             </div>
           `).join('')}
         </div>
@@ -3416,7 +3453,6 @@ function openBranch(id, scroll=false){
   pages.innerHTML = chapterHTML(b);
   pages.classList.remove('fade-in'); void pages.offsetWidth; pages.classList.add('fade-in');
   bindChapter(b);
-  if(typeof window.renderY26BranchPathways === 'function') window.renderY26BranchPathways();
   initGradYears(pages);
   history.replaceState(null,'', `#chapter-${id}`);
   if(scroll) document.getElementById('workbook').scrollIntoView({behavior:'smooth',block:'start'});
@@ -3770,7 +3806,7 @@ function pathStep4HTML(){
               <div class="text-[10px] text-ink-500 mt-0.5">Year ${i+1} target</div>
             </div>
           </div>
-          <div class="text-[12.5px] font-bold text-ink-900 leading-snug mb-3" title="${lv.cert}">${certA(lv.cert, lv.color)}</div>
+          <div class="text-[12.5px] font-bold text-ink-900 leading-snug mb-3">${certEither(d, lv.k, lv.color, true)}</div>
           <div class="text-[10px] font-bold uppercase tracking-wider text-ink-500 mb-1.5">Companies hiring at this level</div>
           <div class="flex flex-wrap gap-1">
             ${compsForLv.map(c=>`<span class="chip chip-comp" style="font-size:.62rem;padding:.12rem .42rem"><span class="b" style="background:${bulletColor(c)};width:14px;height:14px">${c[0]}</span>${c}</span>`).join('')}
@@ -4024,7 +4060,7 @@ function miRowsHTML(){
     if(q){
       domains = domains.filter(d=>{
         return d.domain.toLowerCase().includes(q) ||
-          [d.L0,d.L1,d.L2,d.L3].some(c=>c.toLowerCase().includes(q)) ||
+          certLevelNames(d).some(c=>c.toLowerCase().includes(q)) ||
           d.companies.some(c=>c.toLowerCase().includes(q)) ||
           rolesForDomain(b,d).some(r=>r.toLowerCase().includes(q));
       });
@@ -4062,10 +4098,10 @@ function miRowsHTML(){
             </div>
           </div>
         </td>
-        <td><div class="mi-cert-cell l0"><span class="lvl-tag">L0</span><br>${certA(d.L0)}</div></td>
-        <td><div class="mi-cert-cell l1"><span class="lvl-tag">L1</span><br>${certA(d.L1)}</div></td>
-        <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certA(d.L2)}</div></td>
-        <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certA(d.L3)}</div></td>
+        <td><div class="mi-cert-cell l0"><span class="lvl-tag">L0</span><br>${certEither(d,'L0',null,true)}</div></td>
+        <td><div class="mi-cert-cell l1"><span class="lvl-tag">L1</span><br>${certEither(d,'L1',null,true)}</div></td>
+        <td><div class="mi-cert-cell l2"><span class="lvl-tag">L2</span><br>${certEither(d,'L2',null,true)}</div></td>
+        <td><div class="mi-cert-cell l3"><span class="lvl-tag">L3</span><br>${certEither(d,'L3',null,true)}</div></td>
         <td>
           <div class="ctc-pill" style="font-size:.72rem;padding:.18rem .45rem">₹${d.topCTC}L</div>
           <div style="font-size:.62rem;color:#9CA3AF;margin-top:3px">top CTC</div>
@@ -4329,7 +4365,7 @@ function domainRowsHTML(b, state){
     const q = state.filter.toLowerCase();
     rows = rows.filter(d=>{
       return d.domain.toLowerCase().includes(q) ||
-        [d.L0,d.L1,d.L2,d.L3].some(c=>c.toLowerCase().includes(q)) ||
+        certLevelNames(d).some(c=>c.toLowerCase().includes(q)) ||
         d.tools.some(t=>t.toLowerCase().includes(q)) ||
         d.companies.some(c=>c.toLowerCase().includes(q));
     });
@@ -4367,10 +4403,10 @@ function domainRowsHTML(b, state){
         </td>
         <td>
           <div class="cell cert-stack" onclick="event.stopPropagation()">
-            <div class="cert-line lv0"><span class="k">L0</span><span class="v" title="${d.L0}">${certA(d.L0)}</span></div>
-            <div class="cert-line lv1"><span class="k">L1</span><span class="v" title="${d.L1}">${certA(d.L1)}</span></div>
-            <div class="cert-line lv2"><span class="k">L2</span><span class="v" title="${d.L2}">${certA(d.L2)}</span></div>
-            <div class="cert-line lv3"><span class="k">L3</span><span class="v" title="${d.L3}">${certA(d.L3)}</span></div>
+            <div class="cert-line lv0"><span class="k">L0</span><span class="vs"><span class="v" title="${d.L0}">${certA(d.L0)}</span>${certAlt(d,'L0')?`<span class="v alt" title="${certAlt(d,'L0')}"><em>or</em>${certA(certAlt(d,'L0'))}</span>`:''}</span></div>
+            <div class="cert-line lv1"><span class="k">L1</span><span class="vs"><span class="v" title="${d.L1}">${certA(d.L1)}</span>${certAlt(d,'L1')?`<span class="v alt" title="${certAlt(d,'L1')}"><em>or</em>${certA(certAlt(d,'L1'))}</span>`:''}</span></div>
+            <div class="cert-line lv2"><span class="k">L2</span><span class="vs"><span class="v" title="${d.L2}">${certA(d.L2)}</span>${certAlt(d,'L2')?`<span class="v alt" title="${certAlt(d,'L2')}"><em>or</em>${certA(certAlt(d,'L2'))}</span>`:''}</span></div>
+            <div class="cert-line lv3"><span class="k">L3</span><span class="vs"><span class="v" title="${d.L3}">${certA(d.L3)}</span>${certAlt(d,'L3')?`<span class="v alt" title="${certAlt(d,'L3')}"><em>or</em>${certA(certAlt(d,'L3'))}</span>`:''}</span></div>
           </div>
         </td>
         <td>
@@ -4455,20 +4491,20 @@ function domainDetailHTML(d, b){
       </div>
 
       <div>
-        <div class="eyebrow"><span class="dot"></span> Certification Sequence — full vendor names</div>
+        <div class="eyebrow"><span class="dot"></span> Certification Sequence — full vendor names · either one per level</div>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-2 mt-2">
           ${[
-            {k:'L0',label:'Foundation',v:d.L0,cls:'lv0'},
-            {k:'L1',label:'Associate',v:d.L1,cls:'lv1'},
-            {k:'L2',label:'Professional',v:d.L2,cls:'lv2'},
-            {k:'L3',label:'Specialist',v:d.L3,cls:'lv3'},
+            {k:'L0',label:'Foundation',cls:'lv0'},
+            {k:'L1',label:'Associate',cls:'lv1'},
+            {k:'L2',label:'Professional',cls:'lv2'},
+            {k:'L3',label:'Specialist',cls:'lv3'},
           ].map(l=>`
             <div class="lvl-badge ${l.cls} block !p-3" onclick="event.stopPropagation()">
               <div class="flex items-center gap-2">
                 <span class="k">${l.k}</span>
                 <span class="text-[10.5px] font-bold text-ink-700 uppercase tracking-wider">${l.label}</span>
               </div>
-              <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certA(l.v)}</div>
+              <div class="mt-1.5 text-[13px] font-semibold text-ink-900 leading-snug">${certEither(d, l.k, null, true)}</div>
             </div>
           `).join('')}
         </div>
