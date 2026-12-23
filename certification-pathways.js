@@ -76,6 +76,25 @@
       ['Geotechnical', 'NPTEL Geotechnical Engineering (Theory)', 'Seequent GeoStudio Associate (MCQ + Workshop)', 'Seequent GeoStudio Associate (MCQ + Workshop)', 'Seequent GeoStudio Associate (MCQ + Workshop)'],
       ['Construction Mgmt', 'Microsoft Project Specialist (MCQ)', 'PMI Certified Associate in Project Management (CAPM, MCQ)', 'Oracle Primavera P6 Associate (MCQ)', 'PMI Certified Associate in Project Management (CAPM, MCQ)'],
     ],
+    // Biotechnology: the Y26 portal shows Mechanical pathways under this
+    // branch, so these two sets are NOT from the portal. They are
+    // biotechnology-specific ladders for the department to verify.
+    biotechPbl: [
+      ['Bioinformatics & AI Biology', 'IBM Bioinformatics Foundations', 'IBM Bioinformatics Professional', 'NVIDIA BioNeMo Developer', 'AI for Drug Discovery Specialist'],
+      ['Genomics, NGS & CRISPR', 'Illumina NGS Foundations', 'Illumina Genomics Certification', 'CRISPR Gene Editing Specialist (CRISPR Therapeutics)', 'Thermo Fisher Gene Therapy Vector Pro'],
+      ['Synthetic Biology', 'Ginkgo Bioworks Foundations', 'Ginkgo Bioworks Synthetic Biology', 'Twist Bioscience DNA Design Pro', 'Biofoundry Operations Specialist'],
+      ['Bioprocessing & Biopharma Mfg', 'Cytiva Bioprocess Foundations', 'Cytiva Bioprocess Engineering', 'Cytiva Downstream Purification', 'Merck Biotech Manufacturing (GMP)'],
+      ['Protein Engineering', 'Thermo Fisher Foundations', 'Thermo Fisher Protein Engineering', 'Bio-Rad Antibody Engineering', 'Cryo-EM Data Analyst (Industry)'],
+      ['Clinical Research / Reg Affairs', 'ICH-GCP Foundations', 'IQVIA Clinical Research Associate', 'IQVIA Clinical Research Professional', 'RAPS RAC (Regulatory Affairs)'],
+    ],
+    biotechRegular: [
+      ['Bioinformatics & AI Biology', 'IBM Bioinformatics Foundations (MCQ)', 'LSSSDC Bioinformatics Associate / Analyst (NSQF, MCQ)', 'QIAGEN CLC Genomics Workbench Certification (MCQ)', 'IBM Bioinformatics Professional (MCQ)'],
+      ['Genomics, NGS & CRISPR', 'Illumina NGS Foundations (Online, MCQ)', 'Thermo Fisher Ion Torrent NGS Fundamentals (MCQ)', 'IDT CRISPR Genome Editing Training Certificate (MCQ)', 'Illumina Genomics Certification (MCQ)'],
+      ['Synthetic Biology', 'Ginkgo Bioworks Foundations (MCQ)', 'Benchling Molecular Biology Suite Certification (MCQ)', 'Twist Bioscience DNA Design Pro (MCQ)', 'Ginkgo Bioworks Synthetic Biology (MCQ)'],
+      ['Bioprocessing & Biopharma Mfg', 'Cytiva Bioprocess Foundations (MCQ)', 'LSSSDC Production / Manufacturing Biologist (NSQF, MCQ)', 'Cytiva Downstream Purification (MCQ)', 'Cytiva Bioprocess Engineering (MCQ)'],
+      ['Protein Engineering', 'Thermo Fisher Foundations (MCQ)', 'Bio-Rad Protein Electrophoresis & Western Blotting Certificate (MCQ)', 'Bio-Rad Antibody Engineering (MCQ)', 'Thermo Fisher Protein Engineering (MCQ)'],
+      ['Clinical Research / Reg Affairs', 'ICH-GCP Foundations (MCQ)', 'LSSSDC Clinical Research Associate (NSQF, MCQ)', 'IQVIA Clinical Research Associate (MCQ)', 'RAPS RAC (Regulatory Affairs, MCQ)'],
+    ],
   };
 
   // Second option at every level. A student completes EITHER the SETS
@@ -88,7 +107,7 @@
       ['GenAI', 'Google Cloud Generative AI Leader', 'NVIDIA-Certified Associate: Generative AI LLMs (NCA-GENL)', 'Databricks Certified Generative AI Engineer Associate', 'NVIDIA-Certified Professional: Agentic AI (NCP-AAI)'],
       ['Cyber Security', 'ISC2 Certified in Cybersecurity (CC)', 'INE Security Junior Penetration Tester (eJPT)', 'Hack The Box Certified Penetration Testing Specialist (HTB CPTS)', 'GIAC Penetration Tester (GPEN)'],
       ['Cloud', 'Microsoft Azure Fundamentals (AZ-900)', 'Microsoft Azure Administrator Associate (AZ-104)', 'CKA — Certified Kubernetes Administrator', 'Google Cloud Professional Cloud DevOps Engineer'],
-      ['Full Stack', 'Meta Front-End Developer Professional Certificate', 'OpenJS Node.js Application Developer (JSNAD)', 'AWS Certified Developer – Associate (DVA-C02)', 'Google Cloud Professional Cloud Developer'],
+      ['Full Stack', 'GitLab Certified Git Associate', 'OpenJS Node.js Application Developer (JSNAD)', 'AWS Certified Developer – Associate (DVA-C02)', 'Google Cloud Professional Cloud Developer'],
       ['Data Science', 'Microsoft Power BI Data Analyst Associate (PL-300)', 'Snowflake SnowPro Core Certification', 'AWS Certified Data Engineer – Associate (DEA-C01)', 'Google Cloud Professional Data Engineer'],
       ['Networking', 'CompTIA Network+ (N10-009)', 'Cisco CCNA (200-301)', 'Juniper JNCIS-ENT (Enterprise Routing & Switching)', 'Cisco CCNP Enterprise (ENCOR 350-401)'],
       ['Programming/DSA', 'Oracle Certified Foundations Associate: Java (1Z0-811)', 'C++ Institute CPA — C++ Certified Associate Programmer', 'C++ Institute CPP — C++ Certified Professional Programmer', 'Oracle Certified Professional: Java SE 21 Developer (1Z0-830)'],
@@ -101,22 +120,22 @@
       ['Full Stack', 'GitHub Foundations Certification', 'OpenJS Node.js Application Developer (JSNAD)', 'OpenJS Node.js Services Developer (JSNSD)', 'Red Hat Certified Cloud-Native Developer (EX378)'],
       ['Data Science', 'Tableau Desktop Specialist', 'AWS Certified Data Engineer – Associate (DEA-C01)', 'Snowflake SnowPro Core Certification', 'Databricks Certified Data Engineer Professional'],
       ['Networking', 'Juniper JNCIA-Junos', 'CompTIA Network+ (N10-009)', 'Juniper JNCIS-ENT (Enterprise Routing & Switching)', 'Cisco CCNP Enterprise (ENCOR 350-401)'],
-      ['Programming/DSA', 'HackerRank Problem Solving (Basic) Certificate', 'Python Institute PCAP — Associate', 'Python Institute PCPP1 — Professional', 'Oracle Certified Professional: Java SE 21 Developer (1Z0-830)'],
+      ['Programming/DSA', 'Oracle Certified Foundations Associate: Java (1Z0-811)', 'Python Institute PCAP — Associate', 'Python Institute PCPP1 — Professional', 'Oracle Certified Professional: Java SE 21 Developer (1Z0-830)'],
     ],
     electronicsPbl: [
       ['VLSI', 'Intel FPGA Quartus Prime Design Foundation (Lab)', 'Synopsys Custom Compiler Certified Designer (Analog Lab)', 'Cadence Genus Synthesis Solution Certified Engineer (Lab)', 'Synopsys IC Compiler II Certified Implementation Engineer (Lab)'],
-      ['Embedded / IoT', 'Cisco Networking Academy: Introduction to IoT (Lab)', 'NXP MCUXpresso Embedded Developer (Lab)', 'Linux Foundation Embedded Linux Development (LFD450, Lab)', 'Linux Foundation Yocto Project Embedded Linux (LFD460, Lab)'],
-      ['Edge AI', 'Intel Edge AI Certification — OpenVINO Toolkit (Lab)', 'HarvardX Tiny Machine Learning (TinyML) Professional Certificate (Lab)', 'NVIDIA DLI Building Video AI Applications at the Edge on Jetson (Lab)', 'NVIDIA-Certified Associate: AI Infrastructure and Operations (NCA-AIIO)'],
+      ['Embedded / IoT', 'ESSCI IoT Hardware Analyst (NSQF, Lab)', 'NXP MCUXpresso Embedded Developer (Lab)', 'ESSCI Embedded Software Engineer (NSQF, Lab)', 'ESSCI Embedded Full Stack IoT Analyst (NSQF, Lab)'],
+      ['Edge AI', 'Intel Edge AI Certification — OpenVINO Toolkit (Lab)', 'STMicroelectronics STM32Cube.AI Edge AI Developer (Lab)', 'NVIDIA DLI Building Video AI Applications at the Edge on Jetson (Lab)', 'NVIDIA-Certified Associate: AI Infrastructure and Operations (NCA-AIIO)'],
       ['Comms / RF', 'MathWorks Certified MATLAB Associate (Hands-On)', 'Juniper JNCIA-Junos (MCQ)', 'Ansys HFSS Associate Certification (Lab)', 'Rohde & Schwarz Technology Academy — RF & Microwave Measurement (Lab)'],
       ['Robotics', 'Universal Robots e-Series Core Track (Lab)', 'The Construct ROS 2 Developer Certificate (Lab)', 'NVIDIA DLI Isaac Sim Robotics Fundamentals (Lab)', 'FANUC HandlingTool Operation & Programming (Lab)'],
       ['Software / AI', 'C++ Institute CPE — C++ Certified Entry-Level Programmer (Lab)', 'C++ Institute CPA — C++ Certified Associate Programmer (Lab)', 'NVIDIA DLI Fundamentals of Deep Learning (Lab)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, Mixed)'],
     ],
     electronicsRegular: [
-      ['VLSI', 'NPTEL Digital Circuits (Theory)', 'NPTEL Hardware Modeling using Verilog (Theory)', 'NPTEL CMOS Digital VLSI Design (Theory)', 'NPTEL VLSI Physical Design (Theory)'],
-      ['Embedded / IoT', 'NPTEL Introduction to Internet of Things (Theory)', 'NPTEL Embedded System Design with ARM (Theory)', 'NPTEL Introduction to Industry 4.0 and Industrial IoT (Theory)', 'AWS Certified Developer – Associate (DVA-C02, MCQ)'],
-      ['Edge AI', 'AWS Certified AI Practitioner (AIF-C01, MCQ)', 'Databricks Certified Machine Learning Associate (MCQ)', 'NPTEL Deep Learning for Computer Vision (Theory)', 'Databricks Certified Machine Learning Professional (MCQ)'],
+      ['VLSI', 'Siemens EDA ModelSim / Questa HDL Simulation Certificate (MCQ)', 'Lattice Semiconductor FPGA Design Fundamentals (MCQ)', 'ESSCI VLSI Design Engineer (NSQF, Theory)', 'Cadence Digital Design & Signoff Fundamentals Badge (MCQ)'],
+      ['Embedded / IoT', 'ESSCI IoT Hardware Analyst (NSQF, MCQ)', 'ESSCI Embedded Software Engineer (NSQF, MCQ)', 'Siemens MindSphere Foundation (Industrial IoT Theory)', 'AWS Certified Developer – Associate (DVA-C02, MCQ)'],
+      ['Edge AI', 'AWS Certified AI Practitioner (AIF-C01, MCQ)', 'Databricks Certified Machine Learning Associate (MCQ)', 'Intel Edge AI Certification — OpenVINO Toolkit (MCQ)', 'Databricks Certified Machine Learning Professional (MCQ)'],
       ['Comms / RF', 'Juniper JNCIA-Junos (MCQ)', 'CompTIA Network+ (N10-009, MCQ)', 'Nokia Bell Labs 5G Certification — Associate (MCQ)', 'Nokia Bell Labs 5G Certification — Professional (MCQ)'],
-      ['Robotics', 'NPTEL Introduction to Robotics (Theory)', 'Universal Robots e-Series Core Track (Online, MCQ)', 'NPTEL Robotics (Theory)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)'],
+      ['Robotics', 'Universal Robots e-Series Core Track (Online, MCQ)', 'FANUC Certified Robot Operator-1 (MCQ + Simulation)', 'KUKA College Robot Operation Certificate (Theory)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)'],
       ['Software / AI', 'Python Institute PCEP — Entry-Level (MCQ)', 'Python Institute PCAP — Associate (MCQ)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)', 'Databricks Certified Machine Learning Professional (MCQ)'],
     ],
     mechPbl: [
@@ -128,26 +147,42 @@
       ['Simulation / CAE', 'Altair HyperMesh Certified Associate (Hands-On)', 'Siemens Simcenter STAR-CCM+ CFD Certificate (Hands-On)', 'SIMULIA Abaqus Associate Certification (Lab)', 'Altair OptiStruct / HyperWorks Professional Certification (Lab)'],
     ],
     mechRegular: [
-      ['Smart Manufacturing', 'Autodesk Certified User: Fusion 360', 'Siemens Solid Edge Certified Associate (MCQ + Modelling)', 'NPTEL Introduction to Industry 4.0 and Industrial IoT (Theory)', 'SME Certified Manufacturing Technologist (CMfgT, MCQ)'],
-      ['Mechatronics', 'NPTEL Mechatronics (Theory)', 'Siemens Mechatronic Systems Certification (SMSCP) Level 1', 'NPTEL Robotics (Theory)', 'Siemens Mechatronic Systems Certification (SMSCP) Level 2'],
-      ['Mechanical Design', 'NPTEL Engineering Graphics and Design (Theory)', 'NPTEL Design of Machine Elements (Theory)', 'SolidWorks Simulation Associate — FEA (CSWA-Simulation)', 'Autodesk Certified Professional: Inventor for Mechanical Design'],
-      ['Thermal & Energy', 'NPTEL Heat Transfer (Theory)', 'NPTEL Computational Fluid Dynamics (Theory)', 'NPTEL Refrigeration and Air Conditioning (Theory)', 'AEE Certified Energy Manager (CEM, MCQ)'],
-      ['AI for Engineering', 'MathWorks Certified MATLAB Associate (MCQ)', 'AWS Certified AI Practitioner (AIF-C01, MCQ)', 'NPTEL Machine Learning for Engineering and Science Applications (Theory)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)'],
-      ['Simulation / CAE', 'NPTEL Basics of Finite Element Analysis (Theory)', 'Ansys Fluent Associate (Theory)', 'Altair HyperMesh Certified Associate (MCQ + Workshop)', 'SolidWorks Simulation Professional (CSWP-Simulation)'],
+      ['Smart Manufacturing', 'Autodesk Certified User: Fusion 360', 'Siemens Solid Edge Certified Associate (MCQ + Modelling)', 'PTC ThingWorx Fundamentals (Industrial IoT, MCQ)', 'SME Certified Manufacturing Technologist (CMfgT, MCQ)'],
+      ['Mechatronics', 'Festo Didactic Mechatronics Fundamentals Certificate (MCQ)', 'Siemens Mechatronic Systems Certification (SMSCP) Level 1', 'Universal Robots e-Series Core Track (Online, MCQ)', 'Siemens Mechatronic Systems Certification (SMSCP) Level 2'],
+      ['Mechanical Design', 'Autodesk Certified User: Inventor (MCQ)', 'Capital Goods Skill Council — Designer Mechanical (NSQF)', 'SolidWorks Simulation Associate — FEA (CSWA-Simulation)', 'Autodesk Certified Professional: Inventor for Mechanical Design'],
+      ['Thermal & Energy', 'ISHRAE Certified Professional — HVAC Fundamentals (MCQ)', 'Ansys Fluent Associate (Theory)', 'ASHRAE Certified HVAC Designer (CHD, MCQ)', 'AEE Certified Energy Manager (CEM, MCQ)'],
+      ['AI for Engineering', 'MathWorks Certified MATLAB Associate (MCQ)', 'AWS Certified AI Practitioner (AIF-C01, MCQ)', 'Databricks Certified Machine Learning Associate (MCQ)', 'AWS Certified Machine Learning Engineer – Associate (MLA-C01, MCQ)'],
+      ['Simulation / CAE', 'Hexagon MSC Nastran / Patran Associate (Theory)', 'Siemens Simcenter STAR-CCM+ Fundamentals Certificate (Theory)', 'Altair HyperMesh Certified Associate (MCQ + Workshop)', 'SolidWorks Simulation Professional (CSWP-Simulation)'],
     ],
     civilPbl: [
-      ['Structural', 'NPTEL Design of Reinforced Concrete Structures (Theory)', 'CSI SAP2000 Structural Analysis Certificate (Lab)', 'Trimble Tekla Structures Certified Modeler (Performance-Based)', 'MIDAS Civil / Gen Certified Engineer (Lab)'],
+      ['Structural', 'Bentley STAAD.Pro Associate (Lab)', 'CSI SAP2000 Structural Analysis Certificate (Lab)', 'Trimble Tekla Structures Certified Modeler (Performance-Based)', 'MIDAS Civil / Gen Certified Engineer (Lab)'],
       ['Infrastructure', 'Esri ArcGIS Pro Foundation Certification (GIS Lab)', 'Autodesk Certified Professional: Civil 3D for Infrastructure Design (Lab)', 'Autodesk InfraWorks Certificate (Lab)', 'PTV Vissim Traffic Simulation Certificate (Lab)'],
       ['BIM / Digital', 'Autodesk Certified Professional: AutoCAD for Design and Drafting (Lab)', 'Autodesk Certified Professional: Revit for Mechanical Design (MEP, Lab)', 'Autodesk Construction Cloud — BIM Collaborate Certification (Lab)', 'RICS Certificate in Building Information Modelling (Project Management)'],
-      ['Geotechnical', 'NPTEL Soil Mechanics (Theory)', 'Seequent GeoStudio SLOPE/W Certificate (Lab)', 'Rocscience RS2 / Slide2 Certificate (Lab)', 'MIDAS GTS NX Certified Engineer (Lab)'],
-      ['Construction Mgmt', 'Google Project Management Professional Certificate', 'AXELOS PRINCE2 Foundation (MCQ)', 'AXELOS PRINCE2 Practitioner (MCQ)', 'PMI Construction Professional (PMI-CP)'],
+      ['Geotechnical', 'CSDCI Construction Laboratory & Field Technician (NSQF, Lab)', 'Seequent GeoStudio SLOPE/W Certificate (Lab)', 'Rocscience RS2 / Slide2 Certificate (Lab)', 'MIDAS GTS NX Certified Engineer (Lab)'],
+      ['Construction Mgmt', 'AXELOS PRINCE2 Foundation (MCQ)', 'Procore Certified: Project Manager (Core Tools)', 'AXELOS PRINCE2 Practitioner (MCQ)', 'PMI Construction Professional (PMI-CP)'],
     ],
     civilRegular: [
-      ['Structural', 'NPTEL Strength of Materials (Theory)', 'NPTEL Design of Steel Structures (Theory)', 'CSI SAP2000 Associate (MCQ + Theory)', 'Trimble Tekla Structures Certified Modeler (MCQ + Modelling)'],
-      ['Infrastructure', 'NPTEL Digital Land Surveying and Mapping (Theory)', 'NPTEL Hydraulic Engineering (Theory)', 'NPTEL Urban Transportation Systems Planning (Theory)', 'Autodesk Certified Professional: Civil 3D for Infrastructure Design (MCQ)'],
+      ['Structural', 'Trimble Tekla Structures Fundamentals (MCQ)', 'CSI SAFE Associate (MCQ + Theory)', 'CSI SAP2000 Associate (MCQ + Theory)', 'Trimble Tekla Structures Certified Modeler (MCQ + Modelling)'],
+      ['Infrastructure', 'Esri ArcGIS Pro Foundation Certification (MCQ)', 'Bentley OpenFlows WaterGEMS Associate (MCQ)', 'Bentley OpenRoads Designer Associate (MCQ)', 'Autodesk Certified Professional: Civil 3D for Infrastructure Design (MCQ)'],
       ['BIM / Digital', 'Graphisoft Archicad BIM User Certification (MCQ)', 'Autodesk Certified Professional: AutoCAD for Design and Drafting (MCQ)', 'RICS Certificate in Building Information Modelling (MCQ + Assignments)', 'Autodesk Certified Professional: Revit for Architectural Design (MCQ)'],
-      ['Geotechnical', 'NPTEL Soil Mechanics (Theory)', 'NPTEL Foundation Engineering (Theory)', 'NPTEL Ground Improvement (Theory)', 'Rocscience Slide2 / RS2 Associate (MCQ + Workshop)'],
-      ['Construction Mgmt', 'Google Project Management Professional Certificate (MCQ)', 'AXELOS PRINCE2 Foundation (MCQ)', 'NPTEL Project Planning and Control (Theory)', 'AXELOS PRINCE2 Practitioner (MCQ)'],
+      ['Geotechnical', 'CSDCI Construction Laboratory & Field Technician (NSQF)', 'Bentley PLAXIS 2D Fundamentals (MCQ + Workshop)', 'MIDAS GTS NX Associate (MCQ + Workshop)', 'Rocscience Slide2 / RS2 Associate (MCQ + Workshop)'],
+      ['Construction Mgmt', 'Procore Certified: Project Manager (Core Tools, MCQ)', 'AXELOS PRINCE2 Foundation (MCQ)', 'Autodesk Construction Cloud — Build Certification (MCQ)', 'AXELOS PRINCE2 Practitioner (MCQ)'],
+    ],
+    biotechPbl: [
+      ['Bioinformatics & AI Biology', 'LSSSDC Bioinformatics Associate / Analyst (NSQF)', 'QIAGEN CLC Genomics Workbench Certification', 'Illumina DRAGEN / BaseSpace Bioinformatics Certificate', 'Schrödinger Computational Drug Discovery Certificate'],
+      ['Genomics, NGS & CRISPR', 'Thermo Fisher Ion Torrent NGS Fundamentals Certificate', 'Oxford Nanopore Sequencing Workflow Certificate (Lab)', 'IDT CRISPR Genome Editing Training Certificate', 'Cytiva Cell & Gene Therapy Manufacturing Training Certificate'],
+      ['Synthetic Biology', 'Benchling Molecular Biology Suite Certification', 'IDT Gene Synthesis & Synthetic Biology Training Certificate', 'Thermo Fisher GeneArt Gene Synthesis & Cloning Certificate', 'LSSSDC Research Associate – Product Development (Biologics, NSQF)'],
+      ['Bioprocessing & Biopharma Mfg', 'LSSSDC Production / Manufacturing Biologist (NSQF)', 'Sartorius Bioprocess Fundamentals Training Certificate', 'Merck M Lab Downstream Processing Certificate', 'Eppendorf Bioprocess Scale-Up Training Certificate'],
+      ['Protein Engineering', 'Bio-Rad Protein Electrophoresis & Western Blotting Certificate', 'Cytiva ÄKTA Protein Purification Training Certificate (Lab)', 'Schrödinger Computational Antibody Engineering Certificate', 'Waters Protein Mass Spectrometry (LC-MS) Certified Analyst'],
+      ['Clinical Research / Reg Affairs', 'LSSSDC Clinical Research Associate (NSQF)', 'Medidata Rave EDC Certification', 'Oracle Argus Safety (Pharmacovigilance) Certification', 'Veeva Vault RIM (Regulatory) Certification'],
+    ],
+    biotechRegular: [
+      ['Bioinformatics & AI Biology', 'Illumina BaseSpace Sequence Hub Fundamentals (MCQ)', 'Agilent GeneSpring Bioinformatics Certificate (MCQ)', 'Schrödinger Introduction to Molecular Modeling Certificate (MCQ)', 'NVIDIA BioNeMo Developer (MCQ)'],
+      ['Genomics, NGS & CRISPR', 'Oxford Nanopore Sequencing Fundamentals (Online, MCQ)', 'QIAGEN NGS & Sample Technologies Certificate (MCQ)', 'Synthego CRISPR Design Certificate (MCQ)', 'Thermo Fisher Gene Therapy Vector Pro (MCQ)'],
+      ['Synthetic Biology', 'IDT Gene Synthesis Fundamentals (MCQ)', 'Thermo Fisher GeneArt Cloning Certificate (MCQ)', 'SnapGene Molecular Cloning Certification (MCQ)', 'LSSSDC Research Associate – Product Development (NSQF, MCQ)'],
+      ['Bioprocessing & Biopharma Mfg', 'Sartorius Bioprocess Fundamentals (MCQ)', 'Merck Biotech Manufacturing (GMP, MCQ)', 'LSSSDC Quality Control Biologist (NSQF, MCQ)', 'Eppendorf Bioprocess Scale-Up Training Certificate (MCQ)'],
+      ['Protein Engineering', 'Cytiva ÄKTA Chromatography Fundamentals (MCQ)', 'Agilent HPLC Protein Analysis Certificate (MCQ)', 'Schrödinger Computational Antibody Engineering Certificate (MCQ)', 'Waters Protein Mass Spectrometry (LC-MS) Certified Analyst (MCQ)'],
+      ['Clinical Research / Reg Affairs', 'Parexel Academy Clinical Research Fundamentals (MCQ)', 'Medidata Rave EDC Certification (MCQ)', 'Oracle Argus Safety (Pharmacovigilance) Certification (MCQ)', 'Veeva Vault RIM (Regulatory) Certification (MCQ)'],
     ],
   };
 
@@ -166,7 +201,7 @@
     { id: 'eee', label: 'EEE', name: 'Electrical & Electronics Engineering', pbl: 'electronicsPbl', regular: 'electronicsRegular' },
     { id: 'mech', label: 'MECH', name: 'Mechanical Engineering', pbl: 'mechPbl', regular: 'mechRegular' },
     { id: 'civil', label: 'CIVIL', name: 'Civil Engineering', pbl: 'civilPbl', regular: 'civilRegular' },
-    { id: 'biotech', label: 'BIOTECH', name: 'Biotechnology', pbl: 'mechPbl', regular: 'mechRegular', sourceIssue: true },
+    { id: 'biotech', label: 'BIOTECH', name: 'Biotechnology', pbl: 'biotechPbl', regular: 'biotechRegular', sourceIssue: true },
   ];
 
   const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
@@ -205,7 +240,7 @@
     const pathwaySet = SETS[mode.set] || [];
     status.innerHTML = `
       <p class="text-sm text-slate-600">Showing <strong>${escapeHtml(mode.label)}</strong> certification ladders. At every level a student completes <strong>either one</strong> of the two certifications: the first is as listed in the <a class="font-semibold underline" href="${SOURCE_URL}" target="_blank" rel="noopener noreferrer">Y26 B.Tech portal</a>, the second is an added equivalent at the same level.</p>
-      ${branch.sourceIssue ? '<p class="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-5 text-amber-950"><strong>Source mismatch:</strong> The Y26 portal labels this branch Biotechnology, but the certification section displays Mechanical Engineering pathways. Those displayed pathways are shown here to match the portal; please verify with the university before treating them as Biotechnology recommendations.</p>' : ''}
+      ${branch.sourceIssue ? '<p class="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-5 text-amber-950"><strong>Not from the Y26 portal:</strong> The portal lists Mechanical Engineering pathways under Biotechnology, so they are not used here. The certifications below are biotechnology-specific ladders; please verify them with the department before treating them as final.</p>' : ''}
     `;
 
     cardsRoot.innerHTML = pathwaySet.map(([specialization, ...certifications]) => {
@@ -239,7 +274,7 @@
     eee: { group: 'electronics', label: 'EEE' },
     me: { group: 'mech', label: 'MECH' },
     civil: { group: 'civil', label: 'CIVIL' },
-    biotech: { group: 'mech', label: 'BIOTECH', sourceIssue: true },
+    biotech: { group: 'biotech', label: 'BIOTECH', sourceIssue: true },
   };
   const nativeModes = Object.create(null);
   const modeNames = ['PBL · Trimester', 'Regular · Semester', 'LE · Semester'];
