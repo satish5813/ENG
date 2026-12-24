@@ -2,7 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#FFFFFF" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="format-detection" content="telephone=no" />
 <title>KLEF Skill Development · Engineering Career Pathways 2026–2030</title>
 <meta name="description" content="KL Deemed to be University · Skill Development Centre · Year-wise industry roadmap — certification paths, internships, projects, placement drives and career suggestions for every engineering department (2026–2030)." />
 
@@ -938,6 +943,254 @@
   .cert-line .vs{display:flex;flex-direction:column;min-width:0;flex:1}
   .cert-line .vs .v.alt{font-weight:500}
   .cert-line .vs .v.alt em{font-style:normal;font-weight:800;font-size:.58rem;letter-spacing:.06em;text-transform:uppercase;color:#64748B;margin-right:.25rem}
+  /* ═══════════════════════════════════════
+     RESPONSIVE APP SHELL · phone → tablet → desktop
+  ════════════════════════════════════════ */
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; scroll-behavior:smooth; }
+  body{ overflow-x:clip; -webkit-tap-highlight-color:transparent; text-rendering:optimizeLegibility; }
+  [hidden]{ display:none !important; }
+  img, svg, video, canvas{ max-width:100%; }
+  .grid > *{ min-width:0; }
+  .kpi .live-pill{ white-space:normal; max-width:100%; }
+  a, button, select, input, summary{ touch-action:manipulation; }
+  :focus-visible{ outline:2px solid #C8102E; outline-offset:2px; border-radius:6px; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *, *::before, *::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+  }
+
+  /* Safari needs the prefixed backdrop filter */
+  .sticky-top, .sticky-tabs{ -webkit-backdrop-filter:saturate(140%) blur(10px); }
+  .sticky-top{ padding-top:env(safe-area-inset-top); }
+  .sticky-tabs{ top:calc(65px + env(safe-area-inset-top)); }
+  body{ padding-left:env(safe-area-inset-left); padding-right:env(safe-area-inset-right); }
+
+  /* Firefox scrollbars to match the WebKit ones */
+  *{ scrollbar-width:thin; scrollbar-color:#E5E7EB transparent; }
+
+  /* Horizontal strips: swipe, no visible bar, snap to items */
+  #branchTabs, .sec-nav, .seg, .drive-seg{ scrollbar-width:none; -webkit-overflow-scrolling:touch; overscroll-behavior-x:contain; }
+  #branchTabs::-webkit-scrollbar, .sec-nav::-webkit-scrollbar, .seg::-webkit-scrollbar, .drive-seg::-webkit-scrollbar{ display:none; }
+  #branchTabs{ scroll-snap-type:x proximity; }
+  #branchTabs > .tab{ scroll-snap-align:start; flex:none; }
+  .sec-nav{ max-width:100%; }
+  .sec-nav a{ flex:none; }
+  .seg, .drive-seg{ max-width:100%; overflow-x:auto; }
+  .seg button, .drive-seg button{ flex:none; white-space:nowrap; }
+  .tbl-wrap, .cj-flow, .cert-journey-wrap{ -webkit-overflow-scrolling:touch; overscroll-behavior-x:contain; }
+
+  /* Bottom app navigation · shown below desktop width */
+  .app-nav{
+    position:fixed; left:0; right:0; bottom:0; z-index:40;
+    display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:2px;
+    padding:6px max(8px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));
+    background:rgba(255,255,255,.94);
+    -webkit-backdrop-filter:saturate(160%) blur(16px); backdrop-filter:saturate(160%) blur(16px);
+    border-top:1px solid #EEF0F3; box-shadow:0 -6px 24px -12px rgba(15,23,42,.18);
+  }
+  .app-nav a{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+    min-height:50px; border-radius:12px; text-decoration:none;
+    font-size:.64rem; font-weight:600; letter-spacing:.01em; color:#6B7280;
+    transition:color .18s ease;
+  }
+  .app-nav .ico{ display:grid; place-content:center; width:46px; height:26px; border-radius:9999px; transition:background .18s ease; }
+  .app-nav svg{ width:20px; height:20px; display:block; }
+  .app-nav a.active{ color:#9F1239; font-weight:700; }
+  .app-nav a.active .ico{ background:#FCE4E8; }
+  .app-nav a:active .ico{ background:#F5F6F8; }
+  @media (min-width:1024px){ .app-nav{ display:none; } }
+  @media (max-width:1023.98px){
+    body{ padding-bottom:calc(64px + env(safe-area-inset-bottom)); }
+    section[id], #sec-certpath, #sec-workbook, #sec-matrix, #sec-gcc, #sec-pkgs, #sec-roadmap, #sec-sources{ scroll-margin-top:124px; }
+  }
+  @media (max-width:1023.98px){
+    /* Mandatory track rows: schedule on top, certificate name below */
+    .mand-row{ flex-wrap:wrap; row-gap:3px; column-gap:10px; }
+    .mand-row > span:nth-child(2){ order:3; flex:1 1 100%; }
+    .mand-row > span:nth-child(3){ margin-left:auto; }
+  }
+  /* Phones held sideways: slimmer bars so content keeps the height */
+  @media (max-height:480px) and (orientation:landscape) and (max-width:1023.98px){
+    .app-nav{ padding-top:3px; padding-bottom:calc(3px + env(safe-area-inset-bottom)); }
+    .app-nav a{ flex-direction:row; gap:6px; min-height:36px; font-size:.7rem; }
+    .app-nav .ico{ width:28px; height:24px; }
+    body{ padding-bottom:calc(44px + env(safe-area-inset-bottom)); }
+  }
+  @media print{ .app-nav, .sticky-top, .sticky-tabs{ display:none !important; } body{ padding-bottom:0; } }
+
+  /* Touch devices: no sticky hover lift */
+  @media (hover:none){
+    .btn-primary:hover, .drive-choice-card:hover, .dept-pick-tile:hover, .dom-pick-card:hover,
+    .lv-detail:hover, .cj-card:hover, .pkg-tier-card:hover, .cert-jcircle:hover{ transform:none; }
+    .surface.group:hover{ transform:none !important; }
+  }
+
+  /* Compact desktop nav between 1024 and 1280 */
+  @media (min-width:1024px) and (max-width:1279.98px){
+    .top-nav .tab{ padding:.45rem .6rem; font-size:.78rem; }
+    .hdr-cta{ display:none; }
+  }
+
+  /* Journey rows stack their meta above the L0→L3 flow on narrower screens */
+  @media (max-width:899.98px){
+    .cj-row{ grid-template-columns:minmax(0,1fr); gap:12px; }
+    .cj-domain-meta{ display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:10px; row-gap:4px; align-items:center; }
+    .cj-domain-icon{ margin-bottom:0; grid-row:span 2; align-self:start; }
+    .cj-domain-proj{ grid-column:1 / -1; margin-top:2px; }
+  }
+
+  /* Tablet and below: domain table becomes a card list */
+  @media (max-width:767.98px){
+    .dom-shell{ background:transparent; border:0; border-radius:0; }
+    .dom-shell .tbl-wrap{ overflow:visible; padding-bottom:0; }
+    .dom-table{ display:block; min-width:0 !important; }
+    .dom-table thead{ display:none; }
+    .dom-table tbody{ display:flex; flex-direction:column; gap:10px; }
+    .dom-table tbody tr.dom-row{
+      display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 10px; position:relative;
+      background:#FFFFFF; border:1px solid #EEF0F3; border-radius:14px; padding:14px 14px 14px 18px;
+      box-shadow:inset 4px 0 0 var(--ac,#C8102E); overflow:hidden;
+    }
+    .dom-table tbody tr.dom-row.is-open{ background:#FFFFFF; border-color:#E5E7EB; box-shadow:inset 4px 0 0 var(--ac,#C8102E), 0 8px 24px -12px rgba(15,23,42,.18); }
+    .dom-table tbody tr.dom-row > td{ display:block; padding:0 !important; border:0; box-shadow:none !important; min-width:0; }
+    .dom-table tbody tr.dom-row > td:nth-child(1){ grid-column:1 / -1; padding-right:30px !important; }
+    .dom-table tbody tr.dom-row > td:nth-child(2){ grid-column:1 / -1; }
+    .dom-table tbody tr.dom-row > td:nth-child(3),
+    .dom-table tbody tr.dom-row > td:nth-child(4){ background:#FAFAFA; border:1px solid #EEF0F3; border-radius:10px; padding:9px 11px !important; }
+    .dom-table tbody tr.dom-row > td:nth-child(n+5):nth-child(-n+8){ display:none; }
+    .dom-table tbody tr.dom-row > td:nth-child(9){ position:absolute; top:14px; right:12px; }
+    .dom-table tbody tr.expand-row{ display:block; }
+    .dom-table tbody tr.expand-row > td{ display:block; background:#FFFFFF; border:1px solid #EEF0F3; border-radius:14px; }
+    .dom-table tbody tr.expand-row .pad{ padding:16px 14px 18px; }
+    .dom-table tbody tr:not(.dom-row):not(.expand-row){ display:block; }
+    .dom-table tbody tr:not(.dom-row):not(.expand-row) > td{ display:block; }
+
+    /* Master index: every domain becomes a card */
+    .mi-wrap{ background:transparent; border:0; border-radius:0; }
+    .mi-wrap > div{ overflow:visible !important; }
+    .mi-table{ display:block; min-width:0; }
+    .mi-table thead{ display:none; }
+    .mi-table tbody{ display:flex; flex-direction:column; gap:10px; }
+    .mi-table tbody tr{ display:block; }
+    .mi-table tbody tr > td{ display:block; }
+    .mi-table tbody tr.mi-dept-row{ position:sticky; top:calc(122px + env(safe-area-inset-top)); z-index:5; margin-top:8px; }
+    .mi-table tbody tr.mi-dept-row > td{
+      position:static; padding:10px 12px; border-radius:12px; border:1px solid #EEF0F3; border-top:2px solid var(--ac);
+      background:#FFFFFF !important; box-shadow:inset 4px 0 0 var(--ac), 0 6px 16px -10px rgba(15,23,42,.25);
+    }
+    .mi-table tbody tr.mi-dept-row > td > div > div:last-child > div:last-child{ font-size:.84rem !important; line-height:1.3; }
+    .mi-table tbody tr.mi-row{
+      display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 8px;
+      background:#FFFFFF; border:1px solid #EEF0F3; border-radius:14px; padding:14px;
+    }
+    .mi-table tbody tr.mi-row > td{ padding:0; border:0; min-width:0; background:transparent !important; }
+    .mi-table tbody tr.mi-row > td:nth-child(1),
+    .mi-table tbody tr.mi-row > td:nth-child(n+8){ grid-column:1 / -1; }
+    .mi-table tbody tr.mi-row > td:nth-child(6),
+    .mi-table tbody tr.mi-row > td:nth-child(7){ background:#FAFAFA !important; border:1px solid #EEF0F3; border-radius:10px; padding:8px 10px; }
+    .mi-table tbody tr.mi-row > td:nth-child(8) > div{ flex-direction:row !important; flex-wrap:wrap; }
+    .mi-cert-cell{ max-width:none; height:100%; padding:8px 9px; border-radius:10px; border:1px solid #EEF0F3; overflow-wrap:anywhere; }
+    .mi-table tbody tr.mi-foot > td{ border-radius:12px; }
+
+    /* Wide data tables keep their first column pinned while swiping */
+    .gcc-table{ min-width:660px !important; }
+    .gcc-table thead th:first-child, .gcc-table tbody td:first-child{
+      position:sticky; left:0; z-index:2; width:150px !important; min-width:150px !important;
+      background:#FFFFFF; box-shadow:1px 0 0 #EEF0F3;
+    }
+    .gcc-table thead th:first-child{ background:#FAFAFA; z-index:3; }
+    .gcc-table thead th, .gcc-table tbody td{ padding:11px 10px; }
+  }
+
+  /* Phone */
+  @media (max-width:639.98px){
+    .btn{ min-height:44px; }
+    .tab{ min-height:40px; padding:.5rem .8rem; font-size:.82rem; }
+    .seg button, .drive-seg button{ min-height:36px; }
+    .input{ font-size:16px; min-height:44px; }          /* 16px stops iOS zooming on focus */
+    .logo-band img{ height:28px; }
+    .hdr-cta{ padding:.5rem .75rem; font-size:.8rem; min-height:38px; }
+
+    body .hero-cta{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+    .hero-cta .btn{ justify-content:center; text-align:center; padding-left:.6rem; padding-right:.6rem; font-size:.84rem; }
+    .hero-cta .btn-primary{ grid-column:1 / -1; font-size:.92rem; }
+
+    .kpi{ padding:.85rem .9rem; }
+    .kpi .val{ font-size:1.6rem; }
+    .kpi .label{ font-size:.64rem; letter-spacing:.08em; }
+    .eyebrow{ letter-spacing:.14em; }
+
+    /* The workbook page drops its outer frame so inner cards get the full width */
+    #pages.surface{ background:transparent; border:0; border-radius:0; padding:0; min-height:0; }
+    .dicon.lg{ width:48px; height:48px; border-radius:12px; }
+    .dicon.lg svg{ width:26px; height:26px; }
+
+    body .ch-kpis{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; width:100%; }
+    .ch-kpis .kpi{ min-width:0 !important; }
+    .ch-kpis .kpi:last-child:nth-child(odd){ grid-column:1 / -1; }
+    .ch-kpis .kpi .val{ font-size:1.4rem; }
+
+    .sec-nav{ width:auto; margin-bottom:0; margin-left:-16px; margin-right:-16px; padding:3px 16px; border-left:0; border-right:0; border-radius:0; background:#F5F6F8; }
+    .sec-nav a{ min-height:38px; }
+
+    body .drive-filter{ align-items:stretch; width:100%; }
+    .drive-seg{ display:flex; width:100%; }
+    .drive-seg button{ flex:1 1 0; padding-left:.3rem; padding-right:.3rem; font-size:.76rem; }
+    .dom-tools{ width:100%; }
+    .dom-tools > .relative{ flex:1 1 100%; }
+    .dom-tools .input{ width:100%; }
+    .dom-tools .seg{ display:flex; width:100%; }
+    .dom-tools .seg button{ flex:1 1 0; }
+    #matrixView{ display:flex; width:100%; }
+    #matrixView button{ flex:1 1 0; padding-left:.4rem; padding-right:.4rem; }
+
+    /* L0→L3 journey: 2 × 2 level cards instead of a sideways strip */
+    .cj-row{ padding:14px 12px 12px; }
+    .cj-flow{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; overflow:visible; padding:0; }
+    .cj-arrow{ display:none; }
+    .cj-card{ min-width:0; }
+    .cj-cert-name{ font-size:.72rem; min-height:0; }
+    .cj-cost-summary{ gap:10px 16px; padding:12px 14px; }
+    .cj-cost-note{ margin-left:0 !important; flex-basis:100%; }
+    .cj-cost-note br{ display:none; }
+
+    /* Three small stats inside each specialization card */
+    body .spec-stats{ gap:6px; }
+    .spec-stats > .surface-inset{ padding:9px 8px; min-width:0; }
+    .spec-stats .eyebrow{ font-size:.54rem; letter-spacing:.08em; gap:.3rem; align-items:flex-start; }
+    .spec-stats .eyebrow .dot{ margin-top:.2rem; flex:none; }
+    .spec-stats .font-display{ font-size:1.02rem; line-height:1.3; }
+    .spec-stats .upd-tag{ margin-left:0; white-space:normal; }
+
+    .wiz-stepper{ flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; padding:8px; margin-left:-16px; margin-right:-16px; border-radius:0; border-left:0; border-right:0; }
+    .wiz-stepper::-webkit-scrollbar{ display:none; }
+    .wiz-step{ flex:none; }
+    .drive-choice-card{ padding:20px 18px; border-radius:16px; }
+    .cert-graph-wrap{ padding:14px 8px; border-radius:14px; }
+    .mi-filters{ padding:10px; }
+    .mi-filters > *{ flex:1 1 100%; }
+    .mi-filters .input{ width:100% !important; }
+    .mi-filters .seg{ display:flex; }
+    .mi-filters .seg button{ flex:1 1 0; padding-left:.3rem; padding-right:.3rem; }
+    body .wiz-actions{ flex:1 1 100%; flex-direction:row; }
+    .wiz-actions .btn{ flex:1 1 0; justify-content:center; }
+    .cert-graph-scroll{ overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 -8px; padding:0 8px 6px; }
+    .cert-graph-svg{ min-width:640px; }
+    .year-card{ padding:16px 14px; }
+    .matrix-cell{ padding:8px 9px; }
+  }
+
+  /* Very small phones (≤ 360px) */
+  @media (max-width:359.98px){
+    .hdr-cta svg{ display:none; }
+    body .hero-cta{ grid-template-columns:minmax(0,1fr); }
+    .hero-cta .btn-primary{ grid-column:auto; }
+    .app-nav a{ font-size:.58rem; }
+    .cj-flow{ grid-template-columns:minmax(0,1fr); }
+    body .spec-stats{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .spec-stats > :last-child{ grid-column:1 / -1; }
+  }
 </style>
 </head>
 
@@ -945,13 +1198,13 @@
 
 <!-- TOP BAR -->
 <header class="sticky-top">
-  <div class="max-w-[1500px] mx-auto px-5 lg:px-8 h-16 flex items-center justify-between gap-4">
-    <a href="#top" class="logo-band flex items-center gap-3">
+  <div class="max-w-[1500px] mx-auto px-4 sm:px-5 lg:px-8 h-16 flex items-center justify-between gap-3 lg:gap-4">
+    <a href="#top" class="logo-band flex items-center gap-3 shrink-0">
       <img src="Havish new_logo_KL logo1 (1).png" alt="KL Deemed to be University" />
       <span class="hidden sm:inline-block w-px h-7 bg-line-200"></span>
       <img src="Skill Development Logo-01.png" alt="KLEF Skill Development" class="hidden sm:inline-block" />
     </a>
-    <nav class="hidden md:flex items-center gap-1 text-sm">
+    <nav class="top-nav hidden lg:flex items-center gap-1 text-sm min-w-0" aria-label="Primary">
       <a href="#overview" class="tab">Departments</a>
       <a href="#workbook" class="tab">Career Pathways</a>
       <a href="#y25-pathways" class="tab">Y26 Cert Paths</a>
@@ -959,8 +1212,8 @@
       <a href="#masterindex" class="tab tab-master">▦ Master Index</a>
       <a href="#colophon" class="tab">About</a>
     </nav>
-    <div class="flex items-center gap-2">
-      <a href="#workbook" class="btn btn-primary">
+    <div class="flex items-center gap-2 shrink-0">
+      <a href="#workbook" class="btn btn-primary hdr-cta">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
         Explore Pathways
       </a>
@@ -969,20 +1222,20 @@
 </header>
 
 <!-- HERO -->
-<section id="top" class="max-w-[1500px] mx-auto px-5 lg:px-8 pt-10 lg:pt-14 pb-10">
-  <div class="grid lg:grid-cols-12 gap-10 items-end">
+<section id="top" class="max-w-[1500px] mx-auto px-4 sm:px-5 lg:px-8 pt-7 sm:pt-10 lg:pt-14 pb-10">
+  <div class="grid lg:grid-cols-12 gap-7 lg:gap-10 items-end">
     <div class="lg:col-span-8">
       <div class="eyebrow"><span class="dot"></span> Engineering · Career Pathways · 2026 – 2030</div>
-      <h1 class="display text-[clamp(2.4rem,5.4vw,4.4rem)] leading-[1.05] mt-4 text-ink-900">
+      <h1 class="display text-[clamp(2rem,5.4vw,4.4rem)] leading-[1.05] mt-4 text-ink-900">
         KLEF Skill Development<br/>
         <span class="text-klef-700">Engineering Career Pathways</span>
       </h1>
-      <p class="mt-5 text-ink-600 text-lg max-w-2xl leading-relaxed">
+      <p class="mt-4 sm:mt-5 text-ink-600 text-base sm:text-lg max-w-2xl leading-relaxed">
         Year-by-year industry readiness roadmap for every engineering department —
         certification path, internship timeline, projects, placement drives and
         career suggestions tailored to salary expectations from Year 1 to final year.
       </p>
-      <div class="mt-6 flex flex-wrap items-center gap-3">
+      <div class="hero-cta mt-6 flex flex-wrap items-center gap-3">
         <a href="#workbook" class="btn btn-primary">
           Explore Career Pathways
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
@@ -992,10 +1245,10 @@
       </div>
     </div>
 
-    <div class="lg:col-span-4 grid grid-cols-2 gap-3">
+    <div class="lg:col-span-4 grid grid-cols-2 sm:grid-cols-5 lg:grid-cols-2 gap-3 hero-kpis">
       <div class="kpi"><div class="label">Y26 Branches</div><div class="val"><span data-counter="9">0</span></div><div class="sub">CSE · CS&IT · AI&DS · ECE · CSE(IoT) · EEE · MECH · CIVIL · BIOTECH</div></div>
       <div class="kpi"><div class="label">Cert Levels · L0 → L3</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Foundation → Specialist per domain</div></div>
-      <div class="kpi col-span-2"><div class="label">Academic Years</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Year 1 → Year 4 roadmap</div></div>
+      <div class="kpi col-span-2 sm:col-span-1 lg:col-span-2"><div class="label">Academic Years</div><div class="val"><span data-counter="4">0</span></div><div class="sub">Year 1 → Year 4 roadmap</div></div>
       <div class="kpi">
         <div class="label">India Openings · Now</div>
         <div class="val" id="heroOpenNow">—</div>
@@ -1011,35 +1264,35 @@
 </section>
 
 <!-- DEPARTMENT PICKER -->
-<section id="overview" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-12">
+<section id="overview" class="max-w-[1500px] mx-auto px-4 sm:px-5 lg:px-8 pb-12">
   <div class="flex items-end justify-between flex-wrap gap-3 mb-5">
     <div>
       <div class="eyebrow"><span class="dot"></span> Departments</div>
-      <h2 class="display text-3xl text-ink-900 mt-2">Choose your department pathway</h2>
+      <h2 class="display text-[1.65rem] sm:text-3xl leading-tight text-ink-900 mt-2">Choose your department pathway</h2>
       <p class="text-sm text-ink-600 mt-1.5">Select a department to view the full 4-year career roadmap, certifications, internships and placement drives.</p>
     </div>
     <a href="#workbook" class="text-sm text-klef-700 hover:underline font-semibold">Go to Career Pathways ↓</a>
   </div>
-  <div id="branchGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+  <div id="branchGrid" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-3"></div>
 </section>
 
 <!-- WORKBOOK -->
-<section id="workbook" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-20">
-  <div class="sticky-tabs -mx-5 lg:-mx-8 px-5 lg:px-8 py-3">
-    <div id="branchTabs" class="flex items-center gap-2 overflow-x-auto scroll-shadow"></div>
+<section id="workbook" class="max-w-[1500px] mx-auto px-4 sm:px-5 lg:px-8 pb-14 sm:pb-20">
+  <div class="sticky-tabs -mx-4 sm:-mx-5 lg:-mx-8 px-4 sm:px-5 lg:px-8 py-2.5 sm:py-3">
+    <div id="branchTabs" class="flex items-center gap-2 overflow-x-auto scroll-shadow" role="tablist" aria-label="Departments"></div>
   </div>
-  <article id="pages" class="surface mt-5 p-5 sm:p-7 lg:p-9 fade-in min-h-[760px]">
+  <article id="pages" class="surface mt-4 sm:mt-5 sm:p-7 lg:p-9 fade-in min-h-[760px]">
     <!-- Content rendered by JavaScript -->
   </article>
 </section>
 
 <!-- Y26 SOURCE CERTIFICATION PATHWAYS -->
-<section id="y25-pathways" class="max-w-[1500px] mx-auto px-5 lg:px-8 pb-14">
-  <div class="surface p-5 sm:p-7 lg:p-9">
+<section id="y25-pathways" class="max-w-[1500px] mx-auto px-4 sm:px-5 lg:px-8 pb-14">
+  <div class="surface p-4 sm:p-7 lg:p-9">
     <div class="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
       <div>
         <div class="eyebrow"><span class="dot"></span> Y26 Curriculum · Source pathways</div>
-        <h2 class="display text-3xl text-ink-900 mt-2">Certification pathways by branch</h2>
+        <h2 class="display text-[1.65rem] sm:text-3xl leading-tight text-ink-900 mt-2">Certification pathways by branch</h2>
         <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-600">Branch-wise L0–L3 recommendations transcribed from the Y26 B.Tech programme site, each paired with an equivalent alternate — a student completes either one at every level. Delivery modes follow the source portal.</p>
       </div>
       <a data-y25-source href="https://y26btech.klef.in/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost shrink-0">Open Y26 source ↗</a>
@@ -1067,7 +1320,7 @@
 
 <!-- COLOPHON -->
 <section id="colophon" class="border-t border-line-200">
-  <div class="max-w-[1500px] mx-auto px-5 lg:px-8 py-12 grid md:grid-cols-3 gap-8 text-sm">
+  <div class="max-w-[1500px] mx-auto px-4 sm:px-5 lg:px-8 py-10 sm:py-12 grid md:grid-cols-3 gap-8 text-sm">
     <div>
       <div class="eyebrow"><span class="dot"></span> Colophon</div>
       <p class="mt-3 text-ink-600 leading-relaxed">
@@ -1098,6 +1351,30 @@
   </div>
   <div class="text-center text-xs text-ink-400 pb-8">© KLEF · Skill Development Centre · Engineering Career Pathways · 2026 / 2030</div>
 </section>
+
+<!-- MOBILE / TABLET APP NAVIGATION -->
+<nav class="app-nav" id="appNav" aria-label="Quick navigation">
+  <a href="#top" data-nav="top">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+    <span>Home</span>
+  </a>
+  <a href="#overview" data-nav="overview">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+    <span>Depts</span>
+  </a>
+  <a href="#workbook" data-nav="workbook">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span>
+    <span>Pathways</span>
+  </a>
+  <a href="#certpath" data-nav="certpath">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2z"/></svg></span>
+    <span>Cert Path</span>
+  </a>
+  <a href="#masterindex" data-nav="masterindex">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+    <span>Index</span>
+  </a>
+</nav>
 
 <!-- ─────────────────  DATA  ───────────────── -->
 <script>
@@ -1655,7 +1932,7 @@ function mandatoryPathHTML(b){
         <span class="font-mono text-[11px] font-semibold text-ink-900 whitespace-nowrap">${r.when}</span>
         <span class="flex-1 min-w-0 text-[13px] font-medium leading-5 text-ink-800">${r.cert}</span>
         <span class="font-mono text-[11px] font-semibold whitespace-nowrap ${r.price==='Free'?'text-success-600':'text-ink-500'}">${r.price}</span>`;
-    const cls = 'flex items-center gap-3 rounded-md px-3 py-2.5';
+    const cls = 'mand-row flex items-center gap-3 rounded-md px-3 py-2.5';
     const st  = 'background:#FBF7E6;border-left:3px solid #B5871C';
     const href = r.nolink ? '' : (r.link || certLink(r.cert));
     return href
@@ -1688,7 +1965,7 @@ function mandatoryPathHTML(b){
           </div>
           <div class="grid gap-4 md:grid-cols-2">
             ${MANDATORY_PATHS.map(m=>`
-            <div class="rounded-xl bg-white p-5 flex flex-col" style="border:1px solid #EEF0F3;border-top:3px ${m.optional?'dashed #94A3B8':'solid #B5871C'}">
+            <div class="rounded-xl bg-white p-4 sm:p-5 flex flex-col" style="border:1px solid #EEF0F3;border-top:3px ${m.optional?'dashed #94A3B8':'solid #B5871C'}">
               <div class="text-[10.5px] font-bold uppercase tracking-[.16em] ${m.optional?'text-ink-500':'text-gold-500'}">${m.tag}</div>
               <div class="display text-[17px] text-ink-900 mt-1.5">${m.title}</div>
               <p class="text-[13px] leading-5 text-ink-600 mt-2 mb-4">${m.desc}</p>
@@ -1784,7 +2061,7 @@ function certAnimSection(b){
 
   return `
   <section id="sec-certpath" class="mt-8">
-    <div class="surface p-6 relative overflow-hidden">
+    <div class="surface p-4 sm:p-6 relative overflow-hidden">
       <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 18% 70%,${ac}09,transparent 55%),radial-gradient(ellipse at 82% 30%,#C8102E09,transparent 55%)"></div>
       <div class="relative">
 
@@ -1795,7 +2072,7 @@ function certAnimSection(b){
             <h3 class="display text-xl text-ink-900 mt-1.5">Certification Journey: Foundation → Specialist</h3>
             <p class="text-xs text-ink-500 mt-1">Every domain in <strong class="text-ink-800">${b.short}</strong> with full L0→L3 path. Each level lists two certifications — <strong>complete either one</strong>. Click any cert to open the official certification page · <strong>price displayed in INR / USD</strong>.</p>
           </div>
-          <div class="flex flex-col items-end gap-2">
+          <div class="drive-filter flex flex-col items-end gap-2">
             <div class="text-[11px] font-semibold text-ink-500 uppercase tracking-wider">Drive Package Filter</div>
             <div class="drive-seg" id="drivePathway">
               <button data-drive="all" class="active">All Drives</button>
@@ -1826,7 +2103,7 @@ function certAnimSection(b){
             <div class="label">Domains in ${b.short}</div>
             <div title="★ PRIORITY is applied automatically when a domain is GROWING and reaches ${fmt(PRIORITY_THRESHOLD)}+ openings by 2030. Shrinking domains never get it, however large they are today."><strong>${b.domains.length}</strong> · ${b.domains.filter(isPriority).length} priority <span style="color:#9CA3AF;font-weight:400">(growing to ≥${Math.round(PRIORITY_THRESHOLD/1000)}K by '30)</span></div>
           </div>
-          <div style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">
+          <div class="cj-cost-note" style="margin-left:auto;font-size:.66rem;color:#9CA3AF;line-height:1.45">
             Prices are typical exam fees from official vendor websites.<br>
             Tap any certification name to open the source.
           </div>
@@ -3247,7 +3524,7 @@ function yearRoadmapHTML(b){
     <div class="flex items-end justify-between flex-wrap gap-4 mb-5">
       <div>
         <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Section 06 · Career Roadmap</div>
-        <h3 class="display text-2xl text-ink-900 mt-1">Year-by-Year Industry Readiness Roadmap</h3>
+        <h3 class="display text-[1.35rem] sm:text-2xl leading-snug text-ink-900 mt-1">Year-by-Year Industry Readiness Roadmap</h3>
         <p class="text-sm text-ink-600 mt-1">Clear milestones from Year 1 to final year — certifications, internships, projects and placement drives.</p>
       </div>
       <div class="flex gap-2 flex-wrap">
@@ -3484,7 +3761,7 @@ function certPathPickerHTML(){
       </div>
       <div>
         <div class="eyebrow"><span class="dot" style="background:#9F1239;box-shadow:0 0 0 3px #FCE4E8"></span> Choose Certification Path · Interactive Wizard</div>
-        <h2 class="display text-3xl md:text-4xl text-ink-900 mt-2 leading-tight">Build Your Personalised Certification Pathway</h2>
+        <h2 class="display text-[1.6rem] sm:text-3xl md:text-4xl text-ink-900 mt-2 leading-tight">Build Your Personalised Certification Pathway</h2>
         <p class="mt-2 text-ink-600 max-w-2xl">A step-by-step wizard — pick your target salary tier, department, and domain. Get an animated certification graph with companies that hire at each level.</p>
       </div>
     </div>
@@ -3723,13 +4000,13 @@ function pathStep4HTML(){
   return `
   <section>
     <!-- Header card -->
-    <div class="surface p-5 mb-6 relative overflow-hidden">
+    <div class="surface p-4 sm:p-5 mb-6 relative overflow-hidden">
       <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 18% 70%,${ac}10,transparent 60%),radial-gradient(ellipse at 82% 30%,#9F123910,transparent 60%)"></div>
       <div class="relative flex items-start gap-4 flex-wrap">
         <div class="dicon lg" style="--ac:${ac};background:${ac}14;border-color:${ac}33;color:${ac}">${icon(ic)}</div>
         <div class="min-w-0 flex-1">
           <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Step 4 of 4 · Your Pathway</div>
-          <h3 class="display text-2xl text-ink-900 mt-1 leading-tight">${d.domain}</h3>
+          <h3 class="display text-xl sm:text-2xl text-ink-900 mt-1 leading-tight">${d.domain}</h3>
           <div class="mt-2 flex flex-wrap gap-2">
             <span class="ctc-pill">₹${d.topCTC}L · top CTC</span>
             <span class="pill pill-info">${fmt(d.openings)} openings / yr</span>
@@ -3738,7 +4015,7 @@ function pathStep4HTML(){
           </div>
           <p class="mt-3 text-sm text-ink-600 leading-relaxed">${d.focus||''}</p>
         </div>
-        <div class="flex flex-col gap-2">
+        <div class="wiz-actions flex flex-col gap-2">
           <button class="btn btn-ghost text-xs" data-pick-back="3">← Pick another domain</button>
           <button class="btn btn-ghost text-xs" data-pick-restart="1">⟲ Restart wizard</button>
         </div>
@@ -3751,7 +4028,7 @@ function pathStep4HTML(){
         <div class="eyebrow justify-center"><span class="dot"></span> Best Pathway · Animated Graph</div>
         <h4 class="display text-xl text-ink-900 mt-1">Foundation → Associate → Professional → Specialist</h4>
       </div>
-      <svg viewBox="0 0 ${svgW} ${svgH}" class="cert-graph-svg" xmlns="http://www.w3.org/2000/svg">
+      <div class="cert-graph-scroll"><svg viewBox="0 0 ${svgW} ${svgH}" class="cert-graph-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Certification pathway from L0 Foundation to L3 Specialist">
         <defs>
           ${levels.slice(0,3).map((lv,i)=>{
             const next = levels[i+1];
@@ -3790,7 +4067,7 @@ function pathStep4HTML(){
             </foreignObject>
           </g>
         `).join('')}
-      </svg>
+      </svg></div>
     </div>
 
     <!-- LEVEL DETAIL CARDS -->
@@ -3978,7 +4255,7 @@ function masterIndexHTML(){
         </div>
         <div class="min-w-0">
           <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> Master Index · All Departments × All Domains</div>
-          <h2 class="display text-3xl md:text-4xl text-ink-900 mt-2 leading-tight">Complete Certification Reference</h2>
+          <h2 class="display text-[1.6rem] sm:text-3xl md:text-4xl text-ink-900 mt-2 leading-tight">Complete Certification Reference</h2>
           <p class="mt-2 text-ink-600 max-w-2xl">Every department · every domain · every certification level — with package, job roles, hiring companies and source links. Click any cert name to open the official certification page.</p>
         </div>
       </div>
@@ -3995,14 +4272,14 @@ function masterIndexHTML(){
   <div class="mi-filters">
     <div class="relative">
       <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-ink-400" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="miSearch" class="input pl-9 text-sm w-72" placeholder="Search domain, cert, company, role…" />
+      <input id="miSearch" type="search" inputmode="search" autocomplete="off" aria-label="Search domain, cert, company, role" class="input pl-9 text-sm w-72" placeholder="Search domain, cert, company, role…" />
     </div>
     <div class="seg" id="miDrive">
       <button data-drive="all" class="active">All Drives</button>
       <button data-drive="above50">★ Above ₹50L</button>
       <button data-drive="below50">Below ₹50L</button>
     </div>
-    <select id="miDept" class="input text-sm" style="padding-left:.8rem;width:auto;min-width:170px">
+    <select id="miDept" aria-label="Filter by department" class="input text-sm" style="padding-left:.8rem;width:auto;min-width:170px">
       <option value="all">All Departments</option>
       ${BRANCHES.map(b=>`<option value="${b.id}">${b.short} — ${b.name}</option>`).join('')}
     </select>
@@ -4085,7 +4362,7 @@ function miRowsHTML(){
       const ic = getIconKey(d.domain, b.id);
       const roles = rolesForDomain(b, d);
       const topComp = d.companies.slice(0,4);
-      rows.push(`<tr>
+      rows.push(`<tr class="mi-row">
         <td>
           <div class="flex items-start gap-2.5">
             <div class="dicon" style="--ac:${ac};background:${ac}14;border-color:${ac}33;color:${ac};width:30px;height:30px;border-radius:7px">${icon(ic)}</div>
@@ -4134,7 +4411,7 @@ function miRowsHTML(){
   if(!shown){
     return `<tr><td colspan="10" style="text-align:center;padding:60px 20px;color:#9CA3AF;font-size:.85rem">No domains match your filters. Try clearing the search or changing the drive package.</td></tr>`;
   }
-  return rows.join('') + `<tr><td colspan="10" style="text-align:center;padding:14px;color:#9CA3AF;font-size:.7rem;background:#FAFAFA"><strong>${shown}</strong> domain${shown!==1?'s':''} shown · all ${BRANCHES.length} departments listed</td></tr>`;
+  return rows.join('') + `<tr class="mi-foot"><td colspan="10" style="text-align:center;padding:14px;color:#9CA3AF;font-size:.7rem;background:#FAFAFA"><strong>${shown}</strong> domain${shown!==1?'s':''} shown · all ${BRANCHES.length} departments listed</td></tr>`;
 }
 
 function bindMasterIndex(){
@@ -4143,7 +4420,7 @@ function bindMasterIndex(){
 
   function refresh(){
     tbody.innerHTML = miRowsHTML();
-    const visible = tbody.querySelectorAll('tr:not(.mi-dept-row)').length - 1; // exclude footer
+    const visible = tbody.querySelectorAll('tr.mi-row').length;
     counter.innerHTML = `<strong>${Math.max(0,visible)}</strong> domains shown`;
   }
   refresh();
@@ -4175,16 +4452,16 @@ function chapterHTML(b){
   const domTotal = totalDomainProjections(b);
   return `
   <header>
-    <div class="flex items-start justify-between flex-wrap gap-6">
-      <div class="flex items-start gap-4 min-w-0">
+    <div class="flex items-start justify-between flex-wrap gap-5 sm:gap-6">
+      <div class="flex items-start gap-3 sm:gap-4 min-w-0">
         <div class="dicon lg" style="--ac:${b.accent}; background:${b.accent}14; border-color:${b.accent}33; color:${b.accent}">${icon(branchIconKey(b.id))}</div>
         <div class="min-w-0">
           <div class="eyebrow"><span class="dot" style="background:${b.accent};box-shadow:0 0 0 3px ${b.accent}22"></span> ${b.short} · Department Workbook</div>
-          <h2 class="display text-3xl md:text-4xl text-ink-900 mt-2 leading-tight">${b.name}</h2>
+          <h2 class="display text-[1.6rem] sm:text-3xl md:text-4xl text-ink-900 mt-2 leading-tight">${b.name}</h2>
           <p class="mt-2 text-ink-600 max-w-2xl">${b.tagline}</p>
         </div>
       </div>
-      <div class="flex flex-wrap gap-3">
+      <div class="ch-kpis flex flex-wrap gap-3">
         <div class="kpi" style="min-width:148px">
           <div class="label">Top CTC</div><div class="val">${b.topCTCLabel}</div><div class="sub">2030 horizon</div>
         </div>
@@ -4250,13 +4527,13 @@ function chapterHTML(b){
     <div class="flex items-end justify-between flex-wrap gap-3 mb-4">
       <div>
         <div class="eyebrow"><span class="dot"></span> Section 01 · Domain Table</div>
-        <h3 class="display text-2xl text-ink-900 mt-1">Domain-wise Certification Path, Companies, Tools & Projects</h3>
+        <h3 class="display text-[1.35rem] sm:text-2xl leading-snug text-ink-900 mt-1">Domain-wise Certification Path, Companies, Tools & Projects</h3>
         <p class="text-sm text-ink-600 mt-1">One row per domain — cert path · packages · openings · companies · tools · projects · resources. Click any row to expand.</p>
       </div>
-      <div class="flex items-center gap-2 flex-wrap">
+      <div class="dom-tools flex items-center gap-2 flex-wrap">
         <div class="relative">
           <svg class="absolute left-3 top-1/2 -translate-y-1/2 text-ink-400" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="domFilter" class="input pl-9 text-sm w-52" placeholder="Filter domains, tools, companies…" />
+          <input id="domFilter" type="search" inputmode="search" autocomplete="off" aria-label="Filter domains, tools, companies" class="input pl-9 text-sm w-52" placeholder="Filter domains, tools, companies…" />
         </div>
         <div class="seg" id="ctcFilter">
           <button data-min="0" class="active">All</button>
@@ -4267,9 +4544,9 @@ function chapterHTML(b){
       </div>
     </div>
 
-    <div class="surface" style="overflow:visible">
+    <div class="surface dom-shell" style="overflow:visible">
       <div class="tbl-wrap" style="border-radius:13px">
-        <table class="protbl" style="min-width:1220px">
+        <table class="protbl dom-table" style="min-width:1220px">
           <thead>
             <tr>
               <th style="width:215px;min-width:215px">Domain</th>
@@ -4296,7 +4573,7 @@ function chapterHTML(b){
     <div class="flex items-end justify-between flex-wrap gap-3 mb-4">
       <div>
         <div class="eyebrow"><span class="dot"></span> Section 02 · Cross-Cut View</div>
-        <h3 class="display text-2xl text-ink-900 mt-1">Specialization Job Projections · 2026 → 2030</h3>
+        <h3 class="display text-[1.35rem] sm:text-2xl leading-snug text-ink-900 mt-1">Specialization Job Projections · 2026 → 2030</h3>
         <p class="text-sm text-ink-600 mt-1">Per specialization: India annual openings today, the 2030 projection, implied CAGR, top CTC and who hires. Struck-through figures are the previously published estimate, with ▲ ▼ showing the revision.</p>
         <div class="mt-2">${dataStatusHTML()}</div>
       </div>
@@ -4313,7 +4590,7 @@ function chapterHTML(b){
   <!-- PLACEMENT TIERS -->
   <section id="sec-pkgs" class="mt-12">
     <div class="eyebrow"><span class="dot"></span> Section 04</div>
-    <h3 class="display text-2xl text-ink-900 mt-1">Placement Packages · Three-Tier Model</h3>
+    <h3 class="display text-[1.35rem] sm:text-2xl leading-snug text-ink-900 mt-1">Placement Packages · Three-Tier Model</h3>
     <p class="text-sm text-ink-600 mt-1">Premium · Core · Volume — calibrated to roles and CTC bands.</p>
     <div class="mt-5 grid lg:grid-cols-3 gap-4">
       ${b.tiers.map((t,i)=>tierCard(b,t,i)).join('')}
@@ -4323,15 +4600,15 @@ function chapterHTML(b){
   <!-- SOURCES (consolidated) -->
   <section id="sec-sources" class="mt-12">
     <div class="eyebrow"><span class="dot"></span> Section 05</div>
-    <h3 class="display text-2xl text-ink-900 mt-1">All Sources of Proof</h3>
+    <h3 class="display text-[1.35rem] sm:text-2xl leading-snug text-ink-900 mt-1">All Sources of Proof</h3>
     <p class="text-sm text-ink-600 mt-1">Consolidated bibliography for every domain in this chapter.</p>
     <div class="surface mt-4 p-2">
       <ul class="grid sm:grid-cols-2 gap-1">
         ${dedupeSources(b).map(s=>`
           <li>
-            <a href="${SOURCES[s]}" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-50 group">
-              <div class="flex items-center gap-3">
-                <span class="lchip" style="background:${bulletColor(s)}">${(SRC_LABEL[s]||s).split(' ').map(w=>w[0]).slice(0,2).join('')}</span>
+            <a href="${SOURCES[s]}" target="_blank" rel="noopener" class="flex items-center justify-between gap-3 px-3 py-2.5 rounded-lg hover:bg-surface-50 group min-w-0">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="lchip shrink-0" style="background:${bulletColor(s)}">${(SRC_LABEL[s]||s).split(' ').map(w=>w[0]).slice(0,2).join('')}</span>
                 <div class="min-w-0">
                   <div class="text-sm font-semibold text-ink-900 leading-tight">${SRC_LABEL[s]||s}</div>
                   <div class="text-[11px] text-ink-500 truncate">${SOURCES[s]}</div>
@@ -4463,11 +4740,11 @@ function domainDetailHTML(d, b){
   const ac = (b && b.accent) || '#C8102E';
   return `
   <!-- Domain header inside expand -->
-  <div class="flex items-start gap-4 mb-5 pb-4 border-b border-line-100">
+  <div class="flex items-start gap-3 sm:gap-4 mb-5 pb-4 border-b border-line-100">
     <div class="dicon lg" style="--ac:${ac}; background:${ac}14; border-color:${ac}33; color:${ac}">${icon(ic)}</div>
     <div class="min-w-0">
       <div class="eyebrow"><span class="dot" style="background:${ac};box-shadow:0 0 0 3px ${ac}22"></span> Domain Detail</div>
-      <h4 class="display text-2xl text-ink-900 mt-1.5 leading-tight">${d.domain}</h4>
+      <h4 class="display text-xl sm:text-2xl text-ink-900 mt-1.5 leading-tight">${d.domain}</h4>
       <div class="mt-2 flex flex-wrap items-center gap-2">
         <span class="ctc-pill">₹${d.topCTC}L · top CTC</span>
         <span class="pill pill-info">${fmt(d.openings)} openings / yr</span>
@@ -4583,7 +4860,7 @@ function gccSectionHTML(b){
   <section id="sec-gcc" class="mt-12">
     <div class="mb-4">
       <div class="eyebrow"><span class="dot" style="background:#1D4ED8;box-shadow:0 0 0 3px #BFDBFE"></span> Section 03 · GCC Track</div>
-      <h3 class="display text-2xl text-ink-900 mt-1">Open Market vs Global Capability Centres</h3>
+      <h3 class="display text-[1.35rem] sm:text-2xl leading-snug text-ink-900 mt-1">Open Market vs Global Capability Centres</h3>
       <p class="text-sm text-ink-600 mt-1">
         India hosts <strong>1,700+ GCCs</strong> employing roughly <strong>1.9–2 million</strong> people, and they are shifting
         from cost centres to product and R&amp;D hubs — which is why GCC openings grow faster than the wider market.
@@ -4591,7 +4868,7 @@ function gccSectionHTML(b){
       </p>
     </div>
 
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 mb-4">
       <div class="surface-inset p-3">
         <div class="eyebrow"><span class="dot"></span> Open Market · Now</div>
         <div class="num font-display text-xl mt-1 text-ink-900">${fmt(tNow - gNow)}</div>
@@ -4616,7 +4893,7 @@ function gccSectionHTML(b){
 
     <div class="surface" style="overflow:visible">
       <div class="tbl-wrap" style="border-radius:13px">
-        <table class="protbl" style="min-width:880px">
+        <table class="protbl gcc-table" style="min-width:880px">
           <thead>
             <tr>
               <th style="width:230px;min-width:230px">Specialization</th>
@@ -4692,9 +4969,9 @@ function matrixRolesHTML(b){
   return `
     <div class="grid md:grid-cols-2 gap-4">
       ${b.matrix.map(m=>`
-        <div class="surface p-5">
+        <div class="surface p-4 sm:p-5">
           <div class="flex items-start justify-between gap-3">
-            <div>
+            <div class="min-w-0">
               <div class="eyebrow"><span class="dot"></span> Specialization</div>
               <h4 class="font-semibold text-ink-900 mt-1.5 leading-snug">${m.spec}</h4>
               <div class="text-sm text-ink-500 mt-0.5">${m.role}</div>
@@ -4704,7 +4981,7 @@ function matrixRolesHTML(b){
               <div class="text-[11px] text-ink-500 mt-0.5">top CTC</div>
             </div>
           </div>
-          <div class="grid grid-cols-3 gap-2 mt-4">
+          <div class="spec-stats grid grid-cols-3 gap-2 mt-4">
             <div class="surface-inset p-3">
               <div class="eyebrow"><span class="dot"></span> Openings 2026</div>
               <div class="num font-display text-xl mt-1 text-ink-900">${fmt(specOpenings(m))}</div>
@@ -4776,7 +5053,7 @@ function tierCard(b,t,i){
                      : i===1 ? { bg:'bg-info-50',  text:'text-info-600', label:'Core' }
                             :  { bg:'bg-surface-100',text:'text-ink-700',  label:'Volume' };
   return `
-    <div class="surface p-5 fade-in" style="animation-delay:${i*60}ms">
+    <div class="surface p-4 sm:p-5 fade-in" style="animation-delay:${i*60}ms">
       <div class="flex items-center justify-between">
         <span class="pill ${tone.bg} ${tone.text}" style="border-color: transparent">${tone.label} · Tier ${i+1}</span>
         <div class="text-right">
@@ -4949,6 +5226,37 @@ document.querySelectorAll('a[href="#certpath"]').forEach(a=>{
 document.querySelectorAll('a[href="#masterindex"]').forEach(a=>{
   a.addEventListener('click', e=>{ e.preventDefault(); openMasterIndex(true); });
 });
+/* Bottom app navigation · highlights the view / section currently on screen */
+(function(){
+  const nav = document.getElementById('appNav'); if(!nav) return;
+  const links = [...nav.querySelectorAll('a[data-nav]')];
+  const setActive = key => links.forEach(a=>{
+    const on = a.dataset.nav===key;
+    a.classList.toggle('active', on);
+    if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+  });
+  const current = () => {
+    const wb = document.getElementById('workbook'), ov = document.getElementById('overview');
+    const line = window.innerHeight * 0.4;
+    if(wb.getBoundingClientRect().top <= line){
+      if(wb.getBoundingClientRect().bottom < line) return null;      // scrolled past the workbook
+      if(location.hash==='#certpath') return 'certpath';
+      if(location.hash==='#masterindex') return 'masterindex';
+      return 'workbook';
+    }
+    return ov.getBoundingClientRect().top <= line ? 'overview' : 'top';
+  };
+  let raf = 0;
+  const sync = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(()=> setActive(current())); };
+  window.addEventListener('scroll', sync, { passive:true });
+  window.addEventListener('resize', sync, { passive:true });
+  nav.querySelector('[data-nav="workbook"]').addEventListener('click', e=>{
+    // "Pathways" always returns to a department workbook, even from the wizard or the index
+    if(location.hash==='#certpath' || location.hash==='#masterindex'){ e.preventDefault(); openBranch(chState.branchId || 'cse', true); }
+  });
+  nav.addEventListener('click', ()=> setTimeout(sync, 450));
+  sync();
+})();
 </script>
 <script src="certification-pathways.js"></script>
 </body>
